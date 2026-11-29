@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T07:54:39Z",
+ "generated": "2026-11-29T15:26:12Z",
  "today": "2026-11-29",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
@@ -214,12 +214,12 @@
   }
  },
  "run": {
-  "started": "2026-11-29T07:54:39Z",
+  "started": "2026-11-29T15:26:12Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-11-29T07:55:29Z"
+  "finished": "2026-11-29T15:27:01Z"
  },
  "totals": {
   "parts_total": 13,
@@ -398,7 +398,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-29T07:54:40Z",
+   "checked": "2026-11-29T15:26:13Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -855,7 +855,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-29T07:54:44Z",
+   "checked": "2026-11-29T15:26:16Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -1247,7 +1247,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-29T07:54:46Z",
+   "checked": "2026-11-29T15:26:18Z",
    "best": {
     "shop": "AWD-IT",
     "display": "AWD-IT",
@@ -1655,7 +1655,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-29T07:54:50Z",
+   "checked": "2026-11-29T15:26:22Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2043,7 +2043,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-29T07:54:54Z",
+   "checked": "2026-11-29T15:26:26Z",
    "best": {
     "shop": "Scan",
     "display": "Scan",
@@ -2478,7 +2478,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-29T07:54:58Z",
+   "checked": "2026-11-29T15:26:30Z",
    "best": {
     "shop": "CCL",
     "display": "CCL",
@@ -2564,7 +2564,7 @@
    "unvetted": [],
    "amazon_check": [],
    "excluded": {
-    "marketplace": 10,
+    "marketplace": 9,
     "used": 1,
     "other_variant": 0,
     "untrusted_feed": 0
@@ -2898,7 +2898,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-29T07:55:00Z",
+   "checked": "2026-11-29T15:26:33Z",
    "best": {
     "shop": "CCL",
     "display": "CCL",
@@ -3300,7 +3300,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-11-29T07:55:06Z",
+   "checked": "2026-11-29T15:26:38Z",
    "best": {
     "shop": "Watercooling UK",
     "display": "Watercooling UK",
@@ -3703,7 +3703,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-29T07:55:08Z",
+   "checked": "2026-11-29T15:26:40Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -4101,7 +4101,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-11-29T07:55:09Z",
+   "checked": "2026-11-29T15:26:41Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4492,7 +4492,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-11-29T07:55:10Z",
+   "checked": "2026-11-29T15:26:43Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4879,7 +4879,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-29T07:55:12Z",
+   "checked": "2026-11-29T15:26:44Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -5266,7 +5266,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-29T07:55:14Z",
+   "checked": "2026-11-29T15:26:46Z",
    "best": {
     "shop": "Microsoft Store",
     "display": "Microsoft Store",
@@ -5855,6 +5855,22 @@
      "url": "https://www.overclockers.co.uk/amd-ryzen-7-7800x3d-eight-core-5.00ghz-socket-am5-processor-retail/CP-3DT-AM.html"
     },
     {
+     "shop": "Very",
+     "display": "Very",
+     "sku": "VMPGR",
+     "name": "Amd Ryzen 7 7800X3D Processor",
+     "price": 299.0,
+     "was": 299.0,
+     "delivery": 0.0,
+     "landed": 299.0,
+     "ni": "verified",
+     "delivery_note": "Delivers to NI (may take longer). Standard delivery free on orders £75+, £3.99 under £75; large items from £8.99",
+     "stock": "InStock",
+     "in_stock": true,
+     "source": "pricespy",
+     "url": "https://pricespy.co.uk/go-to-shop/15251/offer/VMPGR?client_id=1551"
+    },
+    {
      "shop": "AWD-IT",
      "display": "AWD-IT",
      "sku": "431-776-15A",
@@ -5871,7 +5887,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/431-776-15A?client_id=1551"
     }
    ],
-   "checked": "2026-11-29T07:55:16Z",
+   "checked": "2026-11-29T15:26:49Z",
    "live": "live",
    "extra": 40.0,
    "fit_ok": true,
@@ -5952,7 +5968,7 @@
      "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
     }
    ],
-   "checked": "2026-11-29T07:55:20Z",
+   "checked": "2026-11-29T15:26:53Z",
    "live": "live",
    "extra": 63.01,
    "fit_ok": true,
@@ -6006,7 +6022,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-11-29T07:55:24Z",
+   "checked": "2026-11-29T15:26:56Z",
    "live": "live",
    "extra": -6.0,
    "fit_ok": true,
@@ -6120,7 +6136,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15135/offer/7833287?client_id=1551"
     }
    ],
-   "checked": "2026-11-29T07:55:25Z",
+   "checked": "2026-11-29T15:26:58Z",
    "live": "live",
    "extra": 92.0,
    "fit_ok": true,
@@ -6668,6 +6684,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-11-29T07:55:29Z"
+  "built": "2026-11-29T15:27:01Z"
  }
 }
