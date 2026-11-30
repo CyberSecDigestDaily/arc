@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T07:55:02Z",
+ "generated": "2026-11-30T18:58:25Z",
  "today": "2026-11-30",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
@@ -214,41 +214,30 @@
   }
  },
  "run": {
-  "started": "2026-11-30T07:55:02Z",
+  "started": "2026-11-30T18:58:25Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-11-30T07:55:51Z"
+  "finished": "2026-11-30T18:59:15Z"
  },
  "totals": {
   "parts_total": 13,
   "parts_left": 13,
   "paid": 0.0,
-  "remaining": 2325.63,
-  "delivery": 60.18,
+  "remaining": 2390.53,
+  "delivery": 51.99,
   "delivery_lines": [
-   {
-    "shop": "Scan",
-    "key": "Scan",
-    "parts": [
-     "gpu"
-    ],
-    "items": 827.99,
-    "cost": 13.19,
-    "basis": "verified",
-    "note": null,
-    "extra_parcel": 13.19
-   },
    {
     "shop": "Overclockers UK",
     "key": "Overclockers",
     "parts": [
      "ram",
+     "gpu",
      "case",
      "splitter"
     ],
-    "items": 560.83,
+    "items": 1460.82,
     "cost": 19.99,
     "basis": "verified",
     "note": "DPD to NI; GPU, RAM and splitter in one order",
@@ -292,20 +281,6 @@
     "extra_parcel": null
    },
    {
-    "shop": "Computer Orbit",
-    "key": "Computer Orbit",
-    "parts": [
-     "cooler",
-     "fans_bottom",
-     "fans_front"
-    ],
-    "items": 123.0,
-    "cost": 0.0,
-    "basis": "verified",
-    "note": "£5 delivery under £75, free over £75",
-    "extra_parcel": null
-   },
-   {
     "shop": "Microsoft Store",
     "key": "Microsoft Store",
     "parts": [
@@ -321,21 +296,35 @@
     "shop": "Amazon UK (Prime)",
     "key": "Amazon Prime",
     "parts": [
+     "cooler",
      "screen"
     ],
-    "items": 36.9,
+    "items": 114.8,
     "cost": 0.0,
     "basis": "verified",
     "note": "Prime, free delivery",
     "extra_parcel": null
+   },
+   {
+    "shop": "Computer Orbit",
+    "key": "Computer Orbit",
+    "parts": [
+     "fans_bottom",
+     "fans_front"
+    ],
+    "items": 38.0,
+    "cost": 5.0,
+    "basis": "verified",
+    "note": "£5 delivery under £75, free over £75",
+    "extra_parcel": null
    }
   ],
-  "build_total": 2325.63,
+  "build_total": 2390.53,
   "baseline_parts": 2191.52,
-  "delta_vs_baseline": 134.11,
+  "delta_vs_baseline": 199.01,
   "missing": [],
   "budget": 2200,
-  "left_after_delivery": -185.81,
+  "left_after_delivery": -242.52,
   "basis": "Cheapest basket: one NI delivery per shop, free-delivery thresholds applied"
  },
  "phase1": {
@@ -398,7 +387,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-30T07:55:03Z",
+   "checked": "2026-11-30T18:58:26Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -517,7 +506,7 @@
    "excluded": {
     "marketplace": 8,
     "used": 1,
-    "other_variant": 0,
+    "other_variant": 1,
     "untrusted_feed": 1
    },
    "notes": [],
@@ -862,21 +851,24 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-30T07:55:07Z",
+   "checked": "2026-11-30T18:58:29Z",
    "best": {
-    "shop": "Computer Orbit",
-    "display": "Computer Orbit",
-    "sku": "Frozen Warframe 360 ULTRA BLACK ARGB",
-    "name": "Thermalright Frozen Warframe 360 ULTRA Black ARGB LCD AIO Liquid Cooler",
-    "price": 85.0,
-    "delivery": 5.0,
-    "landed": 90.0,
+    "shop": "Amazon Prime",
+    "display": "Amazon UK (Prime)",
+    "sku": "B0DJZC1C3J",
+    "name": "Thermalright Frozen Warframe 360 Ultra ARGB, black (2.88\" 480×480 LCD pump)",
+    "price": 77.9,
+    "delivery": 0.0,
+    "landed": 77.9,
     "ni": "verified",
-    "delivery_note": "Thermalright's UK stockist. Parcelforce 48 to a Northern Ireland postcode: £5 under £75, free over £75 (its cart's shipping calculator, 22 Oct).",
+    "delivery_note": "Third-party seller, dispatched by Amazon (Prime). Free Prime delivery to a Northern Ireland (BT) postcode confirmed on each item page; sellers change prices, so the on-computer Amazon check re-reads them daily.",
     "stock": "InStock",
     "in_stock": true,
-    "source": "direct",
-    "url": "https://computerorbit.com/products/thermalright-frozen-warframe-360-ultra-black-argb-lcd-aio-liquid-cooler"
+    "source": "verified",
+    "url": "https://www.amazon.co.uk/dp/B0DJZC1C3J",
+    "stale": true,
+    "checked_on": "2026-10-26",
+    "note": "FW 360 Ultra ARGB black; sold by deliming321, dispatched by Amazon; free delivery to a BT postcode"
    },
    "offers": [
     {
@@ -902,13 +894,13 @@
      "display": "Computer Orbit",
      "sku": "Frozen Warframe 360 ULTRA BLACK ARGB",
      "name": "Thermalright Frozen Warframe 360 ULTRA Black ARGB LCD AIO Liquid Cooler",
-     "price": 85.0,
+     "price": 99.0,
      "delivery": 5.0,
-     "landed": 90.0,
+     "landed": 104.0,
      "ni": "verified",
      "delivery_note": "Thermalright's UK stockist. Parcelforce 48 to a Northern Ireland postcode: £5 under £75, free over £75 (its cart's shipping calculator, 22 Oct).",
-     "stock": "InStock",
-     "in_stock": true,
+     "stock": "OutOfStock",
+     "in_stock": false,
      "source": "direct",
      "url": "https://computerorbit.com/products/thermalright-frozen-warframe-360-ultra-black-argb-lcd-aio-liquid-cooler"
     }
@@ -923,25 +915,28 @@
    },
    "notes": [],
    "pick": {
-    "shop": "Computer Orbit",
-    "display": "Computer Orbit",
-    "sku": "Frozen Warframe 360 ULTRA BLACK ARGB",
-    "name": "Thermalright Frozen Warframe 360 ULTRA Black ARGB LCD AIO Liquid Cooler",
-    "price": 85.0,
-    "delivery": 5.0,
-    "landed": 90.0,
+    "shop": "Amazon Prime",
+    "display": "Amazon UK (Prime)",
+    "sku": "B0DJZC1C3J",
+    "name": "Thermalright Frozen Warframe 360 Ultra ARGB, black (2.88\" 480×480 LCD pump)",
+    "price": 77.9,
+    "delivery": 0.0,
+    "landed": 77.9,
     "ni": "verified",
-    "delivery_note": "Thermalright's UK stockist. Parcelforce 48 to a Northern Ireland postcode: £5 under £75, free over £75 (its cart's shipping calculator, 22 Oct).",
+    "delivery_note": "Third-party seller, dispatched by Amazon (Prime). Free Prime delivery to a Northern Ireland (BT) postcode confirmed on each item page; sellers change prices, so the on-computer Amazon check re-reads them daily.",
     "stock": "InStock",
     "in_stock": true,
-    "source": "direct",
-    "url": "https://computerorbit.com/products/thermalright-frozen-warframe-360-ultra-black-argb-lcd-aio-liquid-cooler"
+    "source": "verified",
+    "url": "https://www.amazon.co.uk/dp/B0DJZC1C3J",
+    "stale": true,
+    "checked_on": "2026-10-26",
+    "note": "FW 360 Ultra ARGB black; sold by deliming321, dispatched by Amazon; free delivery to a BT postcode"
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
-    "vs_baseline": 7.1,
-    "vs_prev_run": 0.0
+    "vs_yesterday": -7.1,
+    "vs_baseline": 0.0,
+    "vs_prev_run": -7.1
    },
    "low": {
     "price": 70.83,
@@ -949,7 +944,9 @@
     "retailer": "Computer Orbit",
     "days": 40
    },
-   "signals": [],
+   "signals": [
+    "not_live"
+   ],
    "history": [
     [
      "2026-10-22",
@@ -1226,10 +1223,10 @@
     ],
     [
      "2026-11-30",
-     85.0,
-     90.0,
+     77.9,
+     77.9,
      1,
-     "Computer Orbit"
+     "Amazon UK (Prime)"
     ]
    ]
   },
@@ -1261,7 +1258,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-30T07:55:09Z",
+   "checked": "2026-11-30T18:58:31Z",
    "best": {
     "shop": "AWD-IT",
     "display": "AWD-IT",
@@ -1676,7 +1673,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-30T07:55:13Z",
+   "checked": "2026-11-30T18:58:35Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2071,40 +2068,23 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-30T07:55:17Z",
+   "checked": "2026-11-30T18:58:39Z",
    "best": {
-    "shop": "Scan",
-    "display": "Scan",
-    "sku": "154545",
-    "name": "PowerColor AMD Radeon RX 9070 XT REAPER 16GB GDDR6 Graphics Card",
-    "price": 827.99,
-    "was": 959.99,
-    "delivery": 13.19,
-    "landed": 841.18,
+    "shop": "Overclockers",
+    "display": "Overclockers UK",
+    "sku": "GRA-PWC-04017",
+    "name": "PowerColor Radeon RX 9070 XT Reaper 16GB GDDR6 PCI-Express Graphics Card",
+    "price": 899.99,
+    "delivery": 19.99,
+    "landed": 919.98,
     "ni": "verified",
-    "delivery_note": "2-day service to NI",
+    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
     "stock": "InStock",
     "in_stock": true,
-    "source": "pricespy",
-    "url": "https://www.scan.co.uk/products/powercolor-radeon-rx-9070-xt-reaper-16gb-gddr6-graphics-card-rdna4-4096-streams-2970mhz-boost"
+    "source": "direct",
+    "url": "https://www.overclockers.co.uk/powercolor-radeon-rx-9070-xt-reaper-16gb-gddr6-pci-express-graphics-card/GRA-PWC-04017.html"
    },
    "offers": [
-    {
-     "shop": "Scan",
-     "display": "Scan",
-     "sku": "154545",
-     "name": "PowerColor AMD Radeon RX 9070 XT REAPER 16GB GDDR6 Graphics Card",
-     "price": 827.99,
-     "was": 959.99,
-     "delivery": 13.19,
-     "landed": 841.18,
-     "ni": "verified",
-     "delivery_note": "2-day service to NI",
-     "stock": "InStock",
-     "in_stock": true,
-     "source": "pricespy",
-     "url": "https://www.scan.co.uk/products/powercolor-radeon-rx-9070-xt-reaper-16gb-gddr6-graphics-card-rdna4-4096-streams-2970mhz-boost"
-    },
     {
      "shop": "Overclockers",
      "display": "Overclockers UK",
@@ -2119,6 +2099,22 @@
      "in_stock": true,
      "source": "direct",
      "url": "https://www.overclockers.co.uk/powercolor-radeon-rx-9070-xt-reaper-16gb-gddr6-pci-express-graphics-card/GRA-PWC-04017.html"
+    },
+    {
+     "shop": "Scan",
+     "display": "Scan",
+     "sku": "154545",
+     "name": "PowerColor AMD Radeon RX 9070 XT REAPER 16GB GDDR6 Graphics Card",
+     "price": 959.99,
+     "was": 959.99,
+     "delivery": 13.19,
+     "landed": 973.18,
+     "ni": "verified",
+     "delivery_note": "2-day service to NI",
+     "stock": "InStock",
+     "in_stock": true,
+     "source": "pricespy",
+     "url": "https://www.scan.co.uk/products/powercolor-radeon-rx-9070-xt-reaper-16gb-gddr6-graphics-card-rdna4-4096-streams-2970mhz-boost"
     },
     {
      "shop": "Currys",
@@ -2195,26 +2191,25 @@
    },
    "notes": [],
    "pick": {
-    "shop": "Scan",
-    "display": "Scan",
-    "sku": "154545",
-    "name": "PowerColor AMD Radeon RX 9070 XT REAPER 16GB GDDR6 Graphics Card",
-    "price": 827.99,
-    "was": 959.99,
-    "delivery": 13.19,
-    "landed": 841.18,
+    "shop": "Overclockers",
+    "display": "Overclockers UK",
+    "sku": "GRA-PWC-04017",
+    "name": "PowerColor Radeon RX 9070 XT Reaper 16GB GDDR6 PCI-Express Graphics Card",
+    "price": 899.99,
+    "delivery": 19.99,
+    "landed": 919.98,
     "ni": "verified",
-    "delivery_note": "2-day service to NI",
+    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
     "stock": "InStock",
     "in_stock": true,
-    "source": "pricespy",
-    "url": "https://www.scan.co.uk/products/powercolor-radeon-rx-9070-xt-reaper-16gb-gddr6-graphics-card-rdna4-4096-streams-2970mhz-boost"
+    "source": "direct",
+    "url": "https://www.overclockers.co.uk/powercolor-radeon-rx-9070-xt-reaper-16gb-gddr6-pci-express-graphics-card/GRA-PWC-04017.html"
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
-    "vs_baseline": 78.0,
-    "vs_prev_run": 0.0
+    "vs_yesterday": 72.0,
+    "vs_baseline": 150.0,
+    "vs_prev_run": 72.0
    },
    "low": {
     "price": 749.99,
@@ -2529,7 +2524,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-30T07:55:21Z",
+   "checked": "2026-11-30T18:58:43Z",
    "best": {
     "shop": "CCL",
     "display": "CCL",
@@ -2956,7 +2951,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-30T07:55:23Z",
+   "checked": "2026-11-30T18:58:46Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -3007,21 +3002,6 @@
      "note": "£85.99 INC VAT, '20 In Stock Now'; Corsair RM850e (2025) CP-9020296-UK"
     },
     {
-     "shop": "Overclockers",
-     "display": "Overclockers UK",
-     "sku": "POW-CRS-03875",
-     "name": "Corsair RMe Series RM850e 850W ATX 3.1 PCIe 5.1 Cybenetics Gold Modular Power Supply",
-     "price": 85.0,
-     "delivery": 19.99,
-     "landed": 104.99,
-     "ni": "verified",
-     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
-     "stock": "SoldOut",
-     "in_stock": false,
-     "source": "direct",
-     "url": "https://www.overclockers.co.uk/corsair-rme-series-rm850e-850w-atx-3.1-pcie-5.1-cybenetics-gold-modular-power-supply/POW-CRS-03875.html"
-    },
-    {
      "shop": "Computer Orbit",
      "display": "Computer Orbit",
      "sku": "RM850e V3 (2025)",
@@ -3035,6 +3015,21 @@
      "in_stock": false,
      "source": "direct",
      "url": "https://computerorbit.com/products/850w-corsair-rm850e-v3-2025-atx-3-1-modular-psu"
+    },
+    {
+     "shop": "Overclockers",
+     "display": "Overclockers UK",
+     "sku": "POW-CRS-03875",
+     "name": "Corsair RMe Series RM850e 850W ATX 3.1 PCIe 5.1 Cybenetics Gold Modular Power Supply",
+     "price": 119.99,
+     "delivery": 19.99,
+     "landed": 139.98,
+     "ni": "verified",
+     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
+     "stock": "SoldOut",
+     "in_stock": false,
+     "source": "direct",
+     "url": "https://www.overclockers.co.uk/corsair-rme-series-rm850e-850w-atx-3.1-pcie-5.1-cybenetics-gold-modular-power-supply/POW-CRS-03875.html"
     }
    ],
    "unvetted": [],
@@ -3382,7 +3377,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-11-30T07:55:28Z",
+   "checked": "2026-11-30T18:58:51Z",
    "best": {
     "shop": "Watercooling UK",
     "display": "Watercooling UK",
@@ -3792,7 +3787,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-30T07:55:31Z",
+   "checked": "2026-11-30T18:58:53Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -4197,7 +4192,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-11-30T07:55:32Z",
+   "checked": "2026-11-30T18:58:54Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4595,7 +4590,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-11-30T07:55:33Z",
+   "checked": "2026-11-30T18:58:55Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4989,7 +4984,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-30T07:55:34Z",
+   "checked": "2026-11-30T18:58:57Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -5383,7 +5378,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-11-30T07:55:36Z",
+   "checked": "2026-11-30T18:58:59Z",
    "best": {
     "shop": "Microsoft Store",
     "display": "Microsoft Store",
@@ -6011,7 +6006,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/431-776-15A?client_id=1551"
     }
    ],
-   "checked": "2026-11-30T07:55:39Z",
+   "checked": "2026-11-30T18:59:02Z",
    "live": "live",
    "extra": 40.0,
    "fit_ok": true,
@@ -6028,38 +6023,22 @@
    "why": "TLC flash: faster sustained writes and much higher endurance than the QLC Crucial. Nice to have, not needed for a games drive.",
    "pricespy": 14519414,
    "best": {
-    "shop": "Amazon.co.uk",
-    "display": "Amazon UK",
-    "sku": "B0DN6ZQ3PD",
-    "name": "WD_BLACK SN7100 2TB NVMe SSD, M.2 2280, Read speeds up to 7250 MB/s, Write Speed up to 6,900 MB/s, Next Gen TLC 3D NAND, WD_BLACK DASHBOARD, Up to 1,200TBW, For Laptops, handheld gaming devices",
-    "price": 309.0,
-    "was": 309.0,
-    "delivery": 0.0,
-    "landed": 309.0,
-    "ni": "assumed",
-    "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
-    "stock": "InStock",
-    "in_stock": true,
+    "shop": "AWD-IT",
+    "display": "AWD-IT",
+    "sku": "85A-80F-F7A",
+    "name": "Western Digital Black SN7100 2TB PCIe 4.0 NVMe M.2 SSD 7250MB/s Read 6900MB/s Write - WDS200T4X0E-00CJA0",
+    "price": 282.99,
+    "was": 282.99,
+    "delivery": 15.0,
+    "landed": 297.99,
+    "ni": "unverified",
+    "delivery_note": "NI delivery not confirmed yet (estimate used)",
+    "stock": "OutOfStock",
+    "in_stock": false,
     "source": "pricespy",
-    "url": "https://pricespy.co.uk/go-to-shop/1751/offer/B0DN6ZQ3PD?client_id=1551"
+    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/85A-80F-F7A?client_id=1551"
    },
    "offers": [
-    {
-     "shop": "Amazon.co.uk",
-     "display": "Amazon UK",
-     "sku": "B0DN6ZQ3PD",
-     "name": "WD_BLACK SN7100 2TB NVMe SSD, M.2 2280, Read speeds up to 7250 MB/s, Write Speed up to 6,900 MB/s, Next Gen TLC 3D NAND, WD_BLACK DASHBOARD, Up to 1,200TBW, For Laptops, handheld gaming devices",
-     "price": 309.0,
-     "was": 309.0,
-     "delivery": 0.0,
-     "landed": 309.0,
-     "ni": "assumed",
-     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
-     "stock": "InStock",
-     "in_stock": true,
-     "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/1751/offer/B0DN6ZQ3PD?client_id=1551"
-    },
     {
      "shop": "AWD-IT",
      "display": "AWD-IT",
@@ -6090,11 +6069,27 @@
      "in_stock": false,
      "source": "direct",
      "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
+    },
+    {
+     "shop": "Amazon.co.uk",
+     "display": "Amazon UK",
+     "sku": "B0DN6ZQ3PD",
+     "name": "WD_BLACK SN7100 2TB NVMe SSD, M.2 2280, Read speeds up to 7250 MB/s, Write Speed up to 6,900 MB/s, Next Gen TLC 3D NAND, WD_BLACK DASHBOARD, Up to 1,200TBW, For Laptops, handheld gaming devices",
+     "price": 344.86,
+     "was": 344.86,
+     "delivery": 0.0,
+     "landed": 344.86,
+     "ni": "assumed",
+     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
+     "stock": "Backorder",
+     "in_stock": false,
+     "source": "pricespy",
+     "url": "https://pricespy.co.uk/go-to-shop/1751/offer/B0DN6ZQ3PD?client_id=1551"
     }
    ],
-   "checked": "2026-11-30T07:55:43Z",
+   "checked": "2026-11-30T18:59:06Z",
    "live": "live",
-   "extra": 63.01,
+   "extra": 37.0,
    "fit_ok": true,
    "fit_problems": []
   },
@@ -6146,9 +6141,9 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-11-30T07:55:46Z",
+   "checked": "2026-11-30T18:59:09Z",
    "live": "live",
-   "extra": -6.0,
+   "extra": 1.1,
    "fit_ok": true,
    "fit_problems": []
   },
@@ -6260,9 +6255,9 @@
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/537-E69-D4E?client_id=1551"
     }
    ],
-   "checked": "2026-11-30T07:55:48Z",
+   "checked": "2026-11-30T18:59:11Z",
    "live": "live",
-   "extra": 92.0,
+   "extra": 20.0,
    "fit_ok": true,
    "fit_problems": []
   }
@@ -6383,6 +6378,13 @@
   }
  ],
  "events": [
+  {
+   "ts": "2026-11-30T18:58:25Z",
+   "level": "info",
+   "type": "rise",
+   "part": "gpu",
+   "text": "GPU up £72.00 to £899.99 at Overclockers UK"
+  },
   {
    "ts": "2026-11-28T07:55:45Z",
    "level": "alert",
@@ -6808,6 +6810,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-11-30T07:55:51Z"
+  "built": "2026-11-30T18:59:15Z"
  }
 }
