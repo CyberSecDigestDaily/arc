@@ -4,8 +4,8 @@
   "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
   "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
   "site": "https://cybersecdigestdaily.github.io/arc/",
-  "updated": "2026-11-29",
-  "last_sweep": "2026-11-29T07:49:40Z",
+  "updated": "2026-11-30",
+  "last_sweep": "2026-11-30T07:50:04Z",
   "baseline": {
     "date": "2026-10-22",
     "label": "22 Oct plan",
@@ -1606,14 +1606,6 @@
   "feedback_log": [],
   "log": [
     {
-      "date": "2026-10-30",
-      "text": "Sweep: prices unchanged at the picks. Overclockers UK's Crucial P310 2TB is back in stock at £229.99 (Amazon UK's £199.99 stays the pick). Re-checked Computer Orbit (screen still out of stock) and Microsoft Store (£119.99); the Amazon Prime prices are 4 days old because the morning Amazon check hasn't run. No feedback emails, no new swap ideas."
-    },
-    {
-      "date": "2026-10-30",
-      "text": "Swap idea s3 (ASUS Prime RX 9070 XT OC) expired: Amazon UK now asks £799.99, the same as the Reaper, so it no longer saves £10. The 26 Oct Amazon Prime prices went stale, so the cooler, fans and Windows fall back to Computer Orbit and Microsoft Store (about £9.70 more) until the Amazon check runs again."
-    },
-    {
       "date": "2026-10-31",
       "text": "Sweep: prices unchanged. Re-checked Overclockers UK (all 11 prices unchanged; D33 still pre-order) and Watercooling UK (D33 black £79.91, 50 in stock); Computer Orbit's front screen still out of stock. Currys RAM page blocked today, so its 27 Oct £489 entry stays."
     },
@@ -1844,6 +1836,14 @@
     {
       "date": "2026-11-29",
       "text": "AWD-IT delivery pages still give no Northern Ireland price. Amazon Prime prices still from 26 Oct (Amazon check has not run). No feedback emails."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Sweep: no price changes at the picks apart from the PSU, £82.99 at Amazon UK (down £3). Motherboard still pre-order at Scan (awaiting ETA) and Overclockers UK and out of stock at AWD-IT; Box shows it at £169.86 with an add-to-basket button but its NI delivery is still unconfirmed and PriceSpy does not list it."
+    },
+    {
+      "date": "2026-11-30",
+      "text": "Checker healthy (PriceSpy 10/10, no errors). Amazon Prime prices still from 26 Oct (Amazon check has not run). Currys RAM page still blocked. KLEVV Urbane V RGB CL28 black is £518.99 at Overclockers UK, dearer than the pick, so no swap idea. No feedback emails."
     }
   ],
   "amazon_leads": []
