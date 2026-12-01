@@ -5,7 +5,7 @@
   "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
   "site": "https://cybersecdigestdaily.github.io/arc/",
   "updated": "2026-12-01",
-  "last_sweep": "2026-12-01T07:51:10Z",
+  "last_sweep": "2026-12-01T08:05:09Z",
   "baseline": {
     "date": "2026-10-22",
     "label": "22 Oct plan",
@@ -1193,8 +1193,9 @@
         "colour": "black"
       },
       "why": "The same RX 9070 XT chip and 16GB as the Reaper in ASUS's black Prime OC, sold by Amazon UK at £749.99 with free delivery, about £150 under the Reaper's £899.99. It is 312mm long and 50mm thick, so it fits the D33 and clears the bottom fans (75mm of 95mm). Trade-off: it takes three 8-pin power plugs instead of two, so check the PSU's PCIe leads.",
-      "status": "pending",
-      "added": "2026-12-01"
+      "status": "expired",
+      "added": "2026-12-01",
+      "decided": "2026-12-01"
     },
     {
       "id": "s10",
@@ -1239,8 +1240,9 @@
         "colour": "black"
       },
       "why": "The same RX 9070 XT chip and 16GB in Gigabyte's black triple-fan Gaming OC, sold by Amazon UK at £757.99 with free delivery, about £142 under the Reaper. At 288mm long and 56mm thick it fits the D33 and the bottom fans (81mm of 95mm). Trade-off: a thicker card with three 8-pin plugs.",
-      "status": "pending",
-      "added": "2026-12-01"
+      "status": "expired",
+      "added": "2026-12-01",
+      "decided": "2026-12-01"
     },
     {
       "id": "s11",
@@ -1287,8 +1289,9 @@
         "colour": "black"
       },
       "why": "The same RX 9070 XT chip and 16GB in Sapphire's black triple-fan Pulse, sold by Amazon UK at £799.99 with free delivery, £100 under the Reaper. At 320mm long and 61.6mm thick it fits the D33 and clears the bottom fans (87mm of 95mm), and uses two 8-pin plugs like the Reaper. Trade-off: a chunkier 3-slot card with less room above the bottom fans.",
-      "status": "pending",
-      "added": "2026-12-01"
+      "status": "expired",
+      "added": "2026-12-01",
+      "decided": "2026-12-01"
     }
   ],
   "upgrades": [
@@ -1451,14 +1454,6 @@
         "checked_on": "2026-12-01",
         "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
         "note": "£169.99 inc VAT, 'Pre Order', item currently awaiting an ETA (PriceSpy wrongly shows it in stock)"
-      },
-      {
-        "retailer": "Amazon.co.uk",
-        "price": 169.99,
-        "in_stock": true,
-        "checked_on": "2026-12-01",
-        "url": "https://pricespy.co.uk/product.php?p=14661306",
-        "note": "£169.99, in stock, sold by Amazon UK (PriceSpy product page; Amazon can't be read directly)"
       }
     ],
     "ram": [
@@ -1741,36 +1736,6 @@
         "url": "https://www.scan.co.uk/products/xfx-swift-amd-radeon-rx-9070xt-triple-fan-gaming-edition-with-16gb-gddr6",
         "note": "£839.99 inc VAT, 'Low stock', free delivery on this item"
       }
-    ],
-    "s9": [
-      {
-        "retailer": "Amazon.co.uk",
-        "price": 749.99,
-        "in_stock": true,
-        "checked_on": "2026-12-01",
-        "url": "https://pricespy.co.uk/product.php?p=14364979",
-        "note": "£749.99, in stock, sold by Amazon UK (from the PriceSpy product page; Amazon can't be read directly)"
-      }
-    ],
-    "s10": [
-      {
-        "retailer": "Amazon.co.uk",
-        "price": 757.99,
-        "in_stock": true,
-        "checked_on": "2026-12-01",
-        "url": "https://pricespy.co.uk/product.php?p=14365072",
-        "note": "£757.99, in stock, sold by Amazon UK (from the PriceSpy product page; Amazon can't be read directly)"
-      }
-    ],
-    "s11": [
-      {
-        "retailer": "Amazon.co.uk",
-        "price": 799.99,
-        "in_stock": true,
-        "checked_on": "2026-12-01",
-        "url": "https://pricespy.co.uk/product.php?p=14495834",
-        "note": "£799.99, in stock, sold by Amazon UK (from the PriceSpy product page; Amazon can't be read directly)"
-      }
     ]
   },
   "feedback_log": [],
@@ -2009,11 +1974,11 @@
     },
     {
       "date": "2026-12-01",
-      "text": "Sweep: GPU Reaper is £899.99 at both Overclockers UK and Scan (Scan's £827.99 has gone). Three cheaper black RX 9070 XT cards sold by Amazon UK added as swap ideas: s9 ASUS Prime OC £749.99, s10 Gigabyte Gaming OC £757.99, s11 Sapphire Pulse £799.99."
+      "text": "Sweep: GPU Reaper is £899.99 at both Overclockers UK and Scan (Scan's £827.99 has gone). Swap ideas s9-s11 (ASUS Prime OC, Gigabyte Gaming OC, Sapphire Pulse at Amazon UK) were added from PriceSpy's page but withdrawn the same morning: the checker read Amazon at £938.59 and £899.99, so the lower prices were not real."
     },
     {
       "date": "2026-12-01",
-      "text": "Motherboard back in stock at Amazon UK (£169.99) on PriceSpy; still pre-order at Scan and Overclockers UK. Corsair RM850e back in stock at Computer Orbit (£119). Overclockers, Scan GPU and AWD-IT pages blocked today. Amazon Prime prices still from 26 Oct. No feedback emails."
+      "text": "Motherboard still pre-order at Scan and Overclockers UK; Amazon UK's £169.99 stock not confirmed by the checker. Corsair RM850e back in stock at Computer Orbit (£119). Overclockers, Scan GPU and AWD-IT pages blocked today. Amazon Prime prices still from 26 Oct. No feedback emails."
     }
   ],
   "amazon_leads": []
