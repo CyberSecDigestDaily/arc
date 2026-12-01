@@ -4,8 +4,8 @@
   "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
   "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
   "site": "https://cybersecdigestdaily.github.io/arc/",
-  "updated": "2026-11-30",
-  "last_sweep": "2026-11-30T07:50:04Z",
+  "updated": "2026-12-01",
+  "last_sweep": "2026-12-01T07:51:10Z",
   "baseline": {
     "date": "2026-10-22",
     "label": "22 Oct plan",
@@ -1157,6 +1157,138 @@
       "status": "expired",
       "added": "2026-11-27",
       "decided": "2026-11-28"
+    },
+    {
+      "id": "s9",
+      "part": "gpu",
+      "name": "ASUS Prime Radeon RX 9070 XT OC 16GB",
+      "pricespy": 14364979,
+      "match": {
+        "must": [
+          "9070\\s?XT",
+          "prime"
+        ],
+        "not": [
+          "\\bwhite\\b",
+          "\\bGRE\\b",
+          "\\bTUF\\b",
+          "\\bbundle\\b",
+          "\\+\\s*(asus|msi|gigabyte|asrock|amd|ryzen|intel|corsair|kingston|g\\.?skill|crucial|samsung|wd|western digital|seagate|nzxt|be quiet|noctua|cooler|motherboard|cpu|processor|ram|memory|graphics)\\b",
+          "\\bupgrade\\b"
+        ]
+      },
+      "offers": [
+        {
+          "retailer": "Amazon.co.uk",
+          "url": "https://pricespy.co.uk/product.php?p=14364979",
+          "check": "manual"
+        }
+      ],
+      "spec": {
+        "length_mm": 312,
+        "thickness_mm": 50,
+        "slots": 2.5,
+        "power": "3× 8-pin",
+        "vram": "16GB GDDR6",
+        "colour": "black"
+      },
+      "why": "The same RX 9070 XT chip and 16GB as the Reaper in ASUS's black Prime OC, sold by Amazon UK at £749.99 with free delivery, about £150 under the Reaper's £899.99. It is 312mm long and 50mm thick, so it fits the D33 and clears the bottom fans (75mm of 95mm). Trade-off: it takes three 8-pin power plugs instead of two, so check the PSU's PCIe leads.",
+      "status": "pending",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "s10",
+      "part": "gpu",
+      "name": "Gigabyte Radeon RX 9070 XT Gaming OC 16GB",
+      "pricespy": 14365072,
+      "match": {
+        "must": [
+          "9070\\s?XT",
+          "gaming\\s?oc"
+        ],
+        "not": [
+          "\\bwhite\\b",
+          "\\bice\\b",
+          "\\baorus\\b",
+          "\\belite\\b",
+          "\\bGRE\\b",
+          "\\bbundle\\b",
+          "\\+\\s*(asus|msi|gigabyte|asrock|amd|ryzen|intel|corsair|kingston|g\\.?skill|crucial|samsung|wd|western digital|seagate|nzxt|be quiet|noctua|cooler|motherboard|cpu|processor|ram|memory|graphics)\\b",
+          "\\bupgrade\\b"
+        ]
+      },
+      "offers": [
+        {
+          "retailer": "Amazon.co.uk",
+          "url": "https://pricespy.co.uk/product.php?p=14365072",
+          "check": "manual"
+        },
+        {
+          "retailer": "Computer Orbit",
+          "sku": "GV-R9070XTGAMING OC-16GD",
+          "check": "shopify",
+          "url": "https://computerorbit.com/products/gigabyte-rx-9070-xt-gaming-oc-16gb-graphics-card"
+        }
+      ],
+      "spec": {
+        "length_mm": 288,
+        "thickness_mm": 56,
+        "slots": 3,
+        "power": "3× 8-pin",
+        "vram": "16GB GDDR6",
+        "colour": "black"
+      },
+      "why": "The same RX 9070 XT chip and 16GB in Gigabyte's black triple-fan Gaming OC, sold by Amazon UK at £757.99 with free delivery, about £142 under the Reaper. At 288mm long and 56mm thick it fits the D33 and the bottom fans (81mm of 95mm). Trade-off: a thicker card with three 8-pin plugs.",
+      "status": "pending",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "s11",
+      "part": "gpu",
+      "name": "Sapphire Pulse Radeon RX 9070 XT 16GB",
+      "pricespy": 14495834,
+      "match": {
+        "must": [
+          "9070\\s?XT",
+          "pulse"
+        ],
+        "not": [
+          "\\bwhite\\b",
+          "\\bGRE\\b",
+          "\\bnitro\\b",
+          "\\bpure\\b",
+          "\\bbundle\\b",
+          "\\bused\\b",
+          "\\brefurb",
+          "\\+\\s*(asus|msi|gigabyte|asrock|amd|ryzen|intel|corsair|kingston|g\\.?skill|crucial|samsung|wd|western digital|seagate|nzxt|be quiet|noctua|cooler|motherboard|cpu|processor|ram|memory|graphics)\\b",
+          "\\bupgrade\\b"
+        ]
+      },
+      "offers": [
+        {
+          "retailer": "Amazon.co.uk",
+          "sku": "B0DRPRZMK2",
+          "check": "manual",
+          "url": "https://pricespy.co.uk/product.php?p=14495834"
+        },
+        {
+          "retailer": "Scan",
+          "sku": "LN154765",
+          "check": "manual",
+          "url": "https://www.scan.co.uk/products/sapphire-radeon-rx-9070-xt-pulse-16gb-gddr6-graphics-card-rdna-4-4096-streams-2970-boost"
+        }
+      ],
+      "spec": {
+        "length_mm": 320,
+        "thickness_mm": 61.6,
+        "slots": 3,
+        "power": "2× 8-pin",
+        "vram": "16GB GDDR6",
+        "colour": "black"
+      },
+      "why": "The same RX 9070 XT chip and 16GB in Sapphire's black triple-fan Pulse, sold by Amazon UK at £799.99 with free delivery, £100 under the Reaper. At 320mm long and 61.6mm thick it fits the D33 and clears the bottom fans (87mm of 95mm), and uses two 8-pin plugs like the Reaper. Trade-off: a chunkier 3-slot card with less room above the bottom fans.",
+      "status": "pending",
+      "added": "2026-12-01"
     }
   ],
   "upgrades": [
@@ -1316,9 +1448,17 @@
         "retailer": "Scan",
         "price": 169.99,
         "in_stock": false,
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-12-01",
         "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
-        "note": "£169.99 inc VAT, 'Pre Order', item currently awaiting an ETA"
+        "note": "£169.99 inc VAT, 'Pre Order', item currently awaiting an ETA (PriceSpy wrongly shows it in stock)"
+      },
+      {
+        "retailer": "Amazon.co.uk",
+        "price": 169.99,
+        "in_stock": true,
+        "checked_on": "2026-12-01",
+        "url": "https://pricespy.co.uk/product.php?p=14661306",
+        "note": "£169.99, in stock, sold by Amazon UK (PriceSpy product page; Amazon can't be read directly)"
       }
     ],
     "ram": [
@@ -1350,11 +1490,11 @@
       },
       {
         "retailer": "Scan",
-        "price": 827.99,
+        "price": 899.99,
         "in_stock": true,
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-12-01",
         "url": "https://www.scan.co.uk/products/powercolor-radeon-rx-9070-xt-reaper-16gb-gddr6-graphics-card-rdna4-4096-streams-2970mhz-boost",
-        "note": "£827.99 inc VAT (was £959.99), 'In stock', LN154545 / RX9070XT 16G-A"
+        "note": "£899.99, in stock (PriceSpy product page; Scan's own page blocked today). Was £827.99 on 29 Nov"
       }
     ],
     "ssd": [
@@ -1362,9 +1502,9 @@
         "retailer": "CCL",
         "price": 245.99,
         "in_stock": true,
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-12-01",
         "url": "https://www.cclonline.com/ct2000p310ssd8-2tb-crucial-p310-m-2-2280-pci-express-4-0-x4-nvme-solid-state-drive-463644/",
-        "note": "£245.99 INC VAT, 10+ in stock"
+        "note": "£245.99 INC VAT, '10+ In Stock Now'"
       }
     ],
     "psu": [
@@ -1377,20 +1517,20 @@
         "note": "£85.00, sold out (no restock date)"
       },
       {
-        "retailer": "Computer Orbit",
-        "price": 119.0,
-        "in_stock": false,
-        "checked_on": "2026-11-29",
-        "url": "https://computerorbit.com/products/850w-corsair-rm850e-v3-2025-atx-3-1-modular-psu",
-        "note": "£119.00, sold out (Shopify product data); £5 NI delivery under £75, free over"
-      },
-      {
         "retailer": "CCL",
         "price": 85.99,
         "in_stock": true,
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-12-01",
         "url": "https://www.cclonline.com/cp-9020296-uk-850w-corsair-rm850e-modular-psu-476563/",
         "note": "£85.99 INC VAT, '20 In Stock Now'; Corsair RM850e (2025) CP-9020296-UK"
+      },
+      {
+        "retailer": "Computer Orbit",
+        "price": 119.0,
+        "in_stock": true,
+        "checked_on": "2026-12-01",
+        "url": "https://computerorbit.com/products/850w-corsair-rm850e-v3-2025-atx-3-1-modular-psu",
+        "note": "£119.00, available again (Shopify product data); £5 NI delivery under £75, free over"
       }
     ],
     "case": [
@@ -1406,15 +1546,15 @@
         "retailer": "Watercooling UK",
         "price": 74.32,
         "in_stock": true,
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-12-01",
         "url": "https://www.watercoolinguk.co.uk/product/jonsbo-d33-std-pc-case-mini-case-matx-tempered-glass-black/",
-        "note": "£74.32 inc VAT (£61.93 ex VAT), 51 in stock"
+        "note": "£74.32 inc VAT (£61.93 ex VAT), 51 in stock; Black Friday offer ends 6 Dec (was £79.91)"
       },
       {
         "retailer": "Computer Orbit",
         "price": 79.0,
         "in_stock": false,
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-12-01",
         "url": "https://computerorbit.com/products/jonsbo-d33-std-tempered-glass-matx-case-black",
         "note": "£79.00, sold out (Shopify product data); £5 NI delivery under £75, free over"
       }
@@ -1433,7 +1573,7 @@
         "retailer": "Computer Orbit",
         "price": 85.0,
         "in_stock": true,
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-12-01",
         "url": "https://computerorbit.com/products/thermalright-frozen-warframe-360-ultra-black-argb-lcd-aio-liquid-cooler",
         "note": "£85.00, available (Shopify product data); £5 NI delivery under £75, free over"
       }
@@ -1452,9 +1592,9 @@
         "retailer": "Computer Orbit",
         "price": 35.0,
         "in_stock": false,
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-12-01",
         "url": "https://computerorbit.com/products/thermalright-trofeo-vision-9-16-lcd-black-display",
-        "note": "£35.00, sold out (Shopify product data); £5 NI delivery under £75, free over"
+        "note": "£35.00, out of stock; £5 NI delivery under £75, free over"
       }
     ],
     "fans_bottom": [
@@ -1480,9 +1620,9 @@
         "retailer": "Computer Orbit",
         "price": 19.0,
         "in_stock": true,
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-12-01",
         "url": "https://computerorbit.com/products/thermalright-tl-m12qr-x3-black-a-rgb-reverse-120mm-pwm-triple-pack",
-        "note": "£19.00, available (Shopify product data); £5 NI delivery under £75, free over"
+        "note": "£19.00, in stock; £5 NI delivery under £75, free over"
       }
     ],
     "fans_front": [
@@ -1499,9 +1639,9 @@
         "retailer": "Computer Orbit",
         "price": 19.0,
         "in_stock": true,
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-12-01",
         "url": "https://computerorbit.com/products/thermalright-tl-m12q-x3-black-a-rgb-120mm-pwm-triple-pack",
-        "note": "£19.00, available (Shopify product data); £5 NI delivery under £75, free over"
+        "note": "£19.00, in stock; £5 NI delivery under £75, free over"
       }
     ],
     "splitter": [
@@ -1537,7 +1677,7 @@
         "retailer": "Microsoft Store",
         "price": 119.99,
         "in_stock": true,
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-12-01",
         "url": "https://www.microsoft.com/en-gb/d/windows-11-home/dg7gmgf0krt0",
         "note": "Windows 11 Home (Download), £119.99, digital download"
       }
@@ -1577,9 +1717,9 @@
         "retailer": "Computer Orbit",
         "price": 79.0,
         "in_stock": true,
-        "checked_on": "2026-11-29",
+        "checked_on": "2026-12-01",
         "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler",
-        "note": "£79.00, available (Shopify product data); £5 NI delivery under £75, free over"
+        "note": "£79.00, in stock; £5 NI delivery under £75, free over"
       }
     ],
     "s7": [
@@ -1601,18 +1741,40 @@
         "url": "https://www.scan.co.uk/products/xfx-swift-amd-radeon-rx-9070xt-triple-fan-gaming-edition-with-16gb-gddr6",
         "note": "£839.99 inc VAT, 'Low stock', free delivery on this item"
       }
+    ],
+    "s9": [
+      {
+        "retailer": "Amazon.co.uk",
+        "price": 749.99,
+        "in_stock": true,
+        "checked_on": "2026-12-01",
+        "url": "https://pricespy.co.uk/product.php?p=14364979",
+        "note": "£749.99, in stock, sold by Amazon UK (from the PriceSpy product page; Amazon can't be read directly)"
+      }
+    ],
+    "s10": [
+      {
+        "retailer": "Amazon.co.uk",
+        "price": 757.99,
+        "in_stock": true,
+        "checked_on": "2026-12-01",
+        "url": "https://pricespy.co.uk/product.php?p=14365072",
+        "note": "£757.99, in stock, sold by Amazon UK (from the PriceSpy product page; Amazon can't be read directly)"
+      }
+    ],
+    "s11": [
+      {
+        "retailer": "Amazon.co.uk",
+        "price": 799.99,
+        "in_stock": true,
+        "checked_on": "2026-12-01",
+        "url": "https://pricespy.co.uk/product.php?p=14495834",
+        "note": "£799.99, in stock, sold by Amazon UK (from the PriceSpy product page; Amazon can't be read directly)"
+      }
     ]
   },
   "feedback_log": [],
   "log": [
-    {
-      "date": "2026-10-31",
-      "text": "Sweep: prices unchanged. Re-checked Overclockers UK (all 11 prices unchanged; D33 still pre-order) and Watercooling UK (D33 black £79.91, 50 in stock); Computer Orbit's front screen still out of stock. Currys RAM page blocked today, so its 27 Oct £489 entry stays."
-    },
-    {
-      "date": "2026-10-31",
-      "text": "Amazon Prime prices are still from 26 Oct (the morning Amazon check hasn't run since). Black DDR5-6000 CL28 kits elsewhere are £550+, so no RAM swap. No feedback emails, no new swap ideas."
-    },
     {
       "date": "2026-11-01",
       "text": "Sweep: prices unchanged at the picks except the PSU, now £112.99 at Amazon UK (down £6.01). Re-checked Computer Orbit (cooler £85, fans £19 each, RM850e £119; front screen still out of stock) and Microsoft Store (£119.99). Currys RAM page blocked again, so its 27 Oct entry stays."
@@ -1844,6 +2006,14 @@
     {
       "date": "2026-11-30",
       "text": "Checker healthy (PriceSpy 10/10, no errors). Amazon Prime prices still from 26 Oct (Amazon check has not run). Currys RAM page still blocked. KLEVV Urbane V RGB CL28 black is £518.99 at Overclockers UK, dearer than the pick, so no swap idea. No feedback emails."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Sweep: GPU Reaper is £899.99 at both Overclockers UK and Scan (Scan's £827.99 has gone). Three cheaper black RX 9070 XT cards sold by Amazon UK added as swap ideas: s9 ASUS Prime OC £749.99, s10 Gigabyte Gaming OC £757.99, s11 Sapphire Pulse £799.99."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Motherboard back in stock at Amazon UK (£169.99) on PriceSpy; still pre-order at Scan and Overclockers UK. Corsair RM850e back in stock at Computer Orbit (£119). Overclockers, Scan GPU and AWD-IT pages blocked today. Amazon Prime prices still from 26 Oct. No feedback emails."
     }
   ],
   "amazon_leads": []
