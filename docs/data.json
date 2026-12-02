@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-02T02:02:09Z",
+ "generated": "2026-12-02T07:56:49Z",
  "today": "2026-12-02",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
  "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
  "site": "https://cybersecdigestdaily.github.io/arc/",
- "updated": "2026-12-01",
- "last_sweep": "2026-12-01T08:05:09Z",
+ "updated": "2026-12-02",
+ "last_sweep": "2026-12-02T07:51:50Z",
  "baseline": {
   "date": "2026-10-22",
   "label": "22 Oct plan",
@@ -214,12 +214,12 @@
   }
  },
  "run": {
-  "started": "2026-12-02T02:02:09Z",
+  "started": "2026-12-02T07:56:49Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-12-02T02:03:02Z"
+  "finished": "2026-12-02T07:57:38Z"
  },
  "totals": {
   "parts_total": 13,
@@ -387,7 +387,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-02T02:02:10Z",
+   "checked": "2026-12-02T07:56:49Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -865,7 +865,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-02T02:02:14Z",
+   "checked": "2026-12-02T07:56:53Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -1286,7 +1286,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-02T02:02:16Z",
+   "checked": "2026-12-02T07:56:55Z",
    "best": {
     "shop": "Scan",
     "display": "Scan",
@@ -1300,8 +1300,8 @@
     "in_stock": false,
     "source": "verified",
     "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
-    "checked_on": "2026-12-01",
-    "note": "£169.99 inc VAT, 'Pre Order', item currently awaiting an ETA (PriceSpy wrongly shows it in stock)"
+    "checked_on": "2026-12-02",
+    "note": "£169.99, pre-order, \"Item currently awaiting an ETA\""
    },
    "offers": [
     {
@@ -1317,8 +1317,8 @@
      "in_stock": false,
      "source": "verified",
      "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
-     "checked_on": "2026-12-01",
-     "note": "£169.99 inc VAT, 'Pre Order', item currently awaiting an ETA (PriceSpy wrongly shows it in stock)"
+     "checked_on": "2026-12-02",
+     "note": "£169.99, pre-order, \"Item currently awaiting an ETA\""
     },
     {
      "shop": "Overclockers",
@@ -1358,14 +1358,14 @@
     "in_stock": false,
     "source": "verified",
     "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
-    "checked_on": "2026-12-01",
-    "note": "£169.99 inc VAT, 'Pre Order', item currently awaiting an ETA (PriceSpy wrongly shows it in stock)"
+    "checked_on": "2026-12-02",
+    "note": "£169.99, pre-order, \"Item currently awaiting an ETA\""
    },
    "pick_differs": false,
    "change": {
     "vs_yesterday": 0.0,
     "vs_baseline": 0.0,
-    "vs_prev_run": 42.04
+    "vs_prev_run": 0.0
    },
    "low": {
     "price": 169.86,
@@ -1697,7 +1697,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-02T02:02:20Z",
+   "checked": "2026-12-02T07:56:59Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2106,7 +2106,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-02T02:02:25Z",
+   "checked": "2026-12-02T07:57:03Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2247,7 +2247,7 @@
    "change": {
     "vs_yesterday": 20.0,
     "vs_baseline": 170.0,
-    "vs_prev_run": 20.0
+    "vs_prev_run": 0.0
    },
    "low": {
     "price": 749.99,
@@ -2576,7 +2576,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-02T02:02:30Z",
+   "checked": "2026-12-02T07:57:08Z",
    "best": {
     "shop": "CCL",
     "display": "CCL",
@@ -2613,12 +2613,12 @@
     {
      "shop": "Amazon.co.uk",
      "display": "Amazon UK",
-     "sku": "B0DKH285B6",
-     "name": "Crucial P310 2TB M.2 (2280) PCIe Gen 4 NVMe SSD",
-     "price": 291.26,
-     "was": 291.26,
+     "sku": "B0DC8RVRBZ",
+     "name": "Crucial P310 2TB SSD M.2 2280 NVMe PCIe Gen4, Up to 7,100MB/s, Laptop & Desktop (PC) Compatible, Internal Solid State Drive - CT2000P310SSD801",
+     "price": 278.03,
+     "was": 278.03,
      "delivery": 0.0,
-     "landed": 291.26,
+     "landed": 278.03,
      "ni": "assumed",
      "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
      "stock": "InStock",
@@ -2662,7 +2662,7 @@
    "unvetted": [],
    "amazon_check": [],
    "excluded": {
-    "marketplace": 8,
+    "marketplace": 10,
     "used": 1,
     "other_variant": 0,
     "untrusted_feed": 0
@@ -3017,7 +3017,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-02T02:02:33Z",
+   "checked": "2026-12-02T07:57:10Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -3081,21 +3081,6 @@
      "in_stock": false,
      "source": "direct",
      "url": "https://computerorbit.com/products/850w-corsair-rm850e-v3-2025-atx-3-1-modular-psu"
-    },
-    {
-     "shop": "Overclockers",
-     "display": "Overclockers UK",
-     "sku": "POW-CRS-03875",
-     "name": "Corsair RMe Series RM850e 850W ATX 3.1 PCIe 5.1 Cybenetics Gold Modular Power Supply",
-     "price": 119.99,
-     "delivery": 19.99,
-     "landed": 139.98,
-     "ni": "verified",
-     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
-     "stock": "SoldOut",
-     "in_stock": false,
-     "source": "direct",
-     "url": "https://www.overclockers.co.uk/corsair-rme-series-rm850e-850w-atx-3.1-pcie-5.1-cybenetics-gold-modular-power-supply/POW-CRS-03875.html"
     }
    ],
    "unvetted": [],
@@ -3457,7 +3442,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-02T02:02:38Z",
+   "checked": "2026-12-02T07:57:14Z",
    "best": {
     "shop": "Watercooling UK",
     "display": "Watercooling UK",
@@ -3881,7 +3866,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-02T02:02:40Z",
+   "checked": "2026-12-02T07:57:16Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -4300,7 +4285,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-02T02:02:41Z",
+   "checked": "2026-12-02T07:57:18Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4712,7 +4697,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-02T02:02:42Z",
+   "checked": "2026-12-02T07:57:19Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5120,7 +5105,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-02T02:02:44Z",
+   "checked": "2026-12-02T07:57:21Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -5528,7 +5513,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-02T02:02:46Z",
+   "checked": "2026-12-02T07:57:23Z",
    "best": {
     "shop": "Microsoft Store",
     "display": "Microsoft Store",
@@ -6224,7 +6209,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/431-776-15A?client_id=1551"
     }
    ],
-   "checked": "2026-12-02T02:02:49Z",
+   "checked": "2026-12-02T07:57:25Z",
    "live": "live",
    "extra": 70.0,
    "fit_ok": true,
@@ -6293,10 +6278,10 @@
      "display": "Amazon UK",
      "sku": "B0DN6ZQ3PD",
      "name": "WD_BLACK SN7100 2TB NVMe SSD, M.2 2280, Read speeds up to 7250 MB/s, Write Speed up to 6,900 MB/s, Next Gen TLC 3D NAND, WD_BLACK DASHBOARD, Up to 1,200TBW, For Laptops, handheld gaming devices",
-     "price": 343.73,
-     "was": 343.73,
+     "price": 342.73,
+     "was": 342.73,
      "delivery": 0.0,
-     "landed": 343.73,
+     "landed": 342.73,
      "ni": "assumed",
      "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
      "stock": "Backorder",
@@ -6305,7 +6290,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/1751/offer/B0DN6ZQ3PD?client_id=1551"
     }
    ],
-   "checked": "2026-12-02T02:02:53Z",
+   "checked": "2026-12-02T07:57:29Z",
    "live": "live",
    "extra": 37.0,
    "fit_ok": true,
@@ -6359,7 +6344,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-02T02:02:57Z",
+   "checked": "2026-12-02T07:57:33Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -6473,7 +6458,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15135/offer/7833287?client_id=1551"
     }
    ],
-   "checked": "2026-12-02T02:02:59Z",
+   "checked": "2026-12-02T07:57:35Z",
    "live": "live",
    "extra": 0.0,
    "fit_ok": true,
@@ -6893,14 +6878,6 @@
  ],
  "log": [
   {
-   "date": "2026-11-11",
-   "text": "Sweep: re-checked Computer Orbit (cooler £85, fans £19 each, RM850e £119; front screen still sold out), Microsoft Store (£119.99) and Overclockers UK (P310 2TB still sold out at £229.99), all unchanged. The RM850e is no longer sold by Amazon UK itself, so the PSU pick moved to Computer Orbit (+£6.78)."
-  },
-  {
-   "date": "2026-11-11",
-   "text": "Overclockers UK's black RX 9070 XT cards checked directly: Reaper, ASUS Prime OC and ASRock Challenger OC all £799.99, others £829.99+, so no cheaper GPU swap. Amazon Prime prices are still from 26 Oct (the morning Amazon check hasn't run since). s4 and s5 still stand. No feedback emails."
-  },
-  {
    "date": "2026-11-12",
    "text": "Sweep: re-checked Overclockers UK (7500X3D £199.99, KLEVV RAM £479.99, RM850e £119.99, splitter £0.85; B850M Mortar and D33 still pre-order) and Watercooling UK (D33 black £79.91, 50 in stock), all unchanged. Upgrade u1 (Ryzen 7 7800X3D) is back up to £364.99 at Overclockers UK. Currys RAM page blocked again."
   },
@@ -7051,11 +7028,19 @@
   {
    "date": "2026-12-01",
    "text": "Motherboard still pre-order at Scan and Overclockers UK; Amazon UK's £169.99 stock not confirmed by the checker. Corsair RM850e back in stock at Computer Orbit (£119). Overclockers, Scan GPU and AWD-IT pages blocked today. Amazon Prime prices still from 26 Oct. No feedback emails."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Sweep: GPU Reaper up to £919.99 at Overclockers UK and £959.99 at Scan. Overclockers' RM850e (2025) listing is discontinued, so that offer was removed (Overclockers now only lists the 2026 Platinum RM850e). Hellhound upgrade up to £989.99; 7800X3D still £259.99."
+  },
+  {
+   "date": "2026-12-02",
+   "text": "Motherboard still pre-order at Scan (awaiting ETA) and Overclockers UK; MSI's UK store shows it unavailable. No black RX 9070 XT saves £10+ at a vetted shop: XFX Mercury OC black (£889.99 at Scan) is 72mm thick, too thick over the bottom fans. Amazon Prime prices still from 26 Oct. No feedback emails."
   }
  ],
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-02T02:03:02Z"
+  "built": "2026-12-02T07:57:38Z"
  }
 }
