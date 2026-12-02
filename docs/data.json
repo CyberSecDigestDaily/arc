@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T08:10:06Z",
- "today": "2026-12-01",
+ "generated": "2026-12-02T02:02:09Z",
+ "today": "2026-12-02",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
  "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
@@ -214,19 +214,19 @@
   }
  },
  "run": {
-  "started": "2026-12-01T08:10:06Z",
+  "started": "2026-12-02T02:02:09Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-12-01T08:10:59Z"
+  "finished": "2026-12-02T02:03:02Z"
  },
  "totals": {
   "parts_total": 13,
   "parts_left": 13,
   "paid": 0.0,
-  "remaining": 2390.53,
-  "delivery": 51.99,
+  "remaining": 2452.57,
+  "delivery": 50.18,
   "delivery_lines": [
    {
     "shop": "Overclockers UK",
@@ -237,7 +237,7 @@
      "case",
      "splitter"
     ],
-    "items": 1460.82,
+    "items": 1480.82,
     "cost": 19.99,
     "basis": "verified",
     "note": "DPD to NI; GPU, RAM and splitter in one order",
@@ -269,16 +269,16 @@
     "extra_parcel": null
    },
    {
-    "shop": "AWD-IT",
-    "key": "AWD-IT",
+    "shop": "Scan",
+    "key": "Scan",
     "parts": [
      "board"
     ],
-    "items": 127.95,
-    "cost": 15.0,
-    "basis": "unverified",
+    "items": 169.99,
+    "cost": 13.19,
+    "basis": "verified",
     "note": null,
-    "extra_parcel": null
+    "extra_parcel": 13.19
    },
    {
     "shop": "Microsoft Store",
@@ -319,12 +319,12 @@
     "extra_parcel": null
    }
   ],
-  "build_total": 2390.53,
+  "build_total": 2452.57,
   "baseline_parts": 2191.52,
-  "delta_vs_baseline": 199.01,
+  "delta_vs_baseline": 261.05,
   "missing": [],
   "budget": 2200,
-  "left_after_delivery": -242.52,
+  "left_after_delivery": -302.75,
   "basis": "Cheapest basket: one NI delivery per shop, free-delivery thresholds applied"
  },
  "phase1": {
@@ -387,7 +387,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-01T08:10:07Z",
+   "checked": "2026-12-02T02:02:10Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -506,7 +506,7 @@
    "excluded": {
     "marketplace": 8,
     "used": 1,
-    "other_variant": 1,
+    "other_variant": 0,
     "untrusted_feed": 1
    },
    "notes": [],
@@ -536,7 +536,7 @@
     "price": 199.99,
     "date": "2026-11-08",
     "retailer": "Overclockers UK",
-    "days": 41
+    "days": 42
    },
    "signals": [
     "near_low"
@@ -828,6 +828,13 @@
      199.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-02",
+     199.99,
+     199.99,
+     1,
+     "Amazon UK"
     ]
    ]
   },
@@ -858,7 +865,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-01T08:10:11Z",
+   "checked": "2026-12-02T02:02:14Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -949,7 +956,7 @@
     "price": 70.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 41
+    "days": 42
    },
    "signals": [
     "not_live"
@@ -1241,6 +1248,13 @@
      77.9,
      1,
      "Amazon UK (Prime)"
+    ],
+    [
+     "2026-12-02",
+     77.9,
+     77.9,
+     1,
+     "Amazon UK (Prime)"
     ]
    ]
   },
@@ -1272,55 +1286,39 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-01T08:10:14Z",
+   "checked": "2026-12-02T02:02:16Z",
    "best": {
-    "shop": "AWD-IT",
-    "display": "AWD-IT",
-    "sku": "003-MSI-B50",
-    "name": "MSI MAG B850M MORTAR WIFI AM5 Micro ATX Motherboard - Black - 911-7E61-008",
-    "price": 127.95,
-    "was": 127.95,
-    "delivery": 15.0,
-    "landed": 142.95,
-    "ni": "unverified",
-    "delivery_note": "NI delivery not confirmed yet (estimate used)",
+    "shop": "Scan",
+    "display": "Scan",
+    "name": "MSI MAG B850M Mortar WiFi",
+    "price": 169.99,
+    "delivery": 13.19,
+    "landed": 183.18,
+    "ni": "verified",
+    "delivery_note": "2-day service to NI",
     "stock": "OutOfStock",
     "in_stock": false,
-    "source": "pricespy",
-    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/003-MSI-B50?client_id=1551"
+    "source": "verified",
+    "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
+    "checked_on": "2026-12-01",
+    "note": "£169.99 inc VAT, 'Pre Order', item currently awaiting an ETA (PriceSpy wrongly shows it in stock)"
    },
    "offers": [
     {
-     "shop": "AWD-IT",
-     "display": "AWD-IT",
-     "sku": "003-MSI-B50",
-     "name": "MSI MAG B850M MORTAR WIFI AM5 Micro ATX Motherboard - Black - 911-7E61-008",
-     "price": 127.95,
-     "was": 127.95,
-     "delivery": 15.0,
-     "landed": 142.95,
-     "ni": "unverified",
-     "delivery_note": "NI delivery not confirmed yet (estimate used)",
-     "stock": "OutOfStock",
-     "in_stock": false,
-     "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/003-MSI-B50?client_id=1551"
-    },
-    {
      "shop": "Scan",
      "display": "Scan",
-     "sku": "160846",
-     "name": "MSI MAG B850M MORTAR WIFI AM5 DDR5 PCIe 5.0 ATX Motherboard",
+     "name": "MSI MAG B850M Mortar WiFi",
      "price": 169.99,
-     "was": 169.99,
      "delivery": 13.19,
      "landed": 183.18,
      "ni": "verified",
      "delivery_note": "2-day service to NI",
      "stock": "OutOfStock",
      "in_stock": false,
-     "source": "pricespy",
-     "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx"
+     "source": "verified",
+     "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
+     "checked_on": "2026-12-01",
+     "note": "£169.99 inc VAT, 'Pre Order', item currently awaiting an ETA (PriceSpy wrongly shows it in stock)"
     },
     {
      "shop": "Overclockers",
@@ -1348,37 +1346,35 @@
    },
    "notes": [],
    "pick": {
-    "shop": "AWD-IT",
-    "display": "AWD-IT",
-    "sku": "003-MSI-B50",
-    "name": "MSI MAG B850M MORTAR WIFI AM5 Micro ATX Motherboard - Black - 911-7E61-008",
-    "price": 127.95,
-    "was": 127.95,
-    "delivery": 15.0,
-    "landed": 142.95,
-    "ni": "unverified",
-    "delivery_note": "NI delivery not confirmed yet (estimate used)",
+    "shop": "Scan",
+    "display": "Scan",
+    "name": "MSI MAG B850M Mortar WiFi",
+    "price": 169.99,
+    "delivery": 13.19,
+    "landed": 183.18,
+    "ni": "verified",
+    "delivery_note": "2-day service to NI",
     "stock": "OutOfStock",
     "in_stock": false,
-    "source": "pricespy",
-    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/003-MSI-B50?client_id=1551"
+    "source": "verified",
+    "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
+    "checked_on": "2026-12-01",
+    "note": "£169.99 inc VAT, 'Pre Order', item currently awaiting an ETA (PriceSpy wrongly shows it in stock)"
    },
    "pick_differs": false,
    "change": {
     "vs_yesterday": 0.0,
-    "vs_baseline": -42.04,
-    "vs_prev_run": -42.04
+    "vs_baseline": 0.0,
+    "vs_prev_run": 42.04
    },
    "low": {
     "price": 169.86,
     "date": "2026-11-05",
     "retailer": "Amazon UK",
-    "days": 41
+    "days": 42
    },
    "signals": [
-    "soldout",
-    "below_sheet",
-    "ni_check"
+    "soldout"
    ],
    "history": [
     [
@@ -1667,6 +1663,13 @@
      169.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-02",
+     169.99,
+     183.18,
+     0,
+     "Scan"
     ]
    ]
   },
@@ -1694,7 +1697,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-01T08:10:19Z",
+   "checked": "2026-12-02T02:02:20Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -1749,7 +1752,7 @@
    "excluded": {
     "marketplace": 0,
     "used": 0,
-    "other_variant": 9,
+    "other_variant": 7,
     "untrusted_feed": 0
    },
    "notes": [],
@@ -1778,7 +1781,7 @@
     "price": 399.95,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 41
+    "days": 42
    },
    "signals": [],
    "history": [
@@ -2068,6 +2071,13 @@
      499.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-02",
+     479.99,
+     499.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2096,15 +2106,15 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-01T08:10:23Z",
+   "checked": "2026-12-02T02:02:25Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
     "sku": "GRA-PWC-04017",
     "name": "PowerColor Radeon RX 9070 XT Reaper 16GB GDDR6 PCI-Express Graphics Card",
-    "price": 899.99,
+    "price": 919.99,
     "delivery": 19.99,
-    "landed": 919.98,
+    "landed": 939.98,
     "ni": "verified",
     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
     "stock": "InStock",
@@ -2118,9 +2128,9 @@
      "display": "Overclockers UK",
      "sku": "GRA-PWC-04017",
      "name": "PowerColor Radeon RX 9070 XT Reaper 16GB GDDR6 PCI-Express Graphics Card",
-     "price": 899.99,
+     "price": 919.99,
      "delivery": 19.99,
-     "landed": 919.98,
+     "landed": 939.98,
      "ni": "verified",
      "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
      "stock": "InStock",
@@ -2161,22 +2171,6 @@
      "url": "https://pricespy.co.uk/go-to-shop/15098/offer/10275218?client_id=1551"
     },
     {
-     "shop": "Very",
-     "display": "Very",
-     "sku": "WGDSJ",
-     "name": "Powercolor Rx 9070 Xt 16Gb Reaper",
-     "price": 1025.0,
-     "was": 1025.0,
-     "delivery": 0.0,
-     "landed": 1025.0,
-     "ni": "verified",
-     "delivery_note": "Delivers to NI (may take longer). Standard delivery free on orders £75+, £3.99 under £75; large items from £8.99",
-     "stock": "InStock",
-     "in_stock": true,
-     "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSJ?client_id=1551"
-    },
-    {
      "shop": "Argos",
      "display": "Argos",
      "sku": "7740813",
@@ -2191,6 +2185,22 @@
      "in_stock": true,
      "source": "pricespy",
      "url": "https://www.argos.co.uk/product/7740813"
+    },
+    {
+     "shop": "Very",
+     "display": "Very",
+     "sku": "WGDSJ",
+     "name": "Powercolor Rx 9070 Xt 16Gb Reaper",
+     "price": 1083.09,
+     "was": 1083.09,
+     "delivery": 0.0,
+     "landed": 1083.09,
+     "ni": "verified",
+     "delivery_note": "Delivers to NI (may take longer). Standard delivery free on orders £75+, £3.99 under £75; large items from £8.99",
+     "stock": "InStock",
+     "in_stock": true,
+     "source": "pricespy",
+     "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSJ?client_id=1551"
     },
     {
      "shop": "AWD-IT",
@@ -2223,9 +2233,9 @@
     "display": "Overclockers UK",
     "sku": "GRA-PWC-04017",
     "name": "PowerColor Radeon RX 9070 XT Reaper 16GB GDDR6 PCI-Express Graphics Card",
-    "price": 899.99,
+    "price": 919.99,
     "delivery": 19.99,
-    "landed": 919.98,
+    "landed": 939.98,
     "ni": "verified",
     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
     "stock": "InStock",
@@ -2235,15 +2245,15 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 72.0,
-    "vs_baseline": 150.0,
-    "vs_prev_run": 0.0
+    "vs_yesterday": 20.0,
+    "vs_baseline": 170.0,
+    "vs_prev_run": 20.0
    },
    "low": {
     "price": 749.99,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 41
+    "days": 42
    },
    "signals": [],
    "history": [
@@ -2533,6 +2543,13 @@
      919.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-02",
+     919.99,
+     939.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2559,7 +2576,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-01T08:10:27Z",
+   "checked": "2026-12-02T02:02:30Z",
    "best": {
     "shop": "CCL",
     "display": "CCL",
@@ -2596,12 +2613,12 @@
     {
      "shop": "Amazon.co.uk",
      "display": "Amazon UK",
-     "sku": "B0DC8RVRBZ",
-     "name": "Crucial P310 2TB SSD M.2 2280 NVMe PCIe Gen4, Up to 7,100MB/s, Laptop & Desktop (PC) Compatible, Internal Solid State Drive - CT2000P310SSD801",
-     "price": 260.0,
-     "was": 260.0,
+     "sku": "B0DKH285B6",
+     "name": "Crucial P310 2TB M.2 (2280) PCIe Gen 4 NVMe SSD",
+     "price": 291.26,
+     "was": 291.26,
      "delivery": 0.0,
-     "landed": 260.0,
+     "landed": 291.26,
      "ni": "assumed",
      "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
      "stock": "InStock",
@@ -2630,10 +2647,10 @@
      "display": "Box",
      "sku": "CT2000P310SSD8",
      "name": "Crucial P310 2TB PCIe Gen4 NVMe 2280 M.2 SSD Solid State Drive",
-     "price": 299.39,
-     "was": 299.39,
+     "price": 298.86,
+     "was": 298.86,
      "delivery": 15.0,
-     "landed": 314.39,
+     "landed": 313.86,
      "ni": "unverified",
      "delivery_note": "NI delivery not confirmed yet (estimate used)",
      "stock": "InStock",
@@ -2645,7 +2662,7 @@
    "unvetted": [],
    "amazon_check": [],
    "excluded": {
-    "marketplace": 11,
+    "marketplace": 8,
     "used": 1,
     "other_variant": 0,
     "untrusted_feed": 0
@@ -2677,7 +2694,7 @@
     "price": 199.99,
     "date": "2026-10-22",
     "retailer": "Amazon UK",
-    "days": 41
+    "days": 42
    },
    "signals": [],
    "history": [
@@ -2967,6 +2984,13 @@
      257.99,
      1,
      "CCL"
+    ],
+    [
+     "2026-12-02",
+     245.99,
+     257.99,
+     1,
+     "CCL"
     ]
    ]
   },
@@ -2993,7 +3017,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-01T08:10:30Z",
+   "checked": "2026-12-02T02:02:33Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -3109,7 +3133,7 @@
     "price": 82.99,
     "date": "2026-11-16",
     "retailer": "Amazon UK",
-    "days": 41
+    "days": 42
    },
    "signals": [
     "below_sheet",
@@ -3402,6 +3426,13 @@
      82.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-02",
+     82.99,
+     82.99,
+     1,
+     "Amazon UK"
     ]
    ]
   },
@@ -3426,7 +3457,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-01T08:10:35Z",
+   "checked": "2026-12-02T02:02:38Z",
    "best": {
     "shop": "Watercooling UK",
     "display": "Watercooling UK",
@@ -3525,7 +3556,7 @@
     "price": 79.91,
     "date": "2026-10-22",
     "retailer": "Watercooling UK",
-    "days": 41
+    "days": 42
    },
    "signals": [
     "near_low"
@@ -3817,6 +3848,13 @@
      99.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-02",
+     79.99,
+     99.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -3843,7 +3881,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-01T08:10:37Z",
+   "checked": "2026-12-02T02:02:40Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -3934,7 +3972,7 @@
     "price": 36.9,
     "date": "2026-10-22",
     "retailer": "Amazon UK (Prime)",
-    "days": 41
+    "days": 42
    },
    "signals": [
     "near_low",
@@ -4227,6 +4265,13 @@
      36.9,
      1,
      "Amazon UK (Prime)"
+    ],
+    [
+     "2026-12-02",
+     36.9,
+     36.9,
+     1,
+     "Amazon UK (Prime)"
     ]
    ]
   },
@@ -4255,7 +4300,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-01T08:10:39Z",
+   "checked": "2026-12-02T02:02:41Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4340,7 +4385,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 41
+    "days": 42
    },
    "signals": [
     "below_sheet"
@@ -4632,6 +4677,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-02",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -4660,7 +4712,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-01T08:10:40Z",
+   "checked": "2026-12-02T02:02:42Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4745,7 +4797,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 41
+    "days": 42
    },
    "signals": [
     "below_sheet"
@@ -5037,6 +5089,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-02",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -5061,7 +5120,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-01T08:10:41Z",
+   "checked": "2026-12-02T02:02:44Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -5146,7 +5205,7 @@
     "price": 0.85,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 41
+    "days": 42
    },
    "signals": [
     "below_sheet",
@@ -5439,6 +5498,13 @@
      20.84,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-02",
+     0.85,
+     20.84,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -5462,7 +5528,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-01T08:10:43Z",
+   "checked": "2026-12-02T02:02:46Z",
    "best": {
     "shop": "Microsoft Store",
     "display": "Microsoft Store",
@@ -5582,7 +5648,7 @@
     "price": 119.0,
     "date": "2026-10-23",
     "retailer": "Amazon UK (Prime)",
-    "days": 41
+    "days": 42
    },
    "signals": [
     "near_low"
@@ -5874,6 +5940,13 @@
      119.99,
      1,
      "Microsoft Store"
+    ],
+    [
+     "2026-12-02",
+     119.99,
+     119.99,
+     1,
+     "Microsoft Store"
     ]
    ]
   }
@@ -6059,10 +6132,10 @@
     "display": "Currys",
     "sku": "10249579",
     "name": "AMD Ryzen™ 7 7800X3D Processor",
-    "price": 239.99,
-    "was": 239.99,
+    "price": 269.99,
+    "was": 269.99,
     "delivery": 0.0,
-    "landed": 239.99,
+    "landed": 269.99,
     "ni": "assumed",
     "delivery_note": "Has NI stores; delivery cost at checkout",
     "stock": "InStock",
@@ -6076,10 +6149,10 @@
      "display": "Currys",
      "sku": "10249579",
      "name": "AMD Ryzen™ 7 7800X3D Processor",
-     "price": 239.99,
-     "was": 239.99,
+     "price": 269.99,
+     "was": 269.99,
      "delivery": 0.0,
-     "landed": 239.99,
+     "landed": 269.99,
      "ni": "assumed",
      "delivery_note": "Has NI stores; delivery cost at checkout",
      "stock": "InStock",
@@ -6151,9 +6224,9 @@
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/431-776-15A?client_id=1551"
     }
    ],
-   "checked": "2026-12-01T08:10:46Z",
+   "checked": "2026-12-02T02:02:49Z",
    "live": "live",
-   "extra": 40.0,
+   "extra": 70.0,
    "fit_ok": true,
    "fit_problems": []
   },
@@ -6168,38 +6241,22 @@
    "why": "TLC flash: faster sustained writes and much higher endurance than the QLC Crucial. Nice to have, not needed for a games drive.",
    "pricespy": 14519414,
    "best": {
-    "shop": "Amazon.co.uk",
-    "display": "Amazon UK",
-    "sku": "B0DN6ZQ3PD",
-    "name": "WD_BLACK SN7100 2TB NVMe SSD, M.2 2280, Read speeds up to 7250 MB/s, Write Speed up to 6,900 MB/s, Next Gen TLC 3D NAND, WD_BLACK DASHBOARD, Up to 1,200TBW, For Laptops, handheld gaming devices",
-    "price": 323.03,
-    "was": 323.03,
-    "delivery": 0.0,
-    "landed": 323.03,
-    "ni": "assumed",
-    "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
-    "stock": "InStock",
-    "in_stock": true,
+    "shop": "AWD-IT",
+    "display": "AWD-IT",
+    "sku": "85A-80F-F7A",
+    "name": "Western Digital Black SN7100 2TB PCIe 4.0 NVMe M.2 SSD 7250MB/s Read 6900MB/s Write - WDS200T4X0E-00CJA0",
+    "price": 282.99,
+    "was": 282.99,
+    "delivery": 15.0,
+    "landed": 297.99,
+    "ni": "unverified",
+    "delivery_note": "NI delivery not confirmed yet (estimate used)",
+    "stock": "OutOfStock",
+    "in_stock": false,
     "source": "pricespy",
-    "url": "https://pricespy.co.uk/go-to-shop/1751/offer/B0DN6ZQ3PD?client_id=1551"
+    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/85A-80F-F7A?client_id=1551"
    },
    "offers": [
-    {
-     "shop": "Amazon.co.uk",
-     "display": "Amazon UK",
-     "sku": "B0DN6ZQ3PD",
-     "name": "WD_BLACK SN7100 2TB NVMe SSD, M.2 2280, Read speeds up to 7250 MB/s, Write Speed up to 6,900 MB/s, Next Gen TLC 3D NAND, WD_BLACK DASHBOARD, Up to 1,200TBW, For Laptops, handheld gaming devices",
-     "price": 323.03,
-     "was": 323.03,
-     "delivery": 0.0,
-     "landed": 323.03,
-     "ni": "assumed",
-     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
-     "stock": "InStock",
-     "in_stock": true,
-     "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/1751/offer/B0DN6ZQ3PD?client_id=1551"
-    },
     {
      "shop": "AWD-IT",
      "display": "AWD-IT",
@@ -6230,11 +6287,27 @@
      "in_stock": false,
      "source": "direct",
      "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
+    },
+    {
+     "shop": "Amazon.co.uk",
+     "display": "Amazon UK",
+     "sku": "B0DN6ZQ3PD",
+     "name": "WD_BLACK SN7100 2TB NVMe SSD, M.2 2280, Read speeds up to 7250 MB/s, Write Speed up to 6,900 MB/s, Next Gen TLC 3D NAND, WD_BLACK DASHBOARD, Up to 1,200TBW, For Laptops, handheld gaming devices",
+     "price": 343.73,
+     "was": 343.73,
+     "delivery": 0.0,
+     "landed": 343.73,
+     "ni": "assumed",
+     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
+     "stock": "Backorder",
+     "in_stock": false,
+     "source": "pricespy",
+     "url": "https://pricespy.co.uk/go-to-shop/1751/offer/B0DN6ZQ3PD?client_id=1551"
     }
    ],
-   "checked": "2026-12-01T08:10:50Z",
+   "checked": "2026-12-02T02:02:53Z",
    "live": "live",
-   "extra": 77.04,
+   "extra": 37.0,
    "fit_ok": true,
    "fit_problems": []
   },
@@ -6286,7 +6359,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-01T08:10:53Z",
+   "checked": "2026-12-02T02:02:57Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -6341,31 +6414,15 @@
      "display": "Overclockers UK",
      "sku": "GRA-PWC-04016",
      "name": "PowerColor Radeon RX 9070 XT Hellhound 16GB GDDR6 PCI-Express Graphics Card",
-     "price": 949.99,
+     "price": 989.99,
      "delivery": 19.99,
-     "landed": 969.98,
+     "landed": 1009.98,
      "ni": "verified",
      "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
      "stock": "InStock",
      "in_stock": true,
      "source": "direct",
      "url": "https://www.overclockers.co.uk/powercolor-radeon-rx-9070-xt-hellhound-16gb-gddr6-pci-express-graphics-card/GRA-PWC-04016.html"
-    },
-    {
-     "shop": "Very",
-     "display": "Very",
-     "sku": "WGDSI",
-     "name": "Powercolor Hellhound Amd Radeon Rx 9070 Xt 16Gb Gddr6 Pcie 5.0 Overclocked Graphics Card",
-     "price": 1050.0,
-     "was": 1050.0,
-     "delivery": 0.0,
-     "landed": 1050.0,
-     "ni": "verified",
-     "delivery_note": "Delivers to NI (may take longer). Standard delivery free on orders £75+, £3.99 under £75; large items from £8.99",
-     "stock": "InStock",
-     "in_stock": true,
-     "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSI?client_id=1551"
     },
     {
      "shop": "Currys",
@@ -6398,11 +6455,27 @@
      "in_stock": true,
      "source": "pricespy",
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/537-E69-D4E?client_id=1551"
+    },
+    {
+     "shop": "Argos",
+     "display": "Argos",
+     "sku": "7833287",
+     "name": "PowerColor Hellhound AMD Radeon RX9070 XT 16GB Graphics Card",
+     "price": 1104.99,
+     "was": 1104.99,
+     "delivery": 0.0,
+     "landed": 1104.99,
+     "ni": "assumed",
+     "delivery_note": "Has NI stores; delivery cost at checkout",
+     "stock": "InStock",
+     "in_stock": true,
+     "source": "pricespy",
+     "url": "https://pricespy.co.uk/go-to-shop/15135/offer/7833287?client_id=1551"
     }
    ],
-   "checked": "2026-12-01T08:10:55Z",
+   "checked": "2026-12-02T02:02:59Z",
    "live": "live",
-   "extra": 20.0,
+   "extra": 0.0,
    "fit_ok": true,
    "fit_problems": []
   }
@@ -6523,6 +6596,13 @@
   }
  ],
  "events": [
+  {
+   "ts": "2026-12-02T02:02:09Z",
+   "level": "info",
+   "type": "rise",
+   "part": "gpu",
+   "text": "GPU up £20.00 to £919.99 at Overclockers UK"
+  },
   {
    "ts": "2026-12-01T08:10:06Z",
    "level": "alert",
@@ -6976,6 +7056,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-01T08:10:59Z"
+  "built": "2026-12-02T02:03:02Z"
  }
 }
