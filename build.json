@@ -4,8 +4,8 @@
   "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
   "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
   "site": "https://cybersecdigestdaily.github.io/arc/",
-  "updated": "2026-12-02",
-  "last_sweep": "2026-12-02T07:51:50Z",
+  "updated": "2026-12-03",
+  "last_sweep": "2026-12-03T07:48:34Z",
   "baseline": {
     "date": "2026-10-22",
     "label": "22 Oct plan",
@@ -537,6 +537,12 @@
           "sku": "463644",
           "check": "manual",
           "url": "https://www.cclonline.com/ct2000p310ssd8-2tb-crucial-p310-m-2-2280-pci-express-4-0-x4-nvme-solid-state-drive-463644/"
+        },
+        {
+          "retailer": "Overclockers",
+          "sku": "STO-CRU-03050",
+          "check": "jsonld",
+          "url": "https://www.overclockers.co.uk/crucial-p310-2tb-m.2-2280-pci-e-4.0-nvme-solid-state-drive/STO-CRU-03050.html"
         }
       ],
       "baseline": {
@@ -1434,20 +1440,20 @@
     ],
     "board": [
       {
+        "retailer": "Scan",
+        "price": 199.99,
+        "in_stock": false,
+        "checked_on": "2026-12-03",
+        "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
+        "note": "£199.99 (up from £169.99), pre-order; page says item overdue, no ETA"
+      },
+      {
         "retailer": "Overclockers",
         "price": 169.99,
         "in_stock": false,
-        "checked_on": "2026-12-02",
+        "checked_on": "2026-12-03",
         "url": "https://www.overclockers.co.uk/msi-mag-b850m-mortar-wifi-amd-am5-b850-micro-atx-motherboard/MOT-MSI-05547.html",
         "note": "£169.99 inc VAT, pre-order (product page JSON-LD)"
-      },
-      {
-        "retailer": "Scan",
-        "price": 169.99,
-        "in_stock": false,
-        "checked_on": "2026-12-02",
-        "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
-        "note": "£169.99, pre-order, \"Item currently awaiting an ETA\""
       }
     ],
     "ram": [
@@ -1491,9 +1497,17 @@
         "retailer": "CCL",
         "price": 245.99,
         "in_stock": true,
-        "checked_on": "2026-12-01",
+        "checked_on": "2026-12-03",
         "url": "https://www.cclonline.com/ct2000p310ssd8-2tb-crucial-p310-m-2-2280-pci-express-4-0-x4-nvme-solid-state-drive-463644/",
         "note": "£245.99 INC VAT, '10+ In Stock Now'"
+      },
+      {
+        "retailer": "Overclockers",
+        "price": 229.99,
+        "in_stock": false,
+        "checked_on": "2026-12-03",
+        "url": "https://www.overclockers.co.uk/crucial-p310-2tb-m.2-2280-pci-e-4.0-nvme-solid-state-drive/STO-CRU-03050.html",
+        "note": "£229.99 inc VAT, sold out (product page JSON-LD); tracked for restock"
       }
     ],
     "psu": [
@@ -1501,36 +1515,20 @@
         "retailer": "CCL",
         "price": 85.99,
         "in_stock": true,
-        "checked_on": "2026-12-01",
+        "checked_on": "2026-12-03",
         "url": "https://www.cclonline.com/cp-9020296-uk-850w-corsair-rm850e-modular-psu-476563/",
         "note": "£85.99 INC VAT, '20 In Stock Now'; Corsair RM850e (2025) CP-9020296-UK"
       },
       {
         "retailer": "Computer Orbit",
         "price": 119.0,
-        "in_stock": true,
-        "checked_on": "2026-12-01",
+        "in_stock": false,
+        "checked_on": "2026-12-03",
         "url": "https://computerorbit.com/products/850w-corsair-rm850e-v3-2025-atx-3-1-modular-psu",
-        "note": "£119.00, available again (Shopify product data); £5 NI delivery under £75, free over"
+        "note": "£119.00, sold out again (Shopify product data); £5 NI delivery under £75, free over"
       }
     ],
     "case": [
-      {
-        "retailer": "Watercooling UK",
-        "price": 74.32,
-        "in_stock": true,
-        "checked_on": "2026-12-01",
-        "url": "https://www.watercoolinguk.co.uk/product/jonsbo-d33-std-pc-case-mini-case-matx-tempered-glass-black/",
-        "note": "£74.32 inc VAT (£61.93 ex VAT), 51 in stock; Black Friday offer ends 6 Dec (was £79.91)"
-      },
-      {
-        "retailer": "Computer Orbit",
-        "price": 79.0,
-        "in_stock": false,
-        "checked_on": "2026-12-01",
-        "url": "https://computerorbit.com/products/jonsbo-d33-std-tempered-glass-matx-case-black",
-        "note": "£79.00, sold out (Shopify product data); £5 NI delivery under £75, free over"
-      },
       {
         "retailer": "Overclockers",
         "price": 79.99,
@@ -1538,6 +1536,22 @@
         "checked_on": "2026-12-02",
         "url": "https://www.overclockers.co.uk/jonsbo-d33-std-tempered-glass-matx-case-black/CAS-JON-08784.html",
         "note": "£79.99 inc VAT, in stock (product page JSON-LD)"
+      },
+      {
+        "retailer": "Watercooling UK",
+        "price": 74.32,
+        "in_stock": true,
+        "checked_on": "2026-12-03",
+        "url": "https://www.watercoolinguk.co.uk/product/jonsbo-d33-std-pc-case-mini-case-matx-tempered-glass-black/",
+        "note": "£74.32 inc VAT (£61.93 ex VAT), 51 in stock; Black Friday offer ends 6 Dec (was £79.91)"
+      },
+      {
+        "retailer": "Computer Orbit",
+        "price": 79.0,
+        "in_stock": false,
+        "checked_on": "2026-12-03",
+        "url": "https://computerorbit.com/products/jonsbo-d33-std-tempered-glass-matx-case-black",
+        "note": "£79.00, sold out (Shopify product data); £5 NI delivery under £75, free over"
       }
     ],
     "cooler": [
@@ -1552,11 +1566,11 @@
       },
       {
         "retailer": "Computer Orbit",
-        "price": 85.0,
-        "in_stock": true,
-        "checked_on": "2026-12-01",
+        "price": 99.0,
+        "in_stock": false,
+        "checked_on": "2026-12-03",
         "url": "https://computerorbit.com/products/thermalright-frozen-warframe-360-ultra-black-argb-lcd-aio-liquid-cooler",
-        "note": "£85.00, available (Shopify product data); £5 NI delivery under £75, free over"
+        "note": "£99.00, sold out (Shopify product data; was £85 in stock on 1 Dec); £5 NI delivery under £75, free over"
       }
     ],
     "screen": [
@@ -1573,9 +1587,9 @@
         "retailer": "Computer Orbit",
         "price": 35.0,
         "in_stock": false,
-        "checked_on": "2026-12-01",
+        "checked_on": "2026-12-03",
         "url": "https://computerorbit.com/products/thermalright-trofeo-vision-9-16-lcd-black-display",
-        "note": "£35.00, out of stock; £5 NI delivery under £75, free over"
+        "note": "£35.00, out of stock (Shopify product data); £5 NI delivery under £75, free over"
       }
     ],
     "fans_bottom": [
@@ -1601,9 +1615,9 @@
         "retailer": "Computer Orbit",
         "price": 19.0,
         "in_stock": true,
-        "checked_on": "2026-12-01",
+        "checked_on": "2026-12-03",
         "url": "https://computerorbit.com/products/thermalright-tl-m12qr-x3-black-a-rgb-reverse-120mm-pwm-triple-pack",
-        "note": "£19.00, in stock; £5 NI delivery under £75, free over"
+        "note": "£19.00, in stock (Shopify product data); £5 NI delivery under £75, free over"
       }
     ],
     "fans_front": [
@@ -1620,9 +1634,9 @@
         "retailer": "Computer Orbit",
         "price": 19.0,
         "in_stock": true,
-        "checked_on": "2026-12-01",
+        "checked_on": "2026-12-03",
         "url": "https://computerorbit.com/products/thermalright-tl-m12q-x3-black-a-rgb-120mm-pwm-triple-pack",
-        "note": "£19.00, in stock; £5 NI delivery under £75, free over"
+        "note": "£19.00, in stock (Shopify product data); £5 NI delivery under £75, free over"
       }
     ],
     "splitter": [
@@ -1658,7 +1672,7 @@
         "retailer": "Microsoft Store",
         "price": 119.99,
         "in_stock": true,
-        "checked_on": "2026-12-01",
+        "checked_on": "2026-12-03",
         "url": "https://www.microsoft.com/en-gb/d/windows-11-home/dg7gmgf0krt0",
         "note": "Windows 11 Home (Download), £119.99, digital download"
       }
@@ -1698,9 +1712,9 @@
         "retailer": "Computer Orbit",
         "price": 79.0,
         "in_stock": true,
-        "checked_on": "2026-12-01",
+        "checked_on": "2026-12-03",
         "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler",
-        "note": "£79.00, in stock; £5 NI delivery under £75, free over"
+        "note": "£79.00, in stock (Shopify product data); £5 NI delivery under £75, free over"
       }
     ],
     "s7": [
@@ -1726,14 +1740,6 @@
   },
   "feedback_log": [],
   "log": [
-    {
-      "date": "2026-11-02",
-      "text": "Sweep: prices unchanged. Re-checked Overclockers UK (all 11 prices unchanged; D33 still pre-order) and Watercooling UK (D33 black £79.91, 50 in stock). Currys RAM page blocked again, so its 27 Oct entry stays."
-    },
-    {
-      "date": "2026-11-02",
-      "text": "Amazon Prime prices are still from 26 Oct (the morning Amazon check hasn't run since). V-Color Manta XSky DDR5-6000 CL28 black is £472.99 at Overclockers UK, only £7 under the RAM pick, so no swap idea. No feedback emails."
-    },
     {
       "date": "2026-11-03",
       "text": "Sweep: prices unchanged at the picks. Re-checked Computer Orbit (cooler £85, fans £19 each, RM850e £119; front screen still out of stock) and Microsoft Store (£119.99). Currys RAM page blocked again, so its 27 Oct entry stays."
@@ -1965,6 +1971,14 @@
     {
       "date": "2026-12-02",
       "text": "Motherboard still pre-order at Scan (awaiting ETA) and Overclockers UK; MSI's UK store shows it unavailable. No black RX 9070 XT saves £10+ at a vetted shop: XFX Mercury OC black (£889.99 at Scan) is 72mm thick, too thick over the bottom fans. Amazon Prime prices still from 26 Oct. No feedback emails."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Sweep: motherboard now out of stock or pre-order everywhere checked (Scan pre-order up to £199.99, Overclockers UK pre-order £169.99, AWD-IT, Box and MSI UK store sold out). Frozen Warframe 360 Ultra at Computer Orbit up to £99 and sold out; RM850e sold out there again."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Added Overclockers UK's Crucial P310 2TB listing (£229.99, sold out) so a restock is picked up. CCL SSD/PSU, Watercooling UK case and Microsoft Store prices unchanged. Amazon Prime prices still from 26 Oct. No feedback emails."
     }
   ],
   "amazon_leads": []
