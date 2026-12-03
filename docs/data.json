@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-03T06:57:30Z",
+ "generated": "2026-12-03T07:53:33Z",
  "today": "2026-12-03",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
  "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
  "site": "https://cybersecdigestdaily.github.io/arc/",
- "updated": "2026-12-02",
- "last_sweep": "2026-12-02T07:51:50Z",
+ "updated": "2026-12-03",
+ "last_sweep": "2026-12-03T07:48:34Z",
  "baseline": {
   "date": "2026-10-22",
   "label": "22 Oct plan",
@@ -214,30 +214,31 @@
   }
  },
  "run": {
-  "started": "2026-12-03T06:57:30Z",
+  "started": "2026-12-03T07:53:33Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-12-03T06:58:22Z"
+  "finished": "2026-12-03T07:54:24Z"
  },
  "totals": {
   "parts_total": 13,
   "parts_left": 13,
   "paid": 0.0,
   "remaining": 2452.57,
-  "delivery": 50.18,
+  "delivery": 36.99,
   "delivery_lines": [
    {
     "shop": "Overclockers UK",
     "key": "Overclockers",
     "parts": [
+     "board",
      "ram",
      "gpu",
      "case",
      "splitter"
     ],
-    "items": 1480.82,
+    "items": 1650.81,
     "cost": 19.99,
     "basis": "verified",
     "note": "DPD to NI; GPU, RAM and splitter in one order",
@@ -267,18 +268,6 @@
     "basis": "verified",
     "note": "£12 delivery to NI",
     "extra_parcel": null
-   },
-   {
-    "shop": "Scan",
-    "key": "Scan",
-    "parts": [
-     "board"
-    ],
-    "items": 169.99,
-    "cost": 13.19,
-    "basis": "verified",
-    "note": null,
-    "extra_parcel": 13.19
    },
    {
     "shop": "Microsoft Store",
@@ -324,7 +313,7 @@
   "delta_vs_baseline": 261.05,
   "missing": [],
   "budget": 2200,
-  "left_after_delivery": -302.75,
+  "left_after_delivery": -289.56,
   "basis": "Cheapest basket: one NI delivery per shop, free-delivery thresholds applied"
  },
  "phase1": {
@@ -387,7 +376,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-03T06:57:31Z",
+   "checked": "2026-12-03T07:53:34Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -872,7 +861,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-03T06:57:36Z",
+   "checked": "2026-12-03T07:53:38Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -1300,40 +1289,23 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-03T06:57:38Z",
+   "checked": "2026-12-03T07:53:40Z",
    "best": {
-    "shop": "Scan",
-    "display": "Scan",
-    "name": "MSI MAG B850M Mortar WiFi",
+    "shop": "Overclockers",
+    "display": "Overclockers UK",
+    "sku": "MOT-MSI-05547",
+    "name": "MSI MAG B850M MORTAR WIFI (AMD AM5) B850 micro-ATX Motherboard",
     "price": 169.99,
-    "delivery": 13.19,
-    "landed": 183.18,
+    "delivery": 19.99,
+    "landed": 189.98,
     "ni": "verified",
-    "delivery_note": "2-day service to NI",
-    "stock": "OutOfStock",
+    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
+    "stock": "PreOrder",
     "in_stock": false,
-    "source": "verified",
-    "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
-    "checked_on": "2026-12-02",
-    "note": "£169.99, pre-order, \"Item currently awaiting an ETA\""
+    "source": "direct",
+    "url": "https://www.overclockers.co.uk/msi-mag-b850m-mortar-wifi-amd-am5-b850-micro-atx-motherboard/MOT-MSI-05547.html"
    },
    "offers": [
-    {
-     "shop": "Scan",
-     "display": "Scan",
-     "name": "MSI MAG B850M Mortar WiFi",
-     "price": 169.99,
-     "delivery": 13.19,
-     "landed": 183.18,
-     "ni": "verified",
-     "delivery_note": "2-day service to NI",
-     "stock": "OutOfStock",
-     "in_stock": false,
-     "source": "verified",
-     "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
-     "checked_on": "2026-12-02",
-     "note": "£169.99, pre-order, \"Item currently awaiting an ETA\""
-    },
     {
      "shop": "Overclockers",
      "display": "Overclockers UK",
@@ -1348,6 +1320,22 @@
      "in_stock": false,
      "source": "direct",
      "url": "https://www.overclockers.co.uk/msi-mag-b850m-mortar-wifi-amd-am5-b850-micro-atx-motherboard/MOT-MSI-05547.html"
+    },
+    {
+     "shop": "Scan",
+     "display": "Scan",
+     "name": "MSI MAG B850M Mortar WiFi",
+     "price": 199.99,
+     "delivery": 13.19,
+     "landed": 213.18,
+     "ni": "verified",
+     "delivery_note": "2-day service to NI",
+     "stock": "OutOfStock",
+     "in_stock": false,
+     "source": "verified",
+     "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
+     "checked_on": "2026-12-03",
+     "note": "£199.99 (up from £169.99), pre-order; page says item overdue, no ETA"
     }
    ],
    "unvetted": [],
@@ -1360,20 +1348,19 @@
    },
    "notes": [],
    "pick": {
-    "shop": "Scan",
-    "display": "Scan",
-    "name": "MSI MAG B850M Mortar WiFi",
+    "shop": "Overclockers",
+    "display": "Overclockers UK",
+    "sku": "MOT-MSI-05547",
+    "name": "MSI MAG B850M MORTAR WIFI (AMD AM5) B850 micro-ATX Motherboard",
     "price": 169.99,
-    "delivery": 13.19,
-    "landed": 183.18,
+    "delivery": 19.99,
+    "landed": 189.98,
     "ni": "verified",
-    "delivery_note": "2-day service to NI",
-    "stock": "OutOfStock",
+    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
+    "stock": "PreOrder",
     "in_stock": false,
-    "source": "verified",
-    "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
-    "checked_on": "2026-12-02",
-    "note": "£169.99, pre-order, \"Item currently awaiting an ETA\""
+    "source": "direct",
+    "url": "https://www.overclockers.co.uk/msi-mag-b850m-mortar-wifi-amd-am5-b850-micro-atx-motherboard/MOT-MSI-05547.html"
    },
    "pick_differs": false,
    "change": {
@@ -1718,7 +1705,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-03T06:57:42Z",
+   "checked": "2026-12-03T07:53:44Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2134,7 +2121,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-03T06:57:46Z",
+   "checked": "2026-12-03T07:53:48Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2627,7 +2614,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-03T06:57:51Z",
+   "checked": "2026-12-03T07:53:52Z",
    "best": {
     "shop": "CCL",
     "display": "CCL",
@@ -2641,7 +2628,7 @@
     "in_stock": true,
     "source": "verified",
     "url": "https://www.cclonline.com/ct2000p310ssd8-2tb-crucial-p310-m-2-2280-pci-express-4-0-x4-nvme-solid-state-drive-463644/",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-03",
     "note": "£245.99 INC VAT, '10+ In Stock Now'"
    },
    "offers": [
@@ -2658,7 +2645,7 @@
      "in_stock": true,
      "source": "verified",
      "url": "https://www.cclonline.com/ct2000p310ssd8-2tb-crucial-p310-m-2-2280-pci-express-4-0-x4-nvme-solid-state-drive-463644/",
-     "checked_on": "2026-12-01",
+     "checked_on": "2026-12-03",
      "note": "£245.99 INC VAT, '10+ In Stock Now'"
     },
     {
@@ -2708,6 +2695,21 @@
      "in_stock": true,
      "source": "pricespy",
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/A18-71F-6BD?client_id=1551"
+    },
+    {
+     "shop": "Overclockers",
+     "display": "Overclockers UK",
+     "sku": "STO-CRU-03050",
+     "name": "Crucial P310 2TB M.2 2280 PCI-e 4.0 NVMe Solid State Drive",
+     "price": 229.99,
+     "delivery": 19.99,
+     "landed": 249.98,
+     "ni": "verified",
+     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
+     "stock": "SoldOut",
+     "in_stock": false,
+     "source": "direct",
+     "url": "https://www.overclockers.co.uk/crucial-p310-2tb-m.2-2280-pci-e-4.0-nvme-solid-state-drive/STO-CRU-03050.html"
     }
    ],
    "unvetted": [],
@@ -2732,7 +2734,7 @@
     "in_stock": true,
     "source": "verified",
     "url": "https://www.cclonline.com/ct2000p310ssd8-2tb-crucial-p310-m-2-2280-pci-express-4-0-x4-nvme-solid-state-drive-463644/",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-03",
     "note": "£245.99 INC VAT, '10+ In Stock Now'"
    },
    "pick_differs": false,
@@ -3075,7 +3077,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-03T06:57:54Z",
+   "checked": "2026-12-03T07:53:56Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -3122,7 +3124,7 @@
      "in_stock": true,
      "source": "verified",
      "url": "https://www.cclonline.com/cp-9020296-uk-850w-corsair-rm850e-modular-psu-476563/",
-     "checked_on": "2026-12-01",
+     "checked_on": "2026-12-03",
      "note": "£85.99 INC VAT, '20 In Stock Now'; Corsair RM850e (2025) CP-9020296-UK"
     },
     {
@@ -3507,7 +3509,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-03T06:57:58Z",
+   "checked": "2026-12-03T07:54:00Z",
    "best": {
     "shop": "Watercooling UK",
     "display": "Watercooling UK",
@@ -3521,7 +3523,7 @@
     "in_stock": true,
     "source": "verified",
     "url": "https://www.watercoolinguk.co.uk/product/jonsbo-d33-std-pc-case-mini-case-matx-tempered-glass-black/",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-03",
     "note": "£74.32 inc VAT (£61.93 ex VAT), 51 in stock; Black Friday offer ends 6 Dec (was £79.91)"
    },
    "offers": [
@@ -3538,7 +3540,7 @@
      "in_stock": true,
      "source": "verified",
      "url": "https://www.watercoolinguk.co.uk/product/jonsbo-d33-std-pc-case-mini-case-matx-tempered-glass-black/",
-     "checked_on": "2026-12-01",
+     "checked_on": "2026-12-03",
      "note": "£74.32 inc VAT (£61.93 ex VAT), 51 in stock; Black Friday offer ends 6 Dec (was £79.91)"
     },
     {
@@ -3938,7 +3940,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-03T06:58:00Z",
+   "checked": "2026-12-03T07:54:03Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -4364,7 +4366,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-03T06:58:01Z",
+   "checked": "2026-12-03T07:54:04Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4783,7 +4785,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-03T06:58:03Z",
+   "checked": "2026-12-03T07:54:05Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5198,7 +5200,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-03T06:58:04Z",
+   "checked": "2026-12-03T07:54:06Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -5613,7 +5615,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-03T06:58:06Z",
+   "checked": "2026-12-03T07:54:08Z",
    "best": {
     "shop": "Microsoft Store",
     "display": "Microsoft Store",
@@ -5627,7 +5629,7 @@
     "in_stock": true,
     "source": "verified",
     "url": "https://www.microsoft.com/en-gb/d/windows-11-home/dg7gmgf0krt0",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-03",
     "note": "Windows 11 Home (Download), £119.99, digital download"
    },
    "offers": [
@@ -5662,7 +5664,7 @@
      "in_stock": true,
      "source": "verified",
      "url": "https://www.microsoft.com/en-gb/d/windows-11-home/dg7gmgf0krt0",
-     "checked_on": "2026-12-01",
+     "checked_on": "2026-12-03",
      "note": "Windows 11 Home (Download), £119.99, digital download"
     },
     {
@@ -5720,7 +5722,7 @@
     "in_stock": true,
     "source": "verified",
     "url": "https://www.microsoft.com/en-gb/d/windows-11-home/dg7gmgf0krt0",
-    "checked_on": "2026-12-01",
+    "checked_on": "2026-12-03",
     "note": "Windows 11 Home (Download), £119.99, digital download"
    },
    "pick_differs": false,
@@ -6316,7 +6318,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/431-776-15A?client_id=1551"
     }
    ],
-   "checked": "2026-12-03T06:58:09Z",
+   "checked": "2026-12-03T07:54:11Z",
    "live": "live",
    "extra": 70.0,
    "fit_ok": true,
@@ -6397,7 +6399,7 @@
      "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
     }
    ],
-   "checked": "2026-12-03T06:58:13Z",
+   "checked": "2026-12-03T07:54:15Z",
    "live": "live",
    "extra": 63.23,
    "fit_ok": true,
@@ -6451,7 +6453,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-03T06:58:17Z",
+   "checked": "2026-12-03T07:54:19Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -6565,7 +6567,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15135/offer/7833287?client_id=1551"
     }
    ],
-   "checked": "2026-12-03T06:58:19Z",
+   "checked": "2026-12-03T07:54:20Z",
    "live": "live",
    "extra": 0.0,
    "fit_ok": true,
@@ -6985,14 +6987,6 @@
  ],
  "log": [
   {
-   "date": "2026-11-12",
-   "text": "Sweep: re-checked Overclockers UK (7500X3D £199.99, KLEVV RAM £479.99, RM850e £119.99, splitter £0.85; B850M Mortar and D33 still pre-order) and Watercooling UK (D33 black £79.91, 50 in stock), all unchanged. Upgrade u1 (Ryzen 7 7800X3D) is back up to £364.99 at Overclockers UK. Currys RAM page blocked again."
-  },
-  {
-   "date": "2026-11-12",
-   "text": "Amazon Prime prices are still from 26 Oct (the morning Amazon check hasn't run since). No cheaper black DDR5-6000 CL28 kit or RX 9070 XT found at vetted shops (the £399.95 KLEVV FIT V deal is the white kit; Scan's Corsair Vengeance CL28 is £519.98 pre-order). s4 and s5 still stand. No feedback emails."
-  },
-  {
    "date": "2026-11-13",
    "text": "Sweep: KLEVV FIT V CL28 black RAM confirmed up £20 to £499.99 at Overclockers UK (build now £2,349.47). Re-checked Computer Orbit (cooler £85, fans £19, RM850e £119; front screen sold out, due 27 Nov), Microsoft Store (£119.99) and Overclockers UK (P310 2TB and RM850e sold out; B850M Mortar and D33 pre-order). Upgrade u1 (Ryzen 7 7800X3D) is £259.99 at Overclockers UK."
   },
@@ -7143,11 +7137,19 @@
   {
    "date": "2026-12-02",
    "text": "Motherboard still pre-order at Scan (awaiting ETA) and Overclockers UK; MSI's UK store shows it unavailable. No black RX 9070 XT saves £10+ at a vetted shop: XFX Mercury OC black (£889.99 at Scan) is 72mm thick, too thick over the bottom fans. Amazon Prime prices still from 26 Oct. No feedback emails."
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Sweep: motherboard now out of stock or pre-order everywhere checked (Scan pre-order up to £199.99, Overclockers UK pre-order £169.99, AWD-IT, Box and MSI UK store sold out). Frozen Warframe 360 Ultra at Computer Orbit up to £99 and sold out; RM850e sold out there again."
+  },
+  {
+   "date": "2026-12-03",
+   "text": "Added Overclockers UK's Crucial P310 2TB listing (£229.99, sold out) so a restock is picked up. CCL SSD/PSU, Watercooling UK case and Microsoft Store prices unchanged. Amazon Prime prices still from 26 Oct. No feedback emails."
   }
  ],
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-03T06:58:22Z"
+  "built": "2026-12-03T07:54:24Z"
  }
 }
