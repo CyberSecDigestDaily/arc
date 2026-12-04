@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-04T07:05:59Z",
+ "generated": "2026-12-04T07:54:49Z",
  "today": "2026-12-04",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
  "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
  "site": "https://cybersecdigestdaily.github.io/arc/",
- "updated": "2026-12-03",
- "last_sweep": "2026-12-03T07:48:34Z",
+ "updated": "2026-12-04",
+ "last_sweep": "2026-12-04T08:20:00Z",
  "baseline": {
   "date": "2026-10-22",
   "label": "22 Oct plan",
@@ -214,12 +214,12 @@
   }
  },
  "run": {
-  "started": "2026-12-04T07:05:59Z",
+  "started": "2026-12-04T07:54:49Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-12-04T07:06:54Z"
+  "finished": "2026-12-04T07:55:42Z"
  },
  "totals": {
   "parts_total": 13,
@@ -376,7 +376,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-04T07:06:01Z",
+   "checked": "2026-12-04T07:54:50Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -868,7 +868,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-04T07:06:04Z",
+   "checked": "2026-12-04T07:54:54Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -1303,7 +1303,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-04T07:06:06Z",
+   "checked": "2026-12-04T07:54:56Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -1348,8 +1348,8 @@
      "in_stock": false,
      "source": "verified",
      "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
-     "checked_on": "2026-12-03",
-     "note": "£199.99 (up from £169.99), pre-order; page says item overdue, no ETA"
+     "checked_on": "2026-12-04",
+     "note": "£199.99, Pre order: 'Item overdue since 04 August 2026', no new ETA"
     }
    ],
    "unvetted": [],
@@ -1726,7 +1726,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-04T07:06:11Z",
+   "checked": "2026-12-04T07:55:00Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2149,7 +2149,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-04T07:06:16Z",
+   "checked": "2026-12-04T07:55:05Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2633,7 +2633,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-04T07:06:21Z",
+   "checked": "2026-12-04T07:55:09Z",
    "best": {
     "shop": "CCL",
     "display": "CCL",
@@ -3087,7 +3087,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-04T07:06:26Z",
+   "checked": "2026-12-04T07:55:14Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -3526,7 +3526,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-04T07:06:30Z",
+   "checked": "2026-12-04T07:55:17Z",
    "best": {
     "shop": "Watercooling UK",
     "display": "Watercooling UK",
@@ -3540,7 +3540,7 @@
     "in_stock": true,
     "source": "verified",
     "url": "https://www.watercoolinguk.co.uk/product/jonsbo-d33-std-pc-case-mini-case-matx-tempered-glass-black/",
-    "checked_on": "2026-12-03",
+    "checked_on": "2026-12-04",
     "note": "£74.32 inc VAT (£61.93 ex VAT), 51 in stock; Black Friday offer ends 6 Dec (was £79.91)"
    },
    "offers": [
@@ -3557,7 +3557,7 @@
      "in_stock": true,
      "source": "verified",
      "url": "https://www.watercoolinguk.co.uk/product/jonsbo-d33-std-pc-case-mini-case-matx-tempered-glass-black/",
-     "checked_on": "2026-12-03",
+     "checked_on": "2026-12-04",
      "note": "£74.32 inc VAT (£61.93 ex VAT), 51 in stock; Black Friday offer ends 6 Dec (was £79.91)"
     },
     {
@@ -3964,7 +3964,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-04T07:06:32Z",
+   "checked": "2026-12-04T07:55:19Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -4397,7 +4397,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-04T07:06:33Z",
+   "checked": "2026-12-04T07:55:21Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4823,7 +4823,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-04T07:06:35Z",
+   "checked": "2026-12-04T07:55:22Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5245,7 +5245,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-04T07:06:36Z",
+   "checked": "2026-12-04T07:55:23Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -5667,7 +5667,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-04T07:06:38Z",
+   "checked": "2026-12-04T07:55:25Z",
    "best": {
     "shop": "Microsoft Store",
     "display": "Microsoft Store",
@@ -6377,7 +6377,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/431-776-15A?client_id=1551"
     }
    ],
-   "checked": "2026-12-04T07:06:41Z",
+   "checked": "2026-12-04T07:55:28Z",
    "live": "live",
    "extra": 70.0,
    "fit_ok": true,
@@ -6458,7 +6458,7 @@
      "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
     }
    ],
-   "checked": "2026-12-04T07:06:45Z",
+   "checked": "2026-12-04T07:55:32Z",
    "live": "live",
    "extra": 79.01,
    "fit_ok": true,
@@ -6512,7 +6512,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-04T07:06:49Z",
+   "checked": "2026-12-04T07:55:36Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -6626,7 +6626,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSI?client_id=1551"
     }
    ],
-   "checked": "2026-12-04T07:06:51Z",
+   "checked": "2026-12-04T07:55:38Z",
    "live": "live",
    "extra": 0.0,
    "fit_ok": true,
@@ -7046,14 +7046,6 @@
  ],
  "log": [
   {
-   "date": "2026-11-13",
-   "text": "Sweep: KLEVV FIT V CL28 black RAM confirmed up £20 to £499.99 at Overclockers UK (build now £2,349.47). Re-checked Computer Orbit (cooler £85, fans £19, RM850e £119; front screen sold out, due 27 Nov), Microsoft Store (£119.99) and Overclockers UK (P310 2TB and RM850e sold out; B850M Mortar and D33 pre-order). Upgrade u1 (Ryzen 7 7800X3D) is £259.99 at Overclockers UK."
-  },
-  {
-   "date": "2026-11-13",
-   "text": "No cheaper black DDR5-6000 CL28 kit: V-Color Manta XSky black is now £494.99 at Overclockers UK (only £5 less). Amazon Prime prices are still from 26 Oct (the morning Amazon check hasn't run since). s4 and s5 still stand. No feedback emails."
-  },
-  {
    "date": "2026-11-14",
    "text": "Sweep: GPU up £30: PowerColor Reaper now £829.99 at Overclockers UK (build £2,379.47); every black RX 9070 XT there rose £30 (ASUS Prime OC and ASRock Challenger OC £829.99 too). Re-checked Overclockers UK (CPU £199.99, RAM £499.99, splitter £0.85; P310 and RM850e sold out, B850M Mortar and D33 pre-order), Computer Orbit, Microsoft Store and Watercooling UK, all unchanged."
   },
@@ -7204,11 +7196,19 @@
   {
    "date": "2026-12-03",
    "text": "Added Overclockers UK's Crucial P310 2TB listing (£229.99, sold out) so a restock is picked up. CCL SSD/PSU, Watercooling UK case and Microsoft Store prices unchanged. Amazon Prime prices still from 26 Oct. No feedback emails."
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Sweep: prices unchanged at the picks. Overclockers UK re-checked (7500X3D £199.99, KLEVV RAM £479.99, Reaper £919.99, splitter £0.85, all in stock); Scan Reaper £959.99. The D33 black page at Overclockers UK reads 'Pre Order' on the page despite in-stock data, so it is recorded as pre-order; Watercooling UK has it at £74.32 with 51 in stock."
+  },
+  {
+   "date": "2026-12-04",
+   "text": "Motherboard still unavailable: Scan pre-order (overdue since 4 Aug, £199.99), MSI UK store sold out, Overclockers UK pre-order. No RX 9070 XT or black DDR5-6000 CL28 kit saves £10+ (Sapphire Pulse £899.99 at Scan saves under £7 after delivery). 7800X3D upgrade up to £364.99. Amazon Prime prices still from 26 Oct. No feedback emails."
   }
  ],
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-04T07:06:55Z"
+  "built": "2026-12-04T07:55:42Z"
  }
 }
