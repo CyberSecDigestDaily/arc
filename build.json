@@ -4,8 +4,8 @@
   "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
   "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
   "site": "https://cybersecdigestdaily.github.io/arc/",
-  "updated": "2026-12-04",
-  "last_sweep": "2026-12-04T08:20:00Z",
+  "updated": "2026-12-05",
+  "last_sweep": "2026-12-05T08:05:00Z",
   "baseline": {
     "date": "2026-10-22",
     "label": "22 Oct plan",
@@ -50,7 +50,7 @@
       ],
       "budget": 132.9,
       "order_by": "2026-12-17",
-      "tip": "Both fan packs come from Amazon Prime with free delivery; only the case pays delivery (Watercooling UK, shown at checkout)."
+      "tip": "Fan packs from Computer Orbit (£5 NI delivery under £75) unless the Amazon Prime check confirms its cheaper listings; the case from Watercooling UK (Black Friday price ends 6 Dec) or Overclockers UK."
     },
     "colour": "black",
     "colour_note": "Prefer black parts. A black version of the same model at the same or lower landed cost replaces the pick; black options that cost more or change the spec are suggested with reason 'colour'.",
@@ -537,12 +537,6 @@
           "sku": "463644",
           "check": "manual",
           "url": "https://www.cclonline.com/ct2000p310ssd8-2tb-crucial-p310-m-2-2280-pci-express-4-0-x4-nvme-solid-state-drive-463644/"
-        },
-        {
-          "retailer": "Overclockers",
-          "sku": "STO-CRU-03050",
-          "check": "jsonld",
-          "url": "https://www.overclockers.co.uk/crucial-p310-2tb-m.2-2280-pci-e-4.0-nvme-solid-state-drive/STO-CRU-03050.html"
         }
       ],
       "baseline": {
@@ -1443,7 +1437,7 @@
         "retailer": "Scan",
         "price": 199.99,
         "in_stock": false,
-        "checked_on": "2026-12-04",
+        "checked_on": "2026-12-05",
         "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
         "note": "£199.99, Pre order: 'Item overdue since 04 August 2026', no new ETA"
       },
@@ -1451,9 +1445,9 @@
         "retailer": "Overclockers",
         "price": 169.99,
         "in_stock": false,
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-05",
         "url": "https://www.overclockers.co.uk/msi-mag-b850m-mortar-wifi-amd-am5-b850-micro-atx-motherboard/MOT-MSI-05547.html",
-        "note": "£169.99 inc VAT, pre-order (product page JSON-LD)"
+        "note": "£169.99 inc VAT (was £179.99), Pre Order (product page)"
       }
     ],
     "ram": [
@@ -1467,11 +1461,11 @@
       },
       {
         "retailer": "Overclockers",
-        "price": 479.99,
+        "price": 449.99,
         "in_stock": true,
-        "checked_on": "2026-12-04",
+        "checked_on": "2026-12-05",
         "url": "https://www.overclockers.co.uk/klevv-fit-v-expo-32gb-2x16gb-6000mhz-c28-ddr5-dual-channel-kit-black/MEM-KLV-07037.html",
-        "note": "£479.99 inc VAT, In Stock (product page)"
+        "note": "£449.99 inc VAT (reduced from £499.99), In Stock (product page)"
       }
     ],
     "gpu": [
@@ -1497,17 +1491,9 @@
         "retailer": "CCL",
         "price": 245.99,
         "in_stock": true,
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-05",
         "url": "https://www.cclonline.com/ct2000p310ssd8-2tb-crucial-p310-m-2-2280-pci-express-4-0-x4-nvme-solid-state-drive-463644/",
         "note": "£245.99 INC VAT, '10+ In Stock Now'"
-      },
-      {
-        "retailer": "Overclockers",
-        "price": 229.99,
-        "in_stock": false,
-        "checked_on": "2026-12-03",
-        "url": "https://www.overclockers.co.uk/crucial-p310-2tb-m.2-2280-pci-e-4.0-nvme-solid-state-drive/STO-CRU-03050.html",
-        "note": "£229.99 inc VAT, sold out (product page JSON-LD); tracked for restock"
       }
     ],
     "psu": [
@@ -1515,7 +1501,7 @@
         "retailer": "CCL",
         "price": 85.99,
         "in_stock": true,
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-05",
         "url": "https://www.cclonline.com/cp-9020296-uk-850w-corsair-rm850e-modular-psu-476563/",
         "note": "£85.99 INC VAT, '20 In Stock Now'; Corsair RM850e (2025) CP-9020296-UK"
       },
@@ -1532,16 +1518,16 @@
       {
         "retailer": "Overclockers",
         "price": 79.99,
-        "in_stock": false,
-        "checked_on": "2026-12-04",
+        "in_stock": true,
+        "checked_on": "2026-12-05",
         "url": "https://www.overclockers.co.uk/jonsbo-d33-std-tempered-glass-matx-case-black/CAS-JON-08784.html",
-        "note": "£79.99 inc VAT; product page text shows 'Pre Order' / notify me, although the page's JSON-LD reads InStock. Treat as pre-order until confirmed"
+        "note": "£79.99 inc VAT, page now reads In Stock (was Pre Order on 4 Dec)"
       },
       {
         "retailer": "Watercooling UK",
         "price": 74.32,
         "in_stock": true,
-        "checked_on": "2026-12-04",
+        "checked_on": "2026-12-05",
         "url": "https://www.watercoolinguk.co.uk/product/jonsbo-d33-std-pc-case-mini-case-matx-tempered-glass-black/",
         "note": "£74.32 inc VAT (£61.93 ex VAT), 51 in stock; Black Friday offer ends 6 Dec (was £79.91)"
       },
@@ -1672,7 +1658,7 @@
         "retailer": "Microsoft Store",
         "price": 119.99,
         "in_stock": true,
-        "checked_on": "2026-12-03",
+        "checked_on": "2026-12-05",
         "url": "https://www.microsoft.com/en-gb/d/windows-11-home/dg7gmgf0krt0",
         "note": "Windows 11 Home (Download), £119.99, digital download"
       }
@@ -1740,14 +1726,6 @@
   },
   "feedback_log": [],
   "log": [
-    {
-      "date": "2026-11-04",
-      "text": "Sweep: Overclockers UK's product page now shows the PowerColor RX 9070 XT Reaper at £749.99 (down £50 from £799.99, in stock). Re-checked its other 10 prices (board up to £179.99, Amazon UK's £169.99 stays the pick; D33 still pre-order) and Watercooling UK (D33 black £79.91, 50 in stock). Currys RAM page blocked again, so its 27 Oct entry stays."
-    },
-    {
-      "date": "2026-11-04",
-      "text": "Amazon Prime prices are still from 26 Oct (the morning Amazon check hasn't run since). Amazon UK no longer lists the RM850e, so the PSU pick is Computer Orbit's £119. If the £749.99 Reaper price holds, swap idea s4 (Gigabyte Gaming OC, £757.99) no longer saves money. No feedback emails."
-    },
     {
       "date": "2026-11-05",
       "text": "Sweep: the RX 9070 XT Reaper is back to £799.99 at Overclockers UK (the £749.99 reduction has ended), matching what the checker reads. Re-checked Computer Orbit (cooler £85, fans £19 each, RM850e £119; front screen still out of stock) and Microsoft Store (£119.99), all unchanged. Currys RAM page blocked again, so its 27 Oct entry stays."
@@ -1979,6 +1957,14 @@
     {
       "date": "2026-12-04",
       "text": "Motherboard still unavailable: Scan pre-order (overdue since 4 Aug, £199.99), MSI UK store sold out, Overclockers UK pre-order. No RX 9070 XT or black DDR5-6000 CL28 kit saves £10+ (Sapphire Pulse £899.99 at Scan saves under £7 after delivery). 7800X3D upgrade up to £364.99. Amazon Prime prices still from 26 Oct. No feedback emails."
+    },
+    {
+      "date": "2026-12-05",
+      "text": "Sweep: KLEVV FIT V black RAM confirmed at £449.99 at Overclockers UK (down £30, was £479.99; page shows reduced from £499.99). Jonsbo D33 black now In Stock at Overclockers UK (£79.99); Watercooling UK still £74.32 with its offer ending 6 Dec."
+    },
+    {
+      "date": "2026-12-05",
+      "text": "Overclockers UK and Scan both list the Crucial P310 2TB as no longer available, so the Overclockers offer was removed; CCL £245.99 in stock. Motherboard still pre-order at Scan and Overclockers UK. CCL PSU, Microsoft Store unchanged. Amazon Prime prices still from 26 Oct. No feedback emails."
     }
   ],
   "amazon_leads": []
