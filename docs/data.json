@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T15:29:10Z",
+ "generated": "2026-12-05T23:57:50Z",
  "today": "2026-12-05",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
@@ -214,31 +214,30 @@
   }
  },
  "run": {
-  "started": "2026-12-05T15:29:10Z",
+  "started": "2026-12-05T23:57:50Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-12-05T15:29:57Z"
+  "finished": "2026-12-05T23:58:37Z"
  },
  "totals": {
   "parts_total": 13,
   "parts_left": 13,
   "paid": 0.0,
   "remaining": 2420.67,
-  "delivery": 36.99,
+  "delivery": 51.99,
   "delivery_lines": [
    {
     "shop": "Overclockers UK",
     "key": "Overclockers",
     "parts": [
-     "board",
      "ram",
      "gpu",
      "case",
      "splitter"
     ],
-    "items": 1620.81,
+    "items": 1450.82,
     "cost": 19.99,
     "basis": "verified",
     "note": "DPD to NI; GPU, RAM and splitter in one order",
@@ -267,6 +266,18 @@
     "cost": 12.0,
     "basis": "verified",
     "note": "£12 delivery to NI",
+    "extra_parcel": null
+   },
+   {
+    "shop": "AWD-IT",
+    "key": "AWD-IT",
+    "parts": [
+     "board"
+    ],
+    "items": 169.99,
+    "cost": 15.0,
+    "basis": "unverified",
+    "note": null,
     "extra_parcel": null
    },
    {
@@ -313,7 +324,7 @@
   "delta_vs_baseline": 229.15,
   "missing": [],
   "budget": 2200,
-  "left_after_delivery": -257.66,
+  "left_after_delivery": -272.66,
   "basis": "Cheapest basket: one NI delivery per shop, free-delivery thresholds applied"
  },
  "phase1": {
@@ -376,7 +387,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T15:29:10Z",
+   "checked": "2026-12-05T23:57:51Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -875,7 +886,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T15:29:14Z",
+   "checked": "2026-12-05T23:57:55Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -1317,23 +1328,40 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T15:29:16Z",
+   "checked": "2026-12-05T23:57:56Z",
    "best": {
-    "shop": "Overclockers",
-    "display": "Overclockers UK",
-    "sku": "MOT-MSI-05547",
-    "name": "MSI MAG B850M MORTAR WIFI (AMD AM5) B850 micro-ATX Motherboard",
+    "shop": "AWD-IT",
+    "display": "AWD-IT",
+    "sku": "003-MSI-B50",
+    "name": "MSI MAG B850M MORTAR WIFI AM5 Micro ATX Motherboard - Black - 911-7E61-008",
     "price": 169.99,
-    "delivery": 19.99,
-    "landed": 189.98,
-    "ni": "verified",
-    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
-    "stock": "PreOrder",
+    "was": 169.99,
+    "delivery": 15.0,
+    "landed": 184.99,
+    "ni": "unverified",
+    "delivery_note": "NI delivery not confirmed yet (estimate used)",
+    "stock": "OutOfStock",
     "in_stock": false,
-    "source": "direct",
-    "url": "https://www.overclockers.co.uk/msi-mag-b850m-mortar-wifi-amd-am5-b850-micro-atx-motherboard/MOT-MSI-05547.html"
+    "source": "pricespy",
+    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/003-MSI-B50?client_id=1551"
    },
    "offers": [
+    {
+     "shop": "AWD-IT",
+     "display": "AWD-IT",
+     "sku": "003-MSI-B50",
+     "name": "MSI MAG B850M MORTAR WIFI AM5 Micro ATX Motherboard - Black - 911-7E61-008",
+     "price": 169.99,
+     "was": 169.99,
+     "delivery": 15.0,
+     "landed": 184.99,
+     "ni": "unverified",
+     "delivery_note": "NI delivery not confirmed yet (estimate used)",
+     "stock": "OutOfStock",
+     "in_stock": false,
+     "source": "pricespy",
+     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/003-MSI-B50?client_id=1551"
+    },
     {
      "shop": "Overclockers",
      "display": "Overclockers UK",
@@ -1376,19 +1404,20 @@
    },
    "notes": [],
    "pick": {
-    "shop": "Overclockers",
-    "display": "Overclockers UK",
-    "sku": "MOT-MSI-05547",
-    "name": "MSI MAG B850M MORTAR WIFI (AMD AM5) B850 micro-ATX Motherboard",
+    "shop": "AWD-IT",
+    "display": "AWD-IT",
+    "sku": "003-MSI-B50",
+    "name": "MSI MAG B850M MORTAR WIFI AM5 Micro ATX Motherboard - Black - 911-7E61-008",
     "price": 169.99,
-    "delivery": 19.99,
-    "landed": 189.98,
-    "ni": "verified",
-    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
-    "stock": "PreOrder",
+    "was": 169.99,
+    "delivery": 15.0,
+    "landed": 184.99,
+    "ni": "unverified",
+    "delivery_note": "NI delivery not confirmed yet (estimate used)",
+    "stock": "OutOfStock",
     "in_stock": false,
-    "source": "direct",
-    "url": "https://www.overclockers.co.uk/msi-mag-b850m-mortar-wifi-amd-am5-b850-micro-atx-motherboard/MOT-MSI-05547.html"
+    "source": "pricespy",
+    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/003-MSI-B50?client_id=1551"
    },
    "pick_differs": false,
    "change": {
@@ -1403,7 +1432,8 @@
     "days": 45
    },
    "signals": [
-    "soldout"
+    "soldout",
+    "ni_check"
    ],
    "history": [
     [
@@ -1717,9 +1747,9 @@
     [
      "2026-12-05",
      169.99,
-     189.98,
+     184.99,
      0,
-     "Overclockers UK"
+     "AWD-IT"
     ]
    ]
   },
@@ -1747,7 +1777,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T15:29:20Z",
+   "checked": "2026-12-05T23:58:00Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2177,7 +2207,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T15:29:23Z",
+   "checked": "2026-12-05T23:58:04Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2668,7 +2698,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T15:29:27Z",
+   "checked": "2026-12-05T23:58:08Z",
    "best": {
     "shop": "CCL",
     "display": "CCL",
@@ -3114,7 +3144,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T15:29:30Z",
+   "checked": "2026-12-05T23:58:11Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -3560,7 +3590,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-05T15:29:34Z",
+   "checked": "2026-12-05T23:58:15Z",
    "best": {
     "shop": "Watercooling UK",
     "display": "Watercooling UK",
@@ -4005,7 +4035,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T15:29:36Z",
+   "checked": "2026-12-05T23:58:17Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4439,7 +4469,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-05T15:29:37Z",
+   "checked": "2026-12-05T23:58:18Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4872,7 +4902,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-05T15:29:38Z",
+   "checked": "2026-12-05T23:58:19Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5301,7 +5331,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T15:29:40Z",
+   "checked": "2026-12-05T23:58:21Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -5730,7 +5760,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T15:29:41Z",
+   "checked": "2026-12-05T23:58:22Z",
    "best": {
     "shop": "Microsoft Store",
     "display": "Microsoft Store",
@@ -6447,7 +6477,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15495/offer/133834?client_id=1551"
     }
    ],
-   "checked": "2026-12-05T15:29:44Z",
+   "checked": "2026-12-05T23:58:25Z",
    "live": "live",
    "extra": 70.0,
    "fit_ok": true,
@@ -6468,10 +6498,10 @@
     "display": "Amazon UK",
     "sku": "B0DN6ZQ3PD",
     "name": "WD_BLACK SN7100 2TB NVMe SSD, M.2 2280, Read speeds up to 7250 MB/s, Write Speed up to 6,900 MB/s, Next Gen TLC 3D NAND, WD_BLACK DASHBOARD, Up to 1,200TBW, For Laptops, handheld gaming devices",
-    "price": 319.08,
-    "was": 319.08,
+    "price": 314.26,
+    "was": 314.26,
     "delivery": 0.0,
-    "landed": 319.08,
+    "landed": 314.26,
     "ni": "assumed",
     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
     "stock": "InStock",
@@ -6485,10 +6515,10 @@
      "display": "Amazon UK",
      "sku": "B0DN6ZQ3PD",
      "name": "WD_BLACK SN7100 2TB NVMe SSD, M.2 2280, Read speeds up to 7250 MB/s, Write Speed up to 6,900 MB/s, Next Gen TLC 3D NAND, WD_BLACK DASHBOARD, Up to 1,200TBW, For Laptops, handheld gaming devices",
-     "price": 319.08,
-     "was": 319.08,
+     "price": 314.26,
+     "was": 314.26,
      "delivery": 0.0,
-     "landed": 319.08,
+     "landed": 314.26,
      "ni": "assumed",
      "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
      "stock": "InStock",
@@ -6528,9 +6558,9 @@
      "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
     }
    ],
-   "checked": "2026-12-05T15:29:48Z",
+   "checked": "2026-12-05T23:58:29Z",
    "live": "live",
-   "extra": 73.09,
+   "extra": 68.27,
    "fit_ok": true,
    "fit_problems": []
   },
@@ -6582,7 +6612,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-05T15:29:51Z",
+   "checked": "2026-12-05T23:58:32Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -6696,7 +6726,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSI?client_id=1551"
     }
    ],
-   "checked": "2026-12-05T15:29:53Z",
+   "checked": "2026-12-05T23:58:33Z",
    "live": "live",
    "extra": 70.0,
    "fit_ok": true,
@@ -7286,6 +7316,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-05T15:29:57Z"
+  "built": "2026-12-05T23:58:37Z"
  }
 }
