@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-05T23:57:50Z",
- "today": "2026-12-05",
+ "generated": "2026-12-06T07:55:11Z",
+ "today": "2026-12-06",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
  "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
  "site": "https://cybersecdigestdaily.github.io/arc/",
- "updated": "2026-12-05",
- "last_sweep": "2026-12-05T08:05:00Z",
+ "updated": "2026-12-06",
+ "last_sweep": "2026-12-06T07:58:00Z",
  "baseline": {
   "date": "2026-10-22",
   "label": "22 Oct plan",
@@ -120,7 +120,7 @@
    "ni_extra": null,
    "free_over": null,
    "note": "Free delivery to UK mainland only; FAQ and delivery pages give no NI price (shown at checkout only)",
-   "checked_on": "2026-11-29"
+   "checked_on": "2026-12-06"
   },
   "Box.co.uk": {
    "display": "Box",
@@ -214,12 +214,12 @@
   }
  },
  "run": {
-  "started": "2026-12-05T23:57:50Z",
+  "started": "2026-12-06T07:55:11Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-12-05T23:58:37Z"
+  "finished": "2026-12-06T07:56:00Z"
  },
  "totals": {
   "parts_total": 13,
@@ -387,7 +387,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T23:57:51Z",
+   "checked": "2026-12-06T07:55:11Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -536,7 +536,7 @@
     "price": 199.99,
     "date": "2026-11-08",
     "retailer": "Overclockers UK",
-    "days": 45
+    "days": 46
    },
    "signals": [
     "near_low"
@@ -856,6 +856,13 @@
      199.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-06",
+     199.99,
+     199.99,
+     1,
+     "Amazon UK"
     ]
    ]
   },
@@ -886,7 +893,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T23:57:55Z",
+   "checked": "2026-12-06T07:55:15Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -977,7 +984,7 @@
     "price": 70.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 45
+    "days": 46
    },
    "signals": [
     "not_live"
@@ -1297,6 +1304,13 @@
      77.9,
      1,
      "Amazon UK (Prime)"
+    ],
+    [
+     "2026-12-06",
+     77.9,
+     77.9,
+     1,
+     "Amazon UK (Prime)"
     ]
    ]
   },
@@ -1328,7 +1342,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T23:57:56Z",
+   "checked": "2026-12-06T07:55:17Z",
    "best": {
     "shop": "AWD-IT",
     "display": "AWD-IT",
@@ -1376,22 +1390,6 @@
      "in_stock": false,
      "source": "direct",
      "url": "https://www.overclockers.co.uk/msi-mag-b850m-mortar-wifi-amd-am5-b850-micro-atx-motherboard/MOT-MSI-05547.html"
-    },
-    {
-     "shop": "Scan",
-     "display": "Scan",
-     "name": "MSI MAG B850M Mortar WiFi",
-     "price": 199.99,
-     "delivery": 13.19,
-     "landed": 213.18,
-     "ni": "verified",
-     "delivery_note": "2-day service to NI",
-     "stock": "OutOfStock",
-     "in_stock": false,
-     "source": "verified",
-     "url": "https://www.scan.co.uk/products/msi-mag-b850m-mortar-wifi-amd-b850-am5-ddr5-pcie-50-3x-m2-5g-wifi7-usb-32-aplusc-amd-expo-atx",
-     "checked_on": "2026-12-05",
-     "note": "£199.99, Pre order: 'Item overdue since 04 August 2026', no new ETA"
     }
    ],
    "unvetted": [],
@@ -1429,7 +1427,7 @@
     "price": 169.86,
     "date": "2026-11-05",
     "retailer": "Amazon UK",
-    "days": 45
+    "days": 46
    },
    "signals": [
     "soldout",
@@ -1750,6 +1748,13 @@
      184.99,
      0,
      "AWD-IT"
+    ],
+    [
+     "2026-12-06",
+     169.99,
+     184.99,
+     0,
+     "AWD-IT"
     ]
    ]
   },
@@ -1777,7 +1782,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T23:58:00Z",
+   "checked": "2026-12-06T07:55:21Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -1861,7 +1866,7 @@
     "price": 399.95,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 45
+    "days": 46
    },
    "signals": [],
    "history": [
@@ -2179,6 +2184,13 @@
      469.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-06",
+     449.99,
+     469.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2207,7 +2219,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T23:58:04Z",
+   "checked": "2026-12-06T07:55:25Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2354,7 +2366,7 @@
     "price": 749.99,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 45
+    "days": 46
    },
    "signals": [],
    "history": [
@@ -2672,6 +2684,13 @@
      939.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-06",
+     919.99,
+     939.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2698,7 +2717,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T23:58:08Z",
+   "checked": "2026-12-06T07:55:29Z",
    "best": {
     "shop": "CCL",
     "display": "CCL",
@@ -2800,7 +2819,7 @@
     "price": 199.99,
     "date": "2026-10-22",
     "retailer": "Amazon UK",
-    "days": 45
+    "days": 46
    },
    "signals": [],
    "history": [
@@ -3118,6 +3137,13 @@
      257.99,
      1,
      "CCL"
+    ],
+    [
+     "2026-12-06",
+     245.99,
+     257.99,
+     1,
+     "CCL"
     ]
    ]
   },
@@ -3144,7 +3170,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T23:58:11Z",
+   "checked": "2026-12-06T07:55:32Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -3245,7 +3271,7 @@
     "price": 82.99,
     "date": "2026-11-16",
     "retailer": "Amazon UK",
-    "days": 45
+    "days": 46
    },
    "signals": [
     "below_sheet",
@@ -3566,6 +3592,13 @@
      82.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-06",
+     82.99,
+     82.99,
+     1,
+     "Amazon UK"
     ]
    ]
   },
@@ -3590,7 +3623,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-05T23:58:15Z",
+   "checked": "2026-12-06T07:55:35Z",
    "best": {
     "shop": "Watercooling UK",
     "display": "Watercooling UK",
@@ -3604,7 +3637,7 @@
     "in_stock": true,
     "source": "verified",
     "url": "https://www.watercoolinguk.co.uk/product/jonsbo-d33-std-pc-case-mini-case-matx-tempered-glass-black/",
-    "checked_on": "2026-12-05",
+    "checked_on": "2026-12-06",
     "note": "£74.32 inc VAT (£61.93 ex VAT), 51 in stock; Black Friday offer ends 6 Dec (was £79.91)"
    },
    "offers": [
@@ -3621,7 +3654,7 @@
      "in_stock": true,
      "source": "verified",
      "url": "https://www.watercoolinguk.co.uk/product/jonsbo-d33-std-pc-case-mini-case-matx-tempered-glass-black/",
-     "checked_on": "2026-12-05",
+     "checked_on": "2026-12-06",
      "note": "£74.32 inc VAT (£61.93 ex VAT), 51 in stock; Black Friday offer ends 6 Dec (was £79.91)"
     },
     {
@@ -3689,7 +3722,7 @@
     "price": 79.91,
     "date": "2026-10-22",
     "retailer": "Watercooling UK",
-    "days": 45
+    "days": 46
    },
    "signals": [
     "near_low"
@@ -4009,6 +4042,13 @@
      99.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-06",
+     79.99,
+     99.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -4027,7 +4067,7 @@
     "colour": "black"
    },
    "pricespy": null,
-   "note": "Amazon Prime is the only in-stock source (Computer Orbit's £35 is out of stock). Skip listing B0G1BRCS7X: it says black but its model number is the white screen.",
+   "note": "Computer Orbit has it back in stock at £35 (6 Dec); the Amazon Prime listing is the backup. Skip listing B0G1BRCS7X: it says black but its model number is the white screen.",
    "baseline": {
     "price": 36.9,
     "retailer": "Amazon Prime",
@@ -4035,7 +4075,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T23:58:17Z",
+   "checked": "2026-12-06T07:55:38Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4112,19 +4152,19 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": -1.9,
+    "vs_yesterday": 0.0,
     "vs_baseline": -1.9,
     "vs_prev_run": 0.0
    },
    "low": {
-    "price": 36.9,
-    "date": "2026-10-22",
-    "retailer": "Amazon UK (Prime)",
-    "days": 45
+    "price": 35.0,
+    "date": "2026-12-05",
+    "retailer": "Computer Orbit",
+    "days": 46
    },
    "signals": [
     "below_sheet",
-    "new_low"
+    "near_low"
    ],
    "history": [
     [
@@ -4441,6 +4481,13 @@
      40.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-06",
+     35.0,
+     40.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -4469,7 +4516,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-05T23:58:18Z",
+   "checked": "2026-12-06T07:55:39Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4554,7 +4601,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 45
+    "days": 46
    },
    "signals": [
     "below_sheet"
@@ -4874,6 +4921,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-06",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -4902,7 +4956,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-05T23:58:19Z",
+   "checked": "2026-12-06T07:55:40Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4987,7 +5041,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 45
+    "days": 46
    },
    "signals": [
     "below_sheet"
@@ -5307,6 +5361,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-06",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -5331,7 +5392,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T23:58:21Z",
+   "checked": "2026-12-06T07:55:42Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -5416,7 +5477,7 @@
     "price": 0.85,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 45
+    "days": 46
    },
    "signals": [
     "below_sheet",
@@ -5737,6 +5798,13 @@
      20.84,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-06",
+     0.85,
+     20.84,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -5760,7 +5828,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-05T23:58:22Z",
+   "checked": "2026-12-06T07:55:44Z",
    "best": {
     "shop": "Microsoft Store",
     "display": "Microsoft Store",
@@ -5848,7 +5916,7 @@
    "unvetted": [],
    "amazon_check": [],
    "excluded": {
-    "marketplace": 8,
+    "marketplace": 7,
     "used": 0,
     "other_variant": 1,
     "untrusted_feed": 1
@@ -5880,7 +5948,7 @@
     "price": 119.0,
     "date": "2026-10-23",
     "retailer": "Amazon UK (Prime)",
-    "days": 45
+    "days": 46
    },
    "signals": [
     "near_low"
@@ -6200,6 +6268,13 @@
      119.99,
      1,
      "Microsoft Store"
+    ],
+    [
+     "2026-12-06",
+     119.99,
+     119.99,
+     1,
+     "Microsoft Store"
     ]
    ]
   }
@@ -6477,7 +6552,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15495/offer/133834?client_id=1551"
     }
    ],
-   "checked": "2026-12-05T23:58:25Z",
+   "checked": "2026-12-06T07:55:47Z",
    "live": "live",
    "extra": 70.0,
    "fit_ok": true,
@@ -6558,7 +6633,7 @@
      "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
     }
    ],
-   "checked": "2026-12-05T23:58:29Z",
+   "checked": "2026-12-06T07:55:51Z",
    "live": "live",
    "extra": 68.27,
    "fit_ok": true,
@@ -6612,7 +6687,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-05T23:58:32Z",
+   "checked": "2026-12-06T07:55:55Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -6726,7 +6801,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSI?client_id=1551"
     }
    ],
-   "checked": "2026-12-05T23:58:33Z",
+   "checked": "2026-12-06T07:55:56Z",
    "live": "live",
    "extra": 70.0,
    "fit_ok": true,
@@ -7153,14 +7228,6 @@
  ],
  "log": [
   {
-   "date": "2026-11-15",
-   "text": "Sweep: re-checked Computer Orbit (front screen £35, still sold out, due 27 Nov) and Watercooling UK (D33 black £79.91, in stock), unchanged. No cheaper black RX 9070 XT or DDR5-6000 CL28 kit at vetted shops (recent KLEVV £399.95 and Sapphire Pulse deals have ended; the KLEVV one was the white kit). s4 and s5 still stand. No feedback emails."
-  },
-  {
-   "date": "2026-11-15",
-   "text": "Amazon Prime prices are still from 26 Oct (the morning Amazon check hasn't run since). Currys RAM page blocked again."
-  },
-  {
    "date": "2026-11-17",
    "text": "Sweep: Amazon UK's £199.99 Crucial P310 2TB dropped out of PriceSpy's new offers on 16 Nov, so the SSD pick jumped to Box at £298.83. Added CCL at £245.99 (in stock; £12 to NI, now vetted) and removed the Overclockers UK listing (product no longer available). Box's NI delivery is still unconfirmed."
   },
@@ -7311,11 +7378,19 @@
   {
    "date": "2026-12-05",
    "text": "Overclockers UK and Scan both list the Crucial P310 2TB as no longer available, so the Overclockers offer was removed; CCL £245.99 in stock. Motherboard still pre-order at Scan and Overclockers UK. CCL PSU, Microsoft Store unchanged. Amazon Prime prices still from 26 Oct. No feedback emails."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Sweep: Ryzen 5 7500X3D up to £209.99 at Overclockers UK (Amazon UK's £199.99 stays the pick). Re-checked Overclockers UK (RAM £449.99, Reaper £919.99, D33 £79.99, splitter £0.85, all in stock), Scan Reaper £959.99, Computer Orbit (front screen back in stock at £35; fans £19 each; cooler, PSU and case still sold out). Watercooling UK D33 black £74.32 with 51 in stock; its offer ends today."
+  },
+  {
+   "date": "2026-12-06",
+   "text": "Motherboard still unavailable: Scan's listing now returns 'page not found', so its offer was removed; Overclockers UK pre-order £169.99, Box £164.89 and MSI UK store £169.99 both sold out, AWD-IT out of stock. No RX 9070 XT saves £10+ (Sapphire Pulse £899.99 at Scan). 7800X3D upgrade down to £269.99. Amazon Prime prices still from 26 Oct. No feedback emails."
   }
  ],
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-05T23:58:37Z"
+  "built": "2026-12-06T07:56:00Z"
  }
 }
