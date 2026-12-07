@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-06T15:31:46Z",
- "today": "2026-12-06",
+ "generated": "2026-12-07T00:04:55Z",
+ "today": "2026-12-07",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
  "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
@@ -214,12 +214,12 @@
   }
  },
  "run": {
-  "started": "2026-12-06T15:31:46Z",
+  "started": "2026-12-07T00:04:55Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-12-06T15:32:37Z"
+  "finished": "2026-12-07T00:05:43Z"
  },
  "totals": {
   "parts_total": 13,
@@ -387,7 +387,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-06T15:31:46Z",
+   "checked": "2026-12-07T00:04:56Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -536,7 +536,7 @@
     "price": 199.99,
     "date": "2026-11-08",
     "retailer": "Overclockers UK",
-    "days": 46
+    "days": 47
    },
    "signals": [
     "near_low"
@@ -863,6 +863,13 @@
      199.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-07",
+     199.99,
+     199.99,
+     1,
+     "Amazon UK"
     ]
    ]
   },
@@ -893,7 +900,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-06T15:31:50Z",
+   "checked": "2026-12-07T00:05:00Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -984,7 +991,7 @@
     "price": 70.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 46
+    "days": 47
    },
    "signals": [
     "not_live"
@@ -1311,6 +1318,13 @@
      77.9,
      1,
      "Amazon UK (Prime)"
+    ],
+    [
+     "2026-12-07",
+     77.9,
+     77.9,
+     1,
+     "Amazon UK (Prime)"
     ]
    ]
   },
@@ -1342,7 +1356,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-06T15:31:53Z",
+   "checked": "2026-12-07T00:05:01Z",
    "best": {
     "shop": "AWD-IT",
     "display": "AWD-IT",
@@ -1427,7 +1441,7 @@
     "price": 169.86,
     "date": "2026-11-05",
     "retailer": "Amazon UK",
-    "days": 46
+    "days": 47
    },
    "signals": [
     "soldout",
@@ -1755,6 +1769,13 @@
      184.99,
      0,
      "AWD-IT"
+    ],
+    [
+     "2026-12-07",
+     169.99,
+     184.99,
+     0,
+     "AWD-IT"
     ]
    ]
   },
@@ -1782,7 +1803,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-06T15:31:58Z",
+   "checked": "2026-12-07T00:05:05Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -1866,7 +1887,7 @@
     "price": 399.95,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 46
+    "days": 47
    },
    "signals": [],
    "history": [
@@ -2191,6 +2212,13 @@
      469.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-07",
+     449.99,
+     469.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2219,7 +2247,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-06T15:32:02Z",
+   "checked": "2026-12-07T00:05:09Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2366,7 +2394,7 @@
     "price": 749.99,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 46
+    "days": 47
    },
    "signals": [],
    "history": [
@@ -2691,6 +2719,13 @@
      939.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-07",
+     919.99,
+     939.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2717,7 +2752,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-06T15:32:06Z",
+   "checked": "2026-12-07T00:05:14Z",
    "best": {
     "shop": "CCL",
     "display": "CCL",
@@ -2819,7 +2854,7 @@
     "price": 199.99,
     "date": "2026-10-22",
     "retailer": "Amazon UK",
-    "days": 46
+    "days": 47
    },
    "signals": [],
    "history": [
@@ -3144,6 +3179,13 @@
      257.99,
      1,
      "CCL"
+    ],
+    [
+     "2026-12-07",
+     245.99,
+     257.99,
+     1,
+     "CCL"
     ]
    ]
   },
@@ -3170,7 +3212,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-06T15:32:09Z",
+   "checked": "2026-12-07T00:05:16Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -3271,7 +3313,7 @@
     "price": 82.99,
     "date": "2026-11-16",
     "retailer": "Amazon UK",
-    "days": 46
+    "days": 47
    },
    "signals": [
     "below_sheet",
@@ -3599,6 +3641,13 @@
      82.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-07",
+     82.99,
+     82.99,
+     1,
+     "Amazon UK"
     ]
    ]
   },
@@ -3623,7 +3672,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-06T15:32:13Z",
+   "checked": "2026-12-07T00:05:20Z",
    "best": {
     "shop": "Watercooling UK",
     "display": "Watercooling UK",
@@ -3722,7 +3771,7 @@
     "price": 79.91,
     "date": "2026-10-22",
     "retailer": "Watercooling UK",
-    "days": 46
+    "days": 47
    },
    "signals": [
     "near_low"
@@ -4049,6 +4098,13 @@
      99.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-07",
+     79.99,
+     99.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -4075,7 +4131,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-06T15:32:15Z",
+   "checked": "2026-12-07T00:05:23Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4160,7 +4216,7 @@
     "price": 35.0,
     "date": "2026-12-05",
     "retailer": "Computer Orbit",
-    "days": 46
+    "days": 47
    },
    "signals": [
     "below_sheet",
@@ -4488,6 +4544,13 @@
      40.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-07",
+     35.0,
+     40.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -4516,7 +4579,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-06T15:32:17Z",
+   "checked": "2026-12-07T00:05:24Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4601,7 +4664,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 46
+    "days": 47
    },
    "signals": [
     "below_sheet"
@@ -4928,6 +4991,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-07",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -4956,7 +5026,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-06T15:32:18Z",
+   "checked": "2026-12-07T00:05:25Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5041,7 +5111,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 46
+    "days": 47
    },
    "signals": [
     "below_sheet"
@@ -5368,6 +5438,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-07",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -5392,7 +5469,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-06T15:32:19Z",
+   "checked": "2026-12-07T00:05:26Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -5477,7 +5554,7 @@
     "price": 0.85,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 46
+    "days": 47
    },
    "signals": [
     "below_sheet",
@@ -5805,6 +5882,13 @@
      20.84,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-07",
+     0.85,
+     20.84,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -5828,7 +5912,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-06T15:32:21Z",
+   "checked": "2026-12-07T00:05:28Z",
    "best": {
     "shop": "Microsoft Store",
     "display": "Microsoft Store",
@@ -5948,7 +6032,7 @@
     "price": 119.0,
     "date": "2026-10-23",
     "retailer": "Amazon UK (Prime)",
-    "days": 46
+    "days": 47
    },
    "signals": [
     "near_low"
@@ -6271,6 +6355,13 @@
     ],
     [
      "2026-12-06",
+     119.99,
+     119.99,
+     1,
+     "Microsoft Store"
+    ],
+    [
+     "2026-12-07",
      119.99,
      119.99,
      1,
@@ -6552,7 +6643,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15495/offer/133834?client_id=1551"
     }
    ],
-   "checked": "2026-12-06T15:32:24Z",
+   "checked": "2026-12-07T00:05:30Z",
    "live": "live",
    "extra": 70.0,
    "fit_ok": true,
@@ -6633,7 +6724,7 @@
      "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
     }
    ],
-   "checked": "2026-12-06T15:32:28Z",
+   "checked": "2026-12-07T00:05:34Z",
    "live": "live",
    "extra": 68.27,
    "fit_ok": true,
@@ -6687,7 +6778,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-06T15:32:31Z",
+   "checked": "2026-12-07T00:05:38Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -6801,7 +6892,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSI?client_id=1551"
     }
    ],
-   "checked": "2026-12-06T15:32:33Z",
+   "checked": "2026-12-07T00:05:39Z",
    "live": "live",
    "extra": 70.0,
    "fit_ok": true,
@@ -7391,6 +7482,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-06T15:32:37Z"
+  "built": "2026-12-07T00:05:43Z"
  }
 }
