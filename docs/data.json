@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-07T19:02:07Z",
- "today": "2026-12-07",
+ "generated": "2026-12-08T18:05:43Z",
+ "today": "2026-12-08",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
  "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
@@ -214,18 +214,18 @@
   }
  },
  "run": {
-  "started": "2026-12-07T19:02:07Z",
+  "started": "2026-12-08T18:05:43Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-12-07T19:02:58Z"
+  "finished": "2026-12-08T18:06:33Z"
  },
  "totals": {
   "parts_total": 13,
   "parts_left": 13,
   "paid": 0.0,
-  "remaining": 2420.67,
+  "remaining": 2404.67,
   "delivery": 51.99,
   "delivery_lines": [
    {
@@ -237,7 +237,7 @@
      "case",
      "splitter"
     ],
-    "items": 1450.82,
+    "items": 1430.82,
     "cost": 19.99,
     "basis": "verified",
     "note": "DPD to NI; GPU, RAM and splitter in one order",
@@ -250,7 +250,7 @@
      "cpu",
      "psu"
     ],
-    "items": 282.98,
+    "items": 286.98,
     "cost": 0.0,
     "basis": "assumed",
     "note": "Sold by Amazon; free delivery to NI on these items",
@@ -319,12 +319,12 @@
     "extra_parcel": null
    }
   ],
-  "build_total": 2420.67,
+  "build_total": 2404.67,
   "baseline_parts": 2191.52,
-  "delta_vs_baseline": 229.15,
+  "delta_vs_baseline": 213.15,
   "missing": [],
   "budget": 2200,
-  "left_after_delivery": -272.66,
+  "left_after_delivery": -256.66,
   "basis": "Cheapest basket: one NI delivery per shop, free-delivery thresholds applied"
  },
  "phase1": {
@@ -387,16 +387,16 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-07T19:02:08Z",
+   "checked": "2026-12-08T18:05:44Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
     "sku": "B0FT8X951Z",
     "name": "AMD Ryzen 5 7500X3D BOX",
-    "price": 199.99,
-    "was": 199.99,
+    "price": 203.99,
+    "was": 203.99,
     "delivery": 0.0,
-    "landed": 199.99,
+    "landed": 203.99,
     "ni": "assumed",
     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
     "stock": "InStock",
@@ -410,10 +410,10 @@
      "display": "Amazon UK",
      "sku": "B0FT8X951Z",
      "name": "AMD Ryzen 5 7500X3D BOX",
-     "price": 199.99,
-     "was": 199.99,
+     "price": 203.99,
+     "was": 203.99,
      "delivery": 0.0,
-     "landed": 199.99,
+     "landed": 203.99,
      "ni": "assumed",
      "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
      "stock": "InStock",
@@ -515,10 +515,10 @@
     "display": "Amazon UK",
     "sku": "B0FT8X951Z",
     "name": "AMD Ryzen 5 7500X3D BOX",
-    "price": 199.99,
-    "was": 199.99,
+    "price": 203.99,
+    "was": 203.99,
     "delivery": 0.0,
-    "landed": 199.99,
+    "landed": 203.99,
     "ni": "assumed",
     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
     "stock": "InStock",
@@ -528,19 +528,17 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
-    "vs_baseline": -6.0,
-    "vs_prev_run": 0.0
+    "vs_yesterday": 4.0,
+    "vs_baseline": -2.0,
+    "vs_prev_run": 4.0
    },
    "low": {
     "price": 199.99,
     "date": "2026-11-08",
     "retailer": "Overclockers UK",
-    "days": 47
+    "days": 48
    },
-   "signals": [
-    "near_low"
-   ],
+   "signals": [],
    "history": [
     [
      "2026-10-22",
@@ -870,6 +868,13 @@
      199.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-08",
+     203.99,
+     203.99,
+     1,
+     "Amazon UK"
     ]
    ]
   },
@@ -900,7 +905,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-07T19:02:12Z",
+   "checked": "2026-12-08T18:05:48Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -991,7 +996,7 @@
     "price": 70.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 47
+    "days": 48
    },
    "signals": [
     "not_live"
@@ -1325,6 +1330,13 @@
      77.9,
      1,
      "Amazon UK (Prime)"
+    ],
+    [
+     "2026-12-08",
+     77.9,
+     77.9,
+     1,
+     "Amazon UK (Prime)"
     ]
    ]
   },
@@ -1356,7 +1368,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-07T19:02:14Z",
+   "checked": "2026-12-08T18:05:50Z",
    "best": {
     "shop": "AWD-IT",
     "display": "AWD-IT",
@@ -1441,7 +1453,7 @@
     "price": 169.86,
     "date": "2026-11-05",
     "retailer": "Amazon UK",
-    "days": 47
+    "days": 48
    },
    "signals": [
     "soldout",
@@ -1776,6 +1788,13 @@
      184.99,
      0,
      "AWD-IT"
+    ],
+    [
+     "2026-12-08",
+     169.99,
+     184.99,
+     0,
+     "AWD-IT"
     ]
    ]
   },
@@ -1803,7 +1822,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-07T19:02:18Z",
+   "checked": "2026-12-08T18:05:54Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -1887,7 +1906,7 @@
     "price": 399.95,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 47
+    "days": 48
    },
    "signals": [],
    "history": [
@@ -2219,6 +2238,13 @@
      469.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-08",
+     449.99,
+     469.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2247,15 +2273,15 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-07T19:02:22Z",
+   "checked": "2026-12-08T18:05:59Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
     "sku": "GRA-PWC-04017",
     "name": "PowerColor Radeon RX 9070 XT Reaper 16GB GDDR6 PCI-Express Graphics Card",
-    "price": 919.99,
+    "price": 899.99,
     "delivery": 19.99,
-    "landed": 939.98,
+    "landed": 919.98,
     "ni": "verified",
     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
     "stock": "InStock",
@@ -2269,9 +2295,9 @@
      "display": "Overclockers UK",
      "sku": "GRA-PWC-04017",
      "name": "PowerColor Radeon RX 9070 XT Reaper 16GB GDDR6 PCI-Express Graphics Card",
-     "price": 919.99,
+     "price": 899.99,
      "delivery": 19.99,
-     "landed": 939.98,
+     "landed": 919.98,
      "ni": "verified",
      "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
      "stock": "InStock",
@@ -2312,22 +2338,6 @@
      "url": "https://pricespy.co.uk/go-to-shop/15098/offer/10275218?client_id=1551"
     },
     {
-     "shop": "Box.co.uk",
-     "display": "Box",
-     "sku": "RX9070XT 16G-A",
-     "name": "PowerColor Radeon RX 9070 XT Reaper 16GB PCIe 4.0 Graphics Card",
-     "price": 1048.49,
-     "was": 1048.49,
-     "delivery": 15.0,
-     "landed": 1063.49,
-     "ni": "unverified",
-     "delivery_note": "NI delivery not confirmed yet (estimate used)",
-     "stock": "InStock",
-     "in_stock": true,
-     "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/43024/offer/RX9070XT%2016G-A?client_id=1551"
-    },
-    {
      "shop": "Very",
      "display": "Very",
      "sku": "WGDSJ",
@@ -2358,12 +2368,28 @@
      "in_stock": true,
      "source": "pricespy",
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/B23-6AB-D21?client_id=1551"
+    },
+    {
+     "shop": "Box.co.uk",
+     "display": "Box",
+     "sku": "RX9070XT 16G-A",
+     "name": "PowerColor Radeon RX 9070 XT Reaper 16GB PCIe 4.0 Graphics Card",
+     "price": 1212.49,
+     "was": 1212.49,
+     "delivery": 15.0,
+     "landed": 1227.49,
+     "ni": "unverified",
+     "delivery_note": "NI delivery not confirmed yet (estimate used)",
+     "stock": "InStock",
+     "in_stock": true,
+     "source": "pricespy",
+     "url": "https://pricespy.co.uk/go-to-shop/43024/offer/RX9070XT%2016G-A?client_id=1551"
     }
    ],
    "unvetted": [],
    "amazon_check": [],
    "excluded": {
-    "marketplace": 4,
+    "marketplace": 5,
     "used": 0,
     "other_variant": 0,
     "untrusted_feed": 1
@@ -2374,9 +2400,9 @@
     "display": "Overclockers UK",
     "sku": "GRA-PWC-04017",
     "name": "PowerColor Radeon RX 9070 XT Reaper 16GB GDDR6 PCI-Express Graphics Card",
-    "price": 919.99,
+    "price": 899.99,
     "delivery": 19.99,
-    "landed": 939.98,
+    "landed": 919.98,
     "ni": "verified",
     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
     "stock": "InStock",
@@ -2386,15 +2412,15 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
-    "vs_baseline": 170.0,
-    "vs_prev_run": 0.0
+    "vs_yesterday": -20.0,
+    "vs_baseline": 150.0,
+    "vs_prev_run": -20.0
    },
    "low": {
     "price": 749.99,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 47
+    "days": 48
    },
    "signals": [],
    "history": [
@@ -2726,6 +2752,13 @@
      939.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-08",
+     899.99,
+     919.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2752,7 +2785,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-07T19:02:27Z",
+   "checked": "2026-12-08T18:06:03Z",
    "best": {
     "shop": "CCL",
     "display": "CCL",
@@ -2854,7 +2887,7 @@
     "price": 199.99,
     "date": "2026-10-22",
     "retailer": "Amazon UK",
-    "days": 47
+    "days": 48
    },
    "signals": [],
    "history": [
@@ -3186,6 +3219,13 @@
      257.99,
      1,
      "CCL"
+    ],
+    [
+     "2026-12-08",
+     245.99,
+     257.99,
+     1,
+     "CCL"
     ]
    ]
   },
@@ -3212,7 +3252,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-07T19:02:30Z",
+   "checked": "2026-12-08T18:06:05Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -3313,7 +3353,7 @@
     "price": 82.99,
     "date": "2026-11-16",
     "retailer": "Amazon UK",
-    "days": 47
+    "days": 48
    },
    "signals": [
     "below_sheet",
@@ -3648,6 +3688,13 @@
      82.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-08",
+     82.99,
+     82.99,
+     1,
+     "Amazon UK"
     ]
    ]
   },
@@ -3672,7 +3719,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-07T19:02:34Z",
+   "checked": "2026-12-08T18:06:10Z",
    "best": {
     "shop": "Watercooling UK",
     "display": "Watercooling UK",
@@ -3771,7 +3818,7 @@
     "price": 79.91,
     "date": "2026-10-22",
     "retailer": "Watercooling UK",
-    "days": 47
+    "days": 48
    },
    "signals": [
     "near_low"
@@ -4105,6 +4152,13 @@
      99.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-08",
+     79.99,
+     99.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -4131,7 +4185,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-07T19:02:37Z",
+   "checked": "2026-12-08T18:06:12Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4216,7 +4270,7 @@
     "price": 35.0,
     "date": "2026-12-05",
     "retailer": "Computer Orbit",
-    "days": 47
+    "days": 48
    },
    "signals": [
     "below_sheet",
@@ -4551,6 +4605,13 @@
      40.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-08",
+     35.0,
+     40.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -4579,7 +4640,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-07T19:02:38Z",
+   "checked": "2026-12-08T18:06:13Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4664,7 +4725,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 47
+    "days": 48
    },
    "signals": [
     "below_sheet"
@@ -4998,6 +5059,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-08",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -5026,7 +5094,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-07T19:02:39Z",
+   "checked": "2026-12-08T18:06:14Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5111,7 +5179,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 47
+    "days": 48
    },
    "signals": [
     "below_sheet"
@@ -5445,6 +5513,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-08",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -5469,7 +5544,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-07T19:02:40Z",
+   "checked": "2026-12-08T18:06:16Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -5554,7 +5629,7 @@
     "price": 0.85,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 47
+    "days": 48
    },
    "signals": [
     "below_sheet",
@@ -5889,6 +5964,13 @@
      20.84,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-08",
+     0.85,
+     20.84,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -5912,7 +5994,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-07T19:02:42Z",
+   "checked": "2026-12-08T18:06:18Z",
    "best": {
     "shop": "Microsoft Store",
     "display": "Microsoft Store",
@@ -6000,7 +6082,7 @@
    "unvetted": [],
    "amazon_check": [],
    "excluded": {
-    "marketplace": 7,
+    "marketplace": 8,
     "used": 0,
     "other_variant": 1,
     "untrusted_feed": 1
@@ -6032,7 +6114,7 @@
     "price": 119.0,
     "date": "2026-10-23",
     "retailer": "Amazon UK (Prime)",
-    "days": 47
+    "days": 48
    },
    "signals": [
     "near_low"
@@ -6362,6 +6444,13 @@
     ],
     [
      "2026-12-07",
+     119.99,
+     119.99,
+     1,
+     "Microsoft Store"
+    ],
+    [
+     "2026-12-08",
      119.99,
      119.99,
      1,
@@ -6580,6 +6669,37 @@
      "url": "https://pricespy.co.uk/go-to-shop/15098/offer/10249579?client_id=1551"
     },
     {
+     "shop": "Overclockers",
+     "display": "Overclockers UK",
+     "sku": "CP-3DT-AM",
+     "name": "AMD Ryzen 7 7800X3D Eight Core 5.00GHz (Socket AM5) Processor - Retail",
+     "price": 269.99,
+     "delivery": 19.99,
+     "landed": 289.98,
+     "ni": "verified",
+     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
+     "stock": "InStock",
+     "in_stock": true,
+     "source": "direct",
+     "url": "https://www.overclockers.co.uk/amd-ryzen-7-7800x3d-eight-core-5.00ghz-socket-am5-processor-retail/CP-3DT-AM.html"
+    },
+    {
+     "shop": "Scan",
+     "display": "Scan",
+     "sku": "133834",
+     "name": "AMD Ryzen 7 7800X3D 8 Core AM5 Zen4 3D V-Cache PCIe 5.0 CPU/Processor",
+     "price": 284.99,
+     "was": 364.99,
+     "delivery": 13.19,
+     "landed": 298.18,
+     "ni": "verified",
+     "delivery_note": "2-day service to NI",
+     "stock": "InStock",
+     "in_stock": true,
+     "source": "pricespy",
+     "url": "https://pricespy.co.uk/go-to-shop/15495/offer/133834?client_id=1551"
+    },
+    {
      "shop": "AWD-IT",
      "display": "AWD-IT",
      "sku": "431-776-15A",
@@ -6596,21 +6716,6 @@
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/431-776-15A?client_id=1551"
     },
     {
-     "shop": "Overclockers",
-     "display": "Overclockers UK",
-     "sku": "CP-3DT-AM",
-     "name": "AMD Ryzen 7 7800X3D Eight Core 5.00GHz (Socket AM5) Processor - Retail",
-     "price": 289.99,
-     "delivery": 19.99,
-     "landed": 309.98,
-     "ni": "verified",
-     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
-     "stock": "InStock",
-     "in_stock": true,
-     "source": "direct",
-     "url": "https://www.overclockers.co.uk/amd-ryzen-7-7800x3d-eight-core-5.00ghz-socket-am5-processor-retail/CP-3DT-AM.html"
-    },
-    {
      "shop": "Very",
      "display": "Very",
      "sku": "VMPGR",
@@ -6625,27 +6730,11 @@
      "in_stock": true,
      "source": "pricespy",
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/VMPGR?client_id=1551"
-    },
-    {
-     "shop": "Scan",
-     "display": "Scan",
-     "sku": "133834",
-     "name": "AMD Ryzen 7 7800X3D 8 Core AM5 Zen4 3D V-Cache PCIe 5.0 CPU/Processor",
-     "price": 299.99,
-     "was": 364.99,
-     "delivery": 13.19,
-     "landed": 313.18,
-     "ni": "verified",
-     "delivery_note": "2-day service to NI",
-     "stock": "OutOfStock",
-     "in_stock": false,
-     "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15495/offer/133834?client_id=1551"
     }
    ],
-   "checked": "2026-12-07T19:02:45Z",
+   "checked": "2026-12-08T18:06:20Z",
    "live": "live",
-   "extra": 70.0,
+   "extra": 66.0,
    "fit_ok": true,
    "fit_problems": []
   },
@@ -6664,10 +6753,10 @@
     "display": "Amazon UK",
     "sku": "B0DN6ZQ3PD",
     "name": "WD_BLACK SN7100 2TB NVMe SSD, M.2 2280, Read speeds up to 7250 MB/s, Write Speed up to 6,900 MB/s, Next Gen TLC 3D NAND, WD_BLACK DASHBOARD, Up to 1,200TBW, For Laptops, handheld gaming devices",
-    "price": 308.51,
-    "was": 308.51,
+    "price": 302.24,
+    "was": 302.24,
     "delivery": 0.0,
-    "landed": 308.51,
+    "landed": 302.24,
     "ni": "assumed",
     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
     "stock": "InStock",
@@ -6681,10 +6770,10 @@
      "display": "Amazon UK",
      "sku": "B0DN6ZQ3PD",
      "name": "WD_BLACK SN7100 2TB NVMe SSD, M.2 2280, Read speeds up to 7250 MB/s, Write Speed up to 6,900 MB/s, Next Gen TLC 3D NAND, WD_BLACK DASHBOARD, Up to 1,200TBW, For Laptops, handheld gaming devices",
-     "price": 308.51,
-     "was": 308.51,
+     "price": 302.24,
+     "was": 302.24,
      "delivery": 0.0,
-     "landed": 308.51,
+     "landed": 302.24,
      "ni": "assumed",
      "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
      "stock": "InStock",
@@ -6724,9 +6813,9 @@
      "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
     }
    ],
-   "checked": "2026-12-07T19:02:49Z",
+   "checked": "2026-12-08T18:06:25Z",
    "live": "live",
-   "extra": 62.52,
+   "extra": 56.25,
    "fit_ok": true,
    "fit_problems": []
   },
@@ -6778,7 +6867,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-07T19:02:53Z",
+   "checked": "2026-12-08T18:06:28Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -6829,21 +6918,6 @@
      "url": "https://pricespy.co.uk/go-to-shop/15495/offer/154544?client_id=1551"
     },
     {
-     "shop": "Overclockers",
-     "display": "Overclockers UK",
-     "sku": "GRA-PWC-04016",
-     "name": "PowerColor Radeon RX 9070 XT Hellhound 16GB GDDR6 PCI-Express Graphics Card",
-     "price": 989.99,
-     "delivery": 19.99,
-     "landed": 1009.98,
-     "ni": "verified",
-     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
-     "stock": "InStock",
-     "in_stock": true,
-     "source": "direct",
-     "url": "https://www.overclockers.co.uk/powercolor-radeon-rx-9070-xt-hellhound-16gb-gddr6-pci-express-graphics-card/GRA-PWC-04016.html"
-    },
-    {
      "shop": "Currys",
      "display": "Currys",
      "sku": "10275217",
@@ -6890,11 +6964,26 @@
      "in_stock": true,
      "source": "pricespy",
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSI?client_id=1551"
+    },
+    {
+     "shop": "Overclockers",
+     "display": "Overclockers UK",
+     "sku": "GRA-PWC-04016",
+     "name": "PowerColor Radeon RX 9070 XT Hellhound 16GB GDDR6 PCI-Express Graphics Card",
+     "price": 989.99,
+     "delivery": 19.99,
+     "landed": 1009.98,
+     "ni": "verified",
+     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
+     "stock": "OutOfStock",
+     "in_stock": false,
+     "source": "direct",
+     "url": "https://www.overclockers.co.uk/powercolor-radeon-rx-9070-xt-hellhound-16gb-gddr6-pci-express-graphics-card/GRA-PWC-04016.html"
     }
    ],
-   "checked": "2026-12-07T19:02:55Z",
+   "checked": "2026-12-08T18:06:30Z",
    "live": "live",
-   "extra": 70.0,
+   "extra": 90.0,
    "fit_ok": true,
    "fit_problems": []
   }
@@ -7015,6 +7104,13 @@
   }
  ],
  "events": [
+  {
+   "ts": "2026-12-08T18:05:43Z",
+   "level": "alert",
+   "type": "drop",
+   "part": "gpu",
+   "text": "GPU down £20.00: £899.99 at Overclockers UK"
+  },
   {
    "ts": "2026-12-04T18:55:09Z",
    "level": "alert",
@@ -7482,6 +7578,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-07T19:02:58Z"
+  "built": "2026-12-08T18:06:33Z"
  }
 }
