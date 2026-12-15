@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-13T21:19:03Z",
- "today": "2026-12-13",
+ "generated": "2026-12-15T01:21:38Z",
+ "today": "2026-12-15",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
  "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
@@ -214,18 +214,18 @@
   }
  },
  "run": {
-  "started": "2026-12-13T21:19:03Z",
+  "started": "2026-12-15T01:21:38Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-12-13T21:19:54Z"
+  "finished": "2026-12-15T01:22:28Z"
  },
  "totals": {
   "parts_total": 13,
   "parts_left": 13,
   "paid": 0.0,
-  "remaining": 2413.63,
+  "remaining": 2425.63,
   "delivery": 39.99,
   "delivery_lines": [
    {
@@ -251,7 +251,7 @@
      "cpu",
      "psu"
     ],
-    "items": 456.97,
+    "items": 468.97,
     "cost": 0.0,
     "basis": "assumed",
     "note": "Sold by Amazon; free delivery to NI on these items",
@@ -297,12 +297,12 @@
     "extra_parcel": null
    }
   ],
-  "build_total": 2413.63,
+  "build_total": 2425.63,
   "baseline_parts": 2191.52,
-  "delta_vs_baseline": 222.11,
+  "delta_vs_baseline": 234.11,
   "missing": [],
   "budget": 2200,
-  "left_after_delivery": -253.62,
+  "left_after_delivery": -265.62,
   "basis": "Cheapest basket: one NI delivery per shop, free-delivery thresholds applied"
  },
  "phase1": {
@@ -365,7 +365,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-13T21:19:04Z",
+   "checked": "2026-12-15T01:21:39Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -506,7 +506,7 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
+    "vs_yesterday": null,
     "vs_baseline": -2.0,
     "vs_prev_run": 0.0
    },
@@ -514,7 +514,7 @@
     "price": 199.99,
     "date": "2026-11-08",
     "retailer": "Overclockers UK",
-    "days": 53
+    "days": 54
    },
    "signals": [],
    "history": [
@@ -888,6 +888,13 @@
      203.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-15",
+     203.99,
+     203.99,
+     1,
+     "Amazon UK"
     ]
    ]
   },
@@ -918,7 +925,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-13T21:19:09Z",
+   "checked": "2026-12-15T01:21:43Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -1001,7 +1008,7 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
+    "vs_yesterday": null,
     "vs_baseline": 0.0,
     "vs_prev_run": 0.0
    },
@@ -1009,7 +1016,7 @@
     "price": 70.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 53
+    "days": 54
    },
    "signals": [
     "not_live"
@@ -1385,6 +1392,13 @@
      77.9,
      1,
      "Amazon UK (Prime)"
+    ],
+    [
+     "2026-12-15",
+     77.9,
+     77.9,
+     1,
+     "Amazon UK (Prime)"
     ]
    ]
   },
@@ -1416,7 +1430,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-13T21:19:10Z",
+   "checked": "2026-12-15T01:21:45Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -1509,7 +1523,7 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
+    "vs_yesterday": null,
     "vs_baseline": 0.0,
     "vs_prev_run": 0.0
    },
@@ -1517,7 +1531,7 @@
     "price": 169.86,
     "date": "2026-11-05",
     "retailer": "Amazon UK",
-    "days": 53
+    "days": 54
    },
    "signals": [
     "stock_unknown"
@@ -1893,6 +1907,13 @@
      169.99,
      0,
      "Amazon UK"
+    ],
+    [
+     "2026-12-15",
+     169.99,
+     169.99,
+     0,
+     "Amazon UK"
     ]
    ]
   },
@@ -1920,7 +1941,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-13T21:19:16Z",
+   "checked": "2026-12-15T01:21:49Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -1996,7 +2017,7 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
+    "vs_yesterday": null,
     "vs_baseline": 0.96,
     "vs_prev_run": 0.0
    },
@@ -2004,7 +2025,7 @@
     "price": 399.95,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 53
+    "days": 54
    },
    "signals": [
     "near_low"
@@ -2380,6 +2401,13 @@
      419.94,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-15",
+     399.95,
+     419.94,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2408,7 +2436,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-13T21:19:20Z",
+   "checked": "2026-12-15T01:21:53Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2547,7 +2575,7 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
+    "vs_yesterday": null,
     "vs_baseline": 150.0,
     "vs_prev_run": 0.0
    },
@@ -2555,7 +2583,7 @@
     "price": 749.99,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 53
+    "days": 54
    },
    "signals": [],
    "history": [
@@ -2929,6 +2957,13 @@
      919.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-15",
+     899.99,
+     919.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2955,7 +2990,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-13T21:19:24Z",
+   "checked": "2026-12-15T01:21:57Z",
    "best": {
     "shop": "Box.co.uk",
     "display": "Box",
@@ -3007,22 +3042,6 @@
      "url": "https://pricespy.co.uk/go-to-shop/43024/offer/CT2000P310SSD8?client_id=1551"
     },
     {
-     "shop": "Amazon.co.uk",
-     "display": "Amazon UK",
-     "sku": "B0DC8RVRBZ",
-     "name": "Crucial P310 2TB SSD M.2 2280 NVMe PCIe Gen4, Up to 7,100MB/s, Laptop & Desktop (PC) Compatible, Internal Solid State Drive - CT2000P310SSD801",
-     "price": 305.05,
-     "was": 305.05,
-     "delivery": 0.0,
-     "landed": 305.05,
-     "ni": "assumed",
-     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
-     "stock": "InStock",
-     "in_stock": true,
-     "source": "pricespy",
-     "url": "https://www.amazon.co.uk/dp/B0DC8RVRBZ"
-    },
-    {
      "shop": "AWD-IT",
      "display": "AWD-IT",
      "sku": "A18-71F-6BD",
@@ -3037,6 +3056,22 @@
      "in_stock": true,
      "source": "pricespy",
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/A18-71F-6BD?client_id=1551"
+    },
+    {
+     "shop": "Amazon.co.uk",
+     "display": "Amazon UK",
+     "sku": "B0DC8RVRBZ",
+     "name": "Crucial P310 2TB SSD M.2 2280 NVMe PCIe Gen4, Up to 7,100MB/s, Laptop & Desktop (PC) Compatible, Internal Solid State Drive - CT2000P310SSD801",
+     "price": 329.95,
+     "was": 329.95,
+     "delivery": 0.0,
+     "landed": 329.95,
+     "ni": "assumed",
+     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
+     "stock": "InStock",
+     "in_stock": true,
+     "source": "pricespy",
+     "url": "https://www.amazon.co.uk/dp/B0DC8RVRBZ"
     }
    ],
    "unvetted": [
@@ -3047,14 +3082,7 @@
      "name": "Crucial P310 - SSD - 2 TB - internal - M.2 2280 - PCIe 4.0 x4 (NVMe)"
     }
    ],
-   "amazon_check": [
-    {
-     "asin": "B0DC8RVRBZ",
-     "price": 275.0,
-     "stock": "InStock",
-     "name": "Crucial P310 2TB SSD M.2 2280 NVMe PCIe Gen4, Up to 7,100MB/s, Laptop & Desktop (PC) Compatible, Int"
-    }
-   ],
+   "amazon_check": [],
    "excluded": {
     "marketplace": 3,
     "used": 0,
@@ -3080,7 +3108,7 @@
    },
    "pick_differs": true,
    "change": {
-    "vs_yesterday": 0.0,
+    "vs_yesterday": null,
     "vs_baseline": 90.96,
     "vs_prev_run": 0.0
    },
@@ -3088,7 +3116,7 @@
     "price": 199.99,
     "date": "2026-10-22",
     "retailer": "Amazon UK",
-    "days": 53
+    "days": 54
    },
    "signals": [
     "ni_check"
@@ -3464,6 +3492,13 @@
      305.95,
      1,
      "AWD-IT"
+    ],
+    [
+     "2026-12-15",
+     290.95,
+     305.95,
+     1,
+     "AWD-IT"
     ]
    ]
   },
@@ -3490,16 +3525,16 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-13T21:19:27Z",
+   "checked": "2026-12-15T01:22:00Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
     "sku": "B0DMTN5WLB",
     "name": "CORSAIR RM850e (2025) Fully Modular Low-Noise ATX Power Supply with 12V-2x6 Cable – ATX 3.1 & PCIe 5.1 Compliant, Cybenetics Gold Efficiency, 105°C-Rated Capacitors, Modern Standby Mode – Black",
-    "price": 82.99,
-    "was": 82.99,
+    "price": 94.99,
+    "was": 94.99,
     "delivery": 0.0,
-    "landed": 82.99,
+    "landed": 94.99,
     "ni": "assumed",
     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
     "stock": "InStock",
@@ -3513,10 +3548,10 @@
      "display": "Amazon UK",
      "sku": "B0DMTN5WLB",
      "name": "CORSAIR RM850e (2025) Fully Modular Low-Noise ATX Power Supply with 12V-2x6 Cable – ATX 3.1 & PCIe 5.1 Compliant, Cybenetics Gold Efficiency, 105°C-Rated Capacitors, Modern Standby Mode – Black",
-     "price": 82.99,
-     "was": 82.99,
+     "price": 94.99,
+     "was": 94.99,
      "delivery": 0.0,
-     "landed": 82.99,
+     "landed": 94.99,
      "ni": "assumed",
      "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
      "stock": "InStock",
@@ -3558,7 +3593,14 @@
     }
    ],
    "unvetted": [],
-   "amazon_check": [],
+   "amazon_check": [
+    {
+     "asin": "B0DMTN5WLB",
+     "price": 93.25,
+     "stock": "InStock",
+     "name": "CORSAIR RM850e (2025) Fully Modular Low-Noise ATX Power Supply with 12V-2x6 Cable – ATX 3.1 & PCIe 5"
+    }
+   ],
    "excluded": {
     "marketplace": 2,
     "used": 0,
@@ -3571,10 +3613,10 @@
     "display": "Amazon UK",
     "sku": "B0DMTN5WLB",
     "name": "CORSAIR RM850e (2025) Fully Modular Low-Noise ATX Power Supply with 12V-2x6 Cable – ATX 3.1 & PCIe 5.1 Compliant, Cybenetics Gold Efficiency, 105°C-Rated Capacitors, Modern Standby Mode – Black",
-    "price": 82.99,
-    "was": 82.99,
+    "price": 94.99,
+    "was": 94.99,
     "delivery": 0.0,
-    "landed": 82.99,
+    "landed": 94.99,
     "ni": "assumed",
     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
     "stock": "InStock",
@@ -3584,20 +3626,17 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
-    "vs_baseline": -16.0,
-    "vs_prev_run": 0.0
+    "vs_yesterday": null,
+    "vs_baseline": -4.0,
+    "vs_prev_run": 12.0
    },
    "low": {
     "price": 82.99,
     "date": "2026-11-16",
     "retailer": "Amazon UK",
-    "days": 53
+    "days": 54
    },
-   "signals": [
-    "below_sheet",
-    "near_low"
-   ],
+   "signals": [],
    "history": [
     [
      "2026-10-22",
@@ -3969,6 +4008,13 @@
      82.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-15",
+     94.99,
+     94.99,
+     1,
+     "Amazon UK"
     ]
    ]
   },
@@ -3993,7 +4039,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-13T21:19:30Z",
+   "checked": "2026-12-15T01:22:04Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -4084,7 +4130,7 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
+    "vs_yesterday": null,
     "vs_baseline": 0.08,
     "vs_prev_run": 0.0
    },
@@ -4092,7 +4138,7 @@
     "price": 79.91,
     "date": "2026-10-22",
     "retailer": "Watercooling UK",
-    "days": 53
+    "days": 54
    },
    "signals": [
     "near_low"
@@ -4468,6 +4514,13 @@
      99.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-15",
+     79.99,
+     99.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -4494,7 +4547,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-13T21:19:33Z",
+   "checked": "2026-12-15T01:22:07Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4571,7 +4624,7 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
+    "vs_yesterday": null,
     "vs_baseline": -1.9,
     "vs_prev_run": 0.0
    },
@@ -4579,7 +4632,7 @@
     "price": 35.0,
     "date": "2026-12-05",
     "retailer": "Computer Orbit",
-    "days": 53
+    "days": 54
    },
    "signals": [
     "below_sheet",
@@ -4956,6 +5009,13 @@
      40.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-15",
+     35.0,
+     40.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -4984,7 +5044,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-13T21:19:34Z",
+   "checked": "2026-12-15T01:22:08Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5061,7 +5121,7 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
+    "vs_yesterday": null,
     "vs_baseline": -4.9,
     "vs_prev_run": 0.0
    },
@@ -5069,7 +5129,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 53
+    "days": 54
    },
    "signals": [
     "below_sheet"
@@ -5445,6 +5505,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-15",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -5473,7 +5540,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-13T21:19:35Z",
+   "checked": "2026-12-15T01:22:09Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5550,7 +5617,7 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
+    "vs_yesterday": null,
     "vs_baseline": -2.99,
     "vs_prev_run": 0.0
    },
@@ -5558,7 +5625,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 53
+    "days": 54
    },
    "signals": [
     "below_sheet"
@@ -5934,6 +6001,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-15",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -5958,7 +6032,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-13T21:19:36Z",
+   "checked": "2026-12-15T01:22:11Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -6035,7 +6109,7 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
+    "vs_yesterday": null,
     "vs_baseline": -6.14,
     "vs_prev_run": 0.0
    },
@@ -6043,7 +6117,7 @@
     "price": 0.85,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 53
+    "days": 54
    },
    "signals": [
     "below_sheet",
@@ -6420,6 +6494,13 @@
      20.84,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-15",
+     0.85,
+     20.84,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -6443,7 +6524,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-13T21:19:38Z",
+   "checked": "2026-12-15T01:22:12Z",
    "best": {
     "shop": "AWD-IT",
     "display": "AWD-IT",
@@ -6563,7 +6644,7 @@
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
+    "vs_yesterday": null,
     "vs_baseline": 14.04,
     "vs_prev_run": 0.0
    },
@@ -6571,7 +6652,7 @@
     "price": 119.0,
     "date": "2026-10-23",
     "retailer": "Amazon UK (Prime)",
-    "days": 53
+    "days": 54
    },
    "signals": [
     "ni_check"
@@ -6947,6 +7028,13 @@
      149.03,
      1,
      "AWD-IT"
+    ],
+    [
+     "2026-12-15",
+     134.03,
+     149.03,
+     1,
+     "AWD-IT"
     ]
    ]
   }
@@ -7223,7 +7311,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/VMPGR?client_id=1551"
     }
    ],
-   "checked": "2026-12-13T21:19:41Z",
+   "checked": "2026-12-15T01:22:15Z",
    "live": "live",
    "extra": 66.0,
    "fit_ok": true,
@@ -7244,10 +7332,10 @@
     "display": "Amazon UK",
     "sku": "B0DN6ZQ3PD",
     "name": "WD_BLACK SN7100 2TB NVMe SSD, M.2 2280, Read speeds up to 7250 MB/s, Write Speed up to 6,900 MB/s, Next Gen TLC 3D NAND, WD_BLACK DASHBOARD, Up to 1,200TBW, For Laptops, handheld gaming devices",
-    "price": 300.83,
-    "was": 300.83,
+    "price": 329.83,
+    "was": 329.83,
     "delivery": 0.0,
-    "landed": 300.83,
+    "landed": 329.83,
     "ni": "assumed",
     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
     "stock": "InStock",
@@ -7261,10 +7349,10 @@
      "display": "Amazon UK",
      "sku": "B0DN6ZQ3PD",
      "name": "WD_BLACK SN7100 2TB NVMe SSD, M.2 2280, Read speeds up to 7250 MB/s, Write Speed up to 6,900 MB/s, Next Gen TLC 3D NAND, WD_BLACK DASHBOARD, Up to 1,200TBW, For Laptops, handheld gaming devices",
-     "price": 300.83,
-     "was": 300.83,
+     "price": 329.83,
+     "was": 329.83,
      "delivery": 0.0,
-     "landed": 300.83,
+     "landed": 329.83,
      "ni": "assumed",
      "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
      "stock": "InStock",
@@ -7304,9 +7392,9 @@
      "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
     }
    ],
-   "checked": "2026-12-13T21:19:45Z",
+   "checked": "2026-12-15T01:22:19Z",
    "live": "live",
-   "extra": 9.88,
+   "extra": 38.88,
    "fit_ok": true,
    "fit_problems": []
   },
@@ -7358,7 +7446,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-13T21:19:48Z",
+   "checked": "2026-12-15T01:22:23Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -7472,7 +7560,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSI?client_id=1551"
     }
    ],
-   "checked": "2026-12-13T21:19:50Z",
+   "checked": "2026-12-15T01:22:25Z",
    "live": "live",
    "extra": 90.0,
    "fit_ok": true,
@@ -7595,6 +7683,13 @@
   }
  ],
  "events": [
+  {
+   "ts": "2026-12-15T01:21:38Z",
+   "level": "info",
+   "type": "rise",
+   "part": "psu",
+   "text": "PSU up £12.00 to £94.99 at Amazon UK"
+  },
   {
    "ts": "2026-12-12T21:57:37Z",
    "level": "alert",
@@ -8104,6 +8199,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-13T21:19:54Z"
+  "built": "2026-12-15T01:22:28Z"
  }
 }
