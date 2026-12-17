@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T12:49:56Z",
+ "generated": "2026-12-17T18:55:50Z",
  "today": "2026-12-17",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
@@ -214,12 +214,12 @@
   }
  },
  "run": {
-  "started": "2026-12-17T12:49:56Z",
+  "started": "2026-12-17T18:55:50Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-12-17T12:50:46Z"
+  "finished": "2026-12-17T18:56:40Z"
  },
  "totals": {
   "parts_total": 13,
@@ -376,7 +376,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T12:49:57Z",
+   "checked": "2026-12-17T18:55:51Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -493,7 +493,7 @@
    "unvetted": [],
    "amazon_check": [],
    "excluded": {
-    "marketplace": 2,
+    "marketplace": 1,
     "used": 1,
     "other_variant": 1,
     "untrusted_feed": 1
@@ -950,7 +950,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T12:50:01Z",
+   "checked": "2026-12-17T18:55:54Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -1469,7 +1469,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T12:50:02Z",
+   "checked": "2026-12-17T18:55:56Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -1538,7 +1538,7 @@
    "unvetted": [],
    "amazon_check": [],
    "excluded": {
-    "marketplace": 1,
+    "marketplace": 0,
     "used": 0,
     "other_variant": 0,
     "untrusted_feed": 0
@@ -1994,7 +1994,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T12:50:07Z",
+   "checked": "2026-12-17T18:56:00Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2503,7 +2503,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T12:50:11Z",
+   "checked": "2026-12-17T18:56:05Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -3071,7 +3071,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T12:50:15Z",
+   "checked": "2026-12-17T18:56:09Z",
    "best": {
     "shop": "Box.co.uk",
     "display": "Box",
@@ -3165,7 +3165,7 @@
    ],
    "amazon_check": [],
    "excluded": {
-    "marketplace": 3,
+    "marketplace": 2,
     "used": 1,
     "other_variant": 0,
     "untrusted_feed": 0
@@ -3620,7 +3620,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T12:50:18Z",
+   "checked": "2026-12-17T18:56:12Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -4141,7 +4141,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-17T12:50:22Z",
+   "checked": "2026-12-17T18:56:16Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -4663,7 +4663,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T12:50:24Z",
+   "checked": "2026-12-17T18:56:18Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5174,7 +5174,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-17T12:50:26Z",
+   "checked": "2026-12-17T18:56:20Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5684,7 +5684,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-17T12:50:27Z",
+   "checked": "2026-12-17T18:56:21Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -6190,7 +6190,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T12:50:29Z",
+   "checked": "2026-12-17T18:56:22Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -6696,7 +6696,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T12:50:30Z",
+   "checked": "2026-12-17T18:56:24Z",
    "best": {
     "shop": "AWD-IT",
     "display": "AWD-IT",
@@ -7498,7 +7498,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/VMPGR?client_id=1551"
     }
    ],
-   "checked": "2026-12-17T12:50:33Z",
+   "checked": "2026-12-17T18:56:27Z",
    "live": "live",
    "extra": 66.0,
    "fit_ok": true,
@@ -7562,7 +7562,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/85A-80F-F7A?client_id=1551"
     }
    ],
-   "checked": "2026-12-17T12:50:37Z",
+   "checked": "2026-12-17T18:56:31Z",
    "live": "live",
    "extra": 5.31,
    "fit_ok": true,
@@ -7616,7 +7616,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-17T12:50:41Z",
+   "checked": "2026-12-17T18:56:35Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -7730,7 +7730,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSI?client_id=1551"
     }
    ],
-   "checked": "2026-12-17T12:50:42Z",
+   "checked": "2026-12-17T18:56:37Z",
    "live": "live",
    "extra": 90.0,
    "fit_ok": true,
@@ -8390,6 +8390,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-17T12:50:46Z"
+  "built": "2026-12-17T18:56:40Z"
  }
 }
