@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T12:29:11Z",
+ "generated": "2026-12-18T18:45:30Z",
  "today": "2026-12-18",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
@@ -214,12 +214,12 @@
   }
  },
  "run": {
-  "started": "2026-12-18T12:29:11Z",
+  "started": "2026-12-18T18:45:30Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-12-18T12:29:59Z"
+  "finished": "2026-12-18T18:46:21Z"
  },
  "totals": {
   "parts_total": 13,
@@ -376,7 +376,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-18T12:29:11Z",
+   "checked": "2026-12-18T18:45:31Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -957,7 +957,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-18T12:29:15Z",
+   "checked": "2026-12-18T18:45:36Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -1483,7 +1483,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-18T12:29:17Z",
+   "checked": "2026-12-18T18:45:37Z",
    "best": {
     "shop": "AWD-IT",
     "display": "AWD-IT",
@@ -2000,7 +2000,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-18T12:29:21Z",
+   "checked": "2026-12-18T18:45:42Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2516,7 +2516,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-18T12:29:25Z",
+   "checked": "2026-12-18T18:45:46Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -3091,7 +3091,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-18T12:29:29Z",
+   "checked": "2026-12-18T18:45:50Z",
    "best": {
     "shop": "Box.co.uk",
     "display": "Box",
@@ -3167,14 +3167,7 @@
      "name": "Crucial P310 - SSD - 2 TB - internal - M.2 2280 - PCIe 4.0 x4 (NVMe)"
     }
    ],
-   "amazon_check": [
-    {
-     "asin": "B0DC8RVRBZ",
-     "price": 275.0,
-     "stock": "InStock",
-     "name": "Crucial P310 2TB SSD M.2 2280 NVMe PCIe Gen4, Up to 7,100MB/s, Laptop & Desktop (PC) Compatible, Int"
-    }
-   ],
+   "amazon_check": [],
    "excluded": {
     "marketplace": 2,
     "used": 2,
@@ -3638,7 +3631,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-18T12:29:32Z",
+   "checked": "2026-12-18T18:45:53Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -4166,7 +4159,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-18T12:29:36Z",
+   "checked": "2026-12-18T18:45:57Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -4695,7 +4688,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-18T12:29:38Z",
+   "checked": "2026-12-18T18:45:59Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5213,7 +5206,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-18T12:29:39Z",
+   "checked": "2026-12-18T18:46:01Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5730,7 +5723,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-18T12:29:40Z",
+   "checked": "2026-12-18T18:46:02Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -6243,7 +6236,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-18T12:29:42Z",
+   "checked": "2026-12-18T18:46:04Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -6756,7 +6749,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-18T12:29:43Z",
+   "checked": "2026-12-18T18:46:06Z",
    "best": {
     "shop": "AWD-IT",
     "display": "AWD-IT",
@@ -7565,7 +7558,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/VMPGR?client_id=1551"
     }
    ],
-   "checked": "2026-12-18T12:29:46Z",
+   "checked": "2026-12-18T18:46:08Z",
    "live": "live",
    "extra": 66.0,
    "fit_ok": true,
@@ -7630,7 +7623,7 @@
      "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
     }
    ],
-   "checked": "2026-12-18T12:29:50Z",
+   "checked": "2026-12-18T18:46:12Z",
    "live": "live",
    "extra": -1.69,
    "fit_ok": true,
@@ -7684,7 +7677,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-18T12:29:53Z",
+   "checked": "2026-12-18T18:46:16Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -7798,7 +7791,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSI?client_id=1551"
     }
    ],
-   "checked": "2026-12-18T12:29:55Z",
+   "checked": "2026-12-18T18:46:18Z",
    "live": "live",
    "extra": 90.0,
    "fit_ok": true,
@@ -8458,6 +8451,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-18T12:29:59Z"
+  "built": "2026-12-18T18:46:21Z"
  }
 }
