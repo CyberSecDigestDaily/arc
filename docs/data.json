@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17T18:55:50Z",
- "today": "2026-12-17",
+ "generated": "2026-12-18T12:29:11Z",
+ "today": "2026-12-18",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
  "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
@@ -214,12 +214,12 @@
   }
  },
  "run": {
-  "started": "2026-12-17T18:55:50Z",
+  "started": "2026-12-18T12:29:11Z",
   "source": "github-actions",
   "pricespy_ok": 10,
   "pricespy_blocked": 0,
   "errors": [],
-  "finished": "2026-12-17T18:56:40Z"
+  "finished": "2026-12-18T12:29:59Z"
  },
  "totals": {
   "parts_total": 13,
@@ -244,14 +244,26 @@
     "extra_parcel": 15.0
    },
    {
+    "shop": "AWD-IT",
+    "key": "AWD-IT",
+    "parts": [
+     "board",
+     "windows"
+    ],
+    "items": 304.02,
+    "cost": 15.0,
+    "basis": "unverified",
+    "note": null,
+    "extra_parcel": null
+   },
+   {
     "shop": "Amazon UK",
     "key": "Amazon.co.uk",
     "parts": [
-     "board",
      "cpu",
      "psu"
     ],
-    "items": 468.97,
+    "items": 298.98,
     "cost": 0.0,
     "basis": "assumed",
     "note": "Sold by Amazon; free delivery to NI on these items",
@@ -264,18 +276,6 @@
      "ssd"
     ],
     "items": 284.68,
-    "cost": 15.0,
-    "basis": "unverified",
-    "note": null,
-    "extra_parcel": null
-   },
-   {
-    "shop": "AWD-IT",
-    "key": "AWD-IT",
-    "parts": [
-     "windows"
-    ],
-    "items": 134.03,
     "cost": 15.0,
     "basis": "unverified",
     "note": null,
@@ -376,7 +376,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T18:55:51Z",
+   "checked": "2026-12-18T12:29:11Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -525,7 +525,7 @@
     "price": 199.99,
     "date": "2026-11-08",
     "retailer": "Overclockers UK",
-    "days": 56
+    "days": 57
    },
    "signals": [],
    "history": [
@@ -920,6 +920,13 @@
      203.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-18",
+     203.99,
+     203.99,
+     1,
+     "Amazon UK"
     ]
    ]
   },
@@ -950,7 +957,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T18:55:54Z",
+   "checked": "2026-12-18T12:29:15Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -1041,7 +1048,7 @@
     "price": 70.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 56
+    "days": 57
    },
    "signals": [
     "not_live"
@@ -1438,6 +1445,13 @@
      77.9,
      1,
      "Amazon UK (Prime)"
+    ],
+    [
+     "2026-12-18",
+     77.9,
+     77.9,
+     1,
+     "Amazon UK (Prime)"
     ]
    ]
   },
@@ -1469,40 +1483,24 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T18:55:56Z",
+   "checked": "2026-12-18T12:29:17Z",
    "best": {
-    "shop": "Amazon.co.uk",
-    "display": "Amazon UK",
-    "sku": "B0F4Q45RKX",
-    "name": "MSI MAG B850M MORTAR WIFI Motherboard, mATX - Ryzen 9000/8000/7000, AM5 | AMD Ryzen 9000 / 8000 / 7000 CPU, 60A SPS VRM, DDR5 Memory Boost 8200+ MT/s OC, PCIe 5.0 x16, M.2 Gen5, Wi-Fi 7, 5G LAN",
+    "shop": "AWD-IT",
+    "display": "AWD-IT",
+    "sku": "003-MSI-B50",
+    "name": "MSI MAG B850M MORTAR WIFI AM5 Micro ATX Motherboard - Black - 911-7E61-008",
     "price": 169.99,
     "was": 169.99,
-    "delivery": 0.0,
-    "landed": 169.99,
-    "ni": "assumed",
-    "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
-    "stock": "Unknown",
-    "in_stock": null,
+    "delivery": 15.0,
+    "landed": 184.99,
+    "ni": "unverified",
+    "delivery_note": "NI delivery not confirmed yet (estimate used)",
+    "stock": "OutOfStock",
+    "in_stock": false,
     "source": "pricespy",
-    "url": "https://www.amazon.co.uk/dp/B0F4Q45RKX"
+    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/003-MSI-B50?client_id=1551"
    },
    "offers": [
-    {
-     "shop": "Amazon.co.uk",
-     "display": "Amazon UK",
-     "sku": "B0F4Q45RKX",
-     "name": "MSI MAG B850M MORTAR WIFI Motherboard, mATX - Ryzen 9000/8000/7000, AM5 | AMD Ryzen 9000 / 8000 / 7000 CPU, 60A SPS VRM, DDR5 Memory Boost 8200+ MT/s OC, PCIe 5.0 x16, M.2 Gen5, Wi-Fi 7, 5G LAN",
-     "price": 169.99,
-     "was": 169.99,
-     "delivery": 0.0,
-     "landed": 169.99,
-     "ni": "assumed",
-     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
-     "stock": "Unknown",
-     "in_stock": null,
-     "source": "pricespy",
-     "url": "https://www.amazon.co.uk/dp/B0F4Q45RKX"
-    },
     {
      "shop": "AWD-IT",
      "display": "AWD-IT",
@@ -1545,20 +1543,20 @@
    },
    "notes": [],
    "pick": {
-    "shop": "Amazon.co.uk",
-    "display": "Amazon UK",
-    "sku": "B0F4Q45RKX",
-    "name": "MSI MAG B850M MORTAR WIFI Motherboard, mATX - Ryzen 9000/8000/7000, AM5 | AMD Ryzen 9000 / 8000 / 7000 CPU, 60A SPS VRM, DDR5 Memory Boost 8200+ MT/s OC, PCIe 5.0 x16, M.2 Gen5, Wi-Fi 7, 5G LAN",
+    "shop": "AWD-IT",
+    "display": "AWD-IT",
+    "sku": "003-MSI-B50",
+    "name": "MSI MAG B850M MORTAR WIFI AM5 Micro ATX Motherboard - Black - 911-7E61-008",
     "price": 169.99,
     "was": 169.99,
-    "delivery": 0.0,
-    "landed": 169.99,
-    "ni": "assumed",
-    "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
-    "stock": "Unknown",
-    "in_stock": null,
+    "delivery": 15.0,
+    "landed": 184.99,
+    "ni": "unverified",
+    "delivery_note": "NI delivery not confirmed yet (estimate used)",
+    "stock": "OutOfStock",
+    "in_stock": false,
     "source": "pricespy",
-    "url": "https://www.amazon.co.uk/dp/B0F4Q45RKX"
+    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/003-MSI-B50?client_id=1551"
    },
    "pick_differs": false,
    "change": {
@@ -1570,10 +1568,11 @@
     "price": 169.86,
     "date": "2026-11-05",
     "retailer": "Amazon UK",
-    "days": 56
+    "days": 57
    },
    "signals": [
-    "stock_unknown"
+    "soldout",
+    "ni_check"
    ],
    "history": [
     [
@@ -1967,6 +1966,13 @@
      169.99,
      0,
      "Amazon UK"
+    ],
+    [
+     "2026-12-18",
+     169.99,
+     184.99,
+     0,
+     "AWD-IT"
     ]
    ]
   },
@@ -1994,7 +2000,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T18:56:00Z",
+   "checked": "2026-12-18T12:29:21Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2078,7 +2084,7 @@
     "price": 399.95,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 56
+    "days": 57
    },
    "signals": [
     "near_low"
@@ -2475,6 +2481,13 @@
      419.94,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-18",
+     399.95,
+     419.94,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2503,7 +2516,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T18:56:05Z",
+   "checked": "2026-12-18T12:29:25Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2650,7 +2663,7 @@
     "price": 749.99,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 56
+    "days": 57
    },
    "signals": [],
    "history": [
@@ -3045,6 +3058,13 @@
      919.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-18",
+     899.99,
+     919.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -3071,7 +3091,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T18:56:09Z",
+   "checked": "2026-12-18T12:29:29Z",
    "best": {
     "shop": "Box.co.uk",
     "display": "Box",
@@ -3123,22 +3143,6 @@
      "url": "https://pricespy.co.uk/go-to-shop/43024/offer/CT2000P310SSD8?client_id=1551"
     },
     {
-     "shop": "Amazon.co.uk",
-     "display": "Amazon UK",
-     "sku": "B0DKH285B6",
-     "name": "Crucial P310 2TB M.2 (2280) PCIe Gen 4 NVMe SSD",
-     "price": 319.36,
-     "was": 319.36,
-     "delivery": 0.0,
-     "landed": 319.36,
-     "ni": "assumed",
-     "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
-     "stock": "InStock",
-     "in_stock": true,
-     "source": "pricespy",
-     "url": "https://www.amazon.co.uk/dp/B0DC8RVRBZ"
-    },
-    {
      "shop": "AWD-IT",
      "display": "AWD-IT",
      "sku": "A18-71F-6BD",
@@ -3163,10 +3167,17 @@
      "name": "Crucial P310 - SSD - 2 TB - internal - M.2 2280 - PCIe 4.0 x4 (NVMe)"
     }
    ],
-   "amazon_check": [],
+   "amazon_check": [
+    {
+     "asin": "B0DC8RVRBZ",
+     "price": 275.0,
+     "stock": "InStock",
+     "name": "Crucial P310 2TB SSD M.2 2280 NVMe PCIe Gen4, Up to 7,100MB/s, Laptop & Desktop (PC) Compatible, Int"
+    }
+   ],
    "excluded": {
     "marketplace": 2,
-    "used": 1,
+    "used": 2,
     "other_variant": 0,
     "untrusted_feed": 0
    },
@@ -3197,7 +3208,7 @@
     "price": 199.99,
     "date": "2026-10-22",
     "retailer": "Amazon UK",
-    "days": 56
+    "days": 57
    },
    "signals": [
     "ni_check"
@@ -3594,6 +3605,13 @@
      299.68,
      1,
      "Box"
+    ],
+    [
+     "2026-12-18",
+     284.68,
+     299.68,
+     1,
+     "Box"
     ]
    ]
   },
@@ -3620,7 +3638,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T18:56:12Z",
+   "checked": "2026-12-18T12:29:32Z",
    "best": {
     "shop": "Amazon.co.uk",
     "display": "Amazon UK",
@@ -3722,7 +3740,7 @@
     "price": 82.99,
     "date": "2026-11-16",
     "retailer": "Amazon UK",
-    "days": 56
+    "days": 57
    },
    "signals": [],
    "history": [
@@ -4117,6 +4135,13 @@
      94.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-18",
+     94.99,
+     94.99,
+     1,
+     "Amazon UK"
     ]
    ]
   },
@@ -4141,7 +4166,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-17T18:56:16Z",
+   "checked": "2026-12-18T12:29:36Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -4240,7 +4265,7 @@
     "price": 79.91,
     "date": "2026-10-22",
     "retailer": "Watercooling UK",
-    "days": 56
+    "days": 57
    },
    "signals": [
     "near_low"
@@ -4637,6 +4662,13 @@
      99.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-18",
+     79.99,
+     99.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -4663,7 +4695,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T18:56:18Z",
+   "checked": "2026-12-18T12:29:38Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4748,7 +4780,7 @@
     "price": 35.0,
     "date": "2026-12-05",
     "retailer": "Computer Orbit",
-    "days": 56
+    "days": 57
    },
    "signals": [
     "below_sheet",
@@ -5146,6 +5178,13 @@
      40.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-18",
+     35.0,
+     40.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -5174,7 +5213,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-17T18:56:20Z",
+   "checked": "2026-12-18T12:29:39Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5259,7 +5298,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 56
+    "days": 57
    },
    "signals": [
     "below_sheet"
@@ -5656,6 +5695,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-18",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -5684,7 +5730,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-17T18:56:21Z",
+   "checked": "2026-12-18T12:29:40Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5769,7 +5815,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 56
+    "days": 57
    },
    "signals": [
     "below_sheet"
@@ -6166,6 +6212,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-18",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -6190,7 +6243,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T18:56:22Z",
+   "checked": "2026-12-18T12:29:42Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -6275,7 +6328,7 @@
     "price": 0.85,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 56
+    "days": 57
    },
    "signals": [
     "below_sheet",
@@ -6673,6 +6726,13 @@
      20.84,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-18",
+     0.85,
+     20.84,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -6696,7 +6756,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-17T18:56:24Z",
+   "checked": "2026-12-18T12:29:43Z",
    "best": {
     "shop": "AWD-IT",
     "display": "AWD-IT",
@@ -6824,7 +6884,7 @@
     "price": 119.0,
     "date": "2026-10-23",
     "retailer": "Amazon UK (Prime)",
-    "days": 56
+    "days": 57
    },
    "signals": [
     "ni_check"
@@ -7221,6 +7281,13 @@
      149.03,
      1,
      "AWD-IT"
+    ],
+    [
+     "2026-12-18",
+     134.03,
+     149.03,
+     1,
+     "AWD-IT"
     ]
    ]
   }
@@ -7498,7 +7565,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/VMPGR?client_id=1551"
     }
    ],
-   "checked": "2026-12-17T18:56:27Z",
+   "checked": "2026-12-18T12:29:46Z",
    "live": "live",
    "extra": 66.0,
    "fit_ok": true,
@@ -7515,36 +7582,22 @@
    "why": "TLC flash: faster sustained writes and much higher endurance than the QLC Crucial. Nice to have, not needed for a games drive.",
    "pricespy": 14519414,
    "best": {
-    "shop": "Overclockers",
-    "display": "Overclockers UK",
-    "sku": "STO-WDC-04135",
-    "name": "WD Black SN7100 2TB SSD NVME M.2 2280 PCIe 4.0 Solid State Drive",
-    "price": 289.99,
-    "delivery": 19.99,
-    "landed": 309.98,
-    "ni": "verified",
-    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
-    "stock": "InStock",
-    "in_stock": true,
-    "source": "direct",
-    "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
+    "shop": "AWD-IT",
+    "display": "AWD-IT",
+    "sku": "85A-80F-F7A",
+    "name": "Western Digital Black SN7100 2TB PCIe 4.0 NVMe M.2 SSD 7250MB/s Read 6900MB/s Write - WDS200T4X0E-00CJA0",
+    "price": 282.99,
+    "was": 282.99,
+    "delivery": 15.0,
+    "landed": 297.99,
+    "ni": "unverified",
+    "delivery_note": "NI delivery not confirmed yet (estimate used)",
+    "stock": "OutOfStock",
+    "in_stock": false,
+    "source": "pricespy",
+    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/85A-80F-F7A?client_id=1551"
    },
    "offers": [
-    {
-     "shop": "Overclockers",
-     "display": "Overclockers UK",
-     "sku": "STO-WDC-04135",
-     "name": "WD Black SN7100 2TB SSD NVME M.2 2280 PCIe 4.0 Solid State Drive",
-     "price": 289.99,
-     "delivery": 19.99,
-     "landed": 309.98,
-     "ni": "verified",
-     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
-     "stock": "InStock",
-     "in_stock": true,
-     "source": "direct",
-     "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
-    },
     {
      "shop": "AWD-IT",
      "display": "AWD-IT",
@@ -7560,11 +7613,26 @@
      "in_stock": false,
      "source": "pricespy",
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/85A-80F-F7A?client_id=1551"
+    },
+    {
+     "shop": "Overclockers",
+     "display": "Overclockers UK",
+     "sku": "STO-WDC-04135",
+     "name": "WD Black SN7100 2TB SSD NVME M.2 2280 PCIe 4.0 Solid State Drive",
+     "price": 289.99,
+     "delivery": 19.99,
+     "landed": 309.98,
+     "ni": "verified",
+     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
+     "stock": "OutOfStock",
+     "in_stock": false,
+     "source": "direct",
+     "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
     }
    ],
-   "checked": "2026-12-17T18:56:31Z",
+   "checked": "2026-12-18T12:29:50Z",
    "live": "live",
-   "extra": 5.31,
+   "extra": -1.69,
    "fit_ok": true,
    "fit_problems": []
   },
@@ -7616,7 +7684,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-17T18:56:35Z",
+   "checked": "2026-12-18T12:29:53Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -7730,7 +7798,7 @@
      "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSI?client_id=1551"
     }
    ],
-   "checked": "2026-12-17T18:56:37Z",
+   "checked": "2026-12-18T12:29:55Z",
    "live": "live",
    "extra": 90.0,
    "fit_ok": true,
@@ -8390,6 +8458,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-17T18:56:40Z"
+  "built": "2026-12-18T12:29:59Z"
  }
 }
