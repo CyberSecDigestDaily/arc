@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20T18:14:30Z",
- "today": "2026-12-20",
+ "generated": "2026-12-21T14:54:33Z",
+ "today": "2026-12-21",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
  "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
@@ -214,68 +214,45 @@
   }
  },
  "run": {
-  "started": "2026-12-20T18:14:30Z",
+  "started": "2026-12-21T14:54:33Z",
   "source": "github-actions",
-  "pricespy_ok": 10,
-  "pricespy_blocked": 0,
+  "pricespy_ok": 0,
+  "pricespy_blocked": 10,
   "errors": [],
-  "finished": "2026-12-20T18:15:18Z"
+  "finished": "2026-12-21T14:55:15Z"
  },
  "totals": {
   "parts_total": 13,
   "parts_left": 13,
   "paid": 0.0,
-  "remaining": 2430.67,
-  "delivery": 51.99,
+  "remaining": 2412.64,
+  "delivery": 36.99,
   "delivery_lines": [
    {
     "shop": "Overclockers UK",
     "key": "Overclockers",
     "parts": [
+     "board",
+     "cpu",
      "ram",
      "gpu",
      "case",
      "splitter"
     ],
-    "items": 1430.78,
+    "items": 1810.76,
     "cost": 19.99,
     "basis": "verified",
     "note": "DPD to NI; GPU, RAM and splitter in one order",
     "extra_parcel": 15.0
    },
    {
-    "shop": "AWD-IT",
-    "key": "AWD-IT",
-    "parts": [
-     "board",
-     "windows"
-    ],
-    "items": 304.02,
-    "cost": 15.0,
-    "basis": "unverified",
-    "note": null,
-    "extra_parcel": null
-   },
-   {
-    "shop": "Amazon UK",
-    "key": "Amazon.co.uk",
-    "parts": [
-     "cpu",
-     "psu"
-    ],
-    "items": 298.98,
-    "cost": 0.0,
-    "basis": "assumed",
-    "note": "Sold by Amazon; free delivery to NI on these items",
-    "extra_parcel": null
-   },
-   {
     "shop": "CCL",
     "key": "CCL",
     "parts": [
-     "ssd"
+     "ssd",
+     "psu"
     ],
-    "items": 245.99,
+    "items": 331.98,
     "cost": 12.0,
     "basis": "verified",
     "note": "£12 delivery to NI",
@@ -285,9 +262,10 @@
     "shop": "Amazon UK (Prime)",
     "key": "Amazon Prime",
     "parts": [
-     "cooler"
+     "cooler",
+     "windows"
     ],
-    "items": 77.9,
+    "items": 196.9,
     "cost": 0.0,
     "basis": "verified",
     "note": "Prime, free delivery",
@@ -308,12 +286,12 @@
     "extra_parcel": null
    }
   ],
-  "build_total": 2430.67,
+  "build_total": 2412.64,
   "baseline_parts": 2191.52,
-  "delta_vs_baseline": 239.15,
+  "delta_vs_baseline": 221.12,
   "missing": [],
   "budget": 2200,
-  "left_after_delivery": -282.66,
+  "left_after_delivery": -249.63,
   "basis": "Cheapest basket: one NI delivery per shop, free-delivery thresholds applied"
  },
  "phase1": {
@@ -375,23 +353,22 @@
     "date": "2026-10-22"
    },
    "phase1": false,
-   "status": "live",
+   "status": "blocked",
    "checked": "2026-12-20T18:14:31Z",
    "best": {
-    "shop": "Amazon.co.uk",
-    "display": "Amazon UK",
-    "sku": "B0FT8X951Z",
-    "name": "AMD Ryzen 5 7500X3D BOX",
-    "price": 203.99,
-    "was": 203.99,
-    "delivery": 0.0,
-    "landed": 203.99,
-    "ni": "assumed",
-    "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
+    "shop": "Overclockers",
+    "display": "Overclockers UK",
+    "sku": "PRO-AMD-06394",
+    "name": "AMD Ryzen 5 7500X3D Six Core 4.5GHz (Socket AM5) Processor - Retail",
+    "price": 209.99,
+    "delivery": 19.99,
+    "landed": 229.98,
+    "ni": "verified",
+    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
     "stock": "InStock",
     "in_stock": true,
-    "source": "pricespy",
-    "url": "https://www.amazon.co.uk/dp/B0FT8X951Z"
+    "source": "direct",
+    "url": "https://www.overclockers.co.uk/amd-ryzen-5-7500x3d-six-core-4.5ghz-socket-am5-processor-retail/PRO-AMD-06394.html"
    },
    "offers": [
     {
@@ -408,7 +385,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://www.amazon.co.uk/dp/B0FT8X951Z"
+     "url": "https://www.amazon.co.uk/dp/B0FT8X951Z",
+     "stale": true
     },
     {
      "shop": "Box.co.uk",
@@ -424,7 +402,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/43024/offer/100-100001904WOF?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/43024/offer/100-100001904WOF?client_id=1551",
+     "stale": true
     },
     {
      "shop": "Currys",
@@ -440,7 +419,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15098/offer/10295520?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/15098/offer/10295520?client_id=1551",
+     "stale": true
     },
     {
      "shop": "Overclockers",
@@ -471,7 +451,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/9B3-FB9-6D1?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/9B3-FB9-6D1?client_id=1551",
+     "stale": true
     },
     {
      "shop": "Very",
@@ -487,45 +468,47 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15251/offer/X0E9F?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/15251/offer/X0E9F?client_id=1551",
+     "stale": true
     }
    ],
    "unvetted": [],
    "amazon_check": [],
    "excluded": {
-    "marketplace": 2,
-    "used": 1,
-    "other_variant": 1,
-    "untrusted_feed": 1
+    "marketplace": 0,
+    "used": 0,
+    "other_variant": 0,
+    "untrusted_feed": 0
    },
-   "notes": [],
+   "notes": [
+    "PriceSpy refused this run (HTTP 403); showing the last good prices"
+   ],
    "pick": {
-    "shop": "Amazon.co.uk",
-    "display": "Amazon UK",
-    "sku": "B0FT8X951Z",
-    "name": "AMD Ryzen 5 7500X3D BOX",
-    "price": 203.99,
-    "was": 203.99,
-    "delivery": 0.0,
-    "landed": 203.99,
-    "ni": "assumed",
-    "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
+    "shop": "Overclockers",
+    "display": "Overclockers UK",
+    "sku": "PRO-AMD-06394",
+    "name": "AMD Ryzen 5 7500X3D Six Core 4.5GHz (Socket AM5) Processor - Retail",
+    "price": 209.99,
+    "delivery": 19.99,
+    "landed": 229.98,
+    "ni": "verified",
+    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
     "stock": "InStock",
     "in_stock": true,
-    "source": "pricespy",
-    "url": "https://www.amazon.co.uk/dp/B0FT8X951Z"
+    "source": "direct",
+    "url": "https://www.overclockers.co.uk/amd-ryzen-5-7500x3d-six-core-4.5ghz-socket-am5-processor-retail/PRO-AMD-06394.html"
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
-    "vs_baseline": -2.0,
-    "vs_prev_run": 0.0
+    "vs_yesterday": 6.0,
+    "vs_baseline": 4.0,
+    "vs_prev_run": 6.0
    },
    "low": {
     "price": 199.99,
     "date": "2026-11-08",
     "retailer": "Overclockers UK",
-    "days": 59
+    "days": 60
    },
    "signals": [],
    "history": [
@@ -941,6 +924,13 @@
      203.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-21",
+     209.99,
+     229.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -971,7 +961,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-20T18:14:34Z",
+   "checked": "2026-12-21T14:54:37Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -1062,7 +1052,7 @@
     "price": 70.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 59
+    "days": 60
    },
    "signals": [
     "not_live"
@@ -1480,6 +1470,13 @@
      77.9,
      1,
      "Amazon UK (Prime)"
+    ],
+    [
+     "2026-12-21",
+     77.9,
+     77.9,
+     1,
+     "Amazon UK (Prime)"
     ]
    ]
   },
@@ -1510,23 +1507,22 @@
     "date": "2026-10-22"
    },
    "phase1": false,
-   "status": "live",
+   "status": "blocked",
    "checked": "2026-12-20T18:14:36Z",
    "best": {
-    "shop": "AWD-IT",
-    "display": "AWD-IT",
-    "sku": "003-MSI-B50",
-    "name": "MSI MAG B850M MORTAR WIFI AM5 Micro ATX Motherboard - Black - 911-7E61-008",
+    "shop": "Overclockers",
+    "display": "Overclockers UK",
+    "sku": "MOT-MSI-05547",
+    "name": "MSI MAG B850M MORTAR WIFI (AMD AM5) B850 micro-ATX Motherboard",
     "price": 169.99,
-    "was": 169.99,
-    "delivery": 15.0,
-    "landed": 184.99,
-    "ni": "unverified",
-    "delivery_note": "NI delivery not confirmed yet (estimate used)",
-    "stock": "OutOfStock",
+    "delivery": 19.99,
+    "landed": 189.98,
+    "ni": "verified",
+    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
+    "stock": "PreOrder",
     "in_stock": false,
-    "source": "pricespy",
-    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/003-MSI-B50?client_id=1551"
+    "source": "direct",
+    "url": "https://www.overclockers.co.uk/msi-mag-b850m-mortar-wifi-amd-am5-b850-micro-atx-motherboard/MOT-MSI-05547.html"
    },
    "offers": [
     {
@@ -1543,7 +1539,8 @@
      "stock": "OutOfStock",
      "in_stock": false,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/003-MSI-B50?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/003-MSI-B50?client_id=1551",
+     "stale": true
     },
     {
      "shop": "Overclockers",
@@ -1569,22 +1566,23 @@
     "other_variant": 0,
     "untrusted_feed": 0
    },
-   "notes": [],
+   "notes": [
+    "PriceSpy refused this run (HTTP 403); showing the last good prices"
+   ],
    "pick": {
-    "shop": "AWD-IT",
-    "display": "AWD-IT",
-    "sku": "003-MSI-B50",
-    "name": "MSI MAG B850M MORTAR WIFI AM5 Micro ATX Motherboard - Black - 911-7E61-008",
+    "shop": "Overclockers",
+    "display": "Overclockers UK",
+    "sku": "MOT-MSI-05547",
+    "name": "MSI MAG B850M MORTAR WIFI (AMD AM5) B850 micro-ATX Motherboard",
     "price": 169.99,
-    "was": 169.99,
-    "delivery": 15.0,
-    "landed": 184.99,
-    "ni": "unverified",
-    "delivery_note": "NI delivery not confirmed yet (estimate used)",
-    "stock": "OutOfStock",
+    "delivery": 19.99,
+    "landed": 189.98,
+    "ni": "verified",
+    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
+    "stock": "PreOrder",
     "in_stock": false,
-    "source": "pricespy",
-    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/003-MSI-B50?client_id=1551"
+    "source": "direct",
+    "url": "https://www.overclockers.co.uk/msi-mag-b850m-mortar-wifi-amd-am5-b850-micro-atx-motherboard/MOT-MSI-05547.html"
    },
    "pick_differs": false,
    "change": {
@@ -1596,11 +1594,10 @@
     "price": 169.86,
     "date": "2026-11-05",
     "retailer": "Amazon UK",
-    "days": 59
+    "days": 60
    },
    "signals": [
-    "soldout",
-    "ni_check"
+    "soldout"
    ],
    "history": [
     [
@@ -2015,6 +2012,13 @@
      184.99,
      0,
      "AWD-IT"
+    ],
+    [
+     "2026-12-21",
+     169.99,
+     189.98,
+     0,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2041,7 +2045,7 @@
     "date": "2026-10-22"
    },
    "phase1": false,
-   "status": "live",
+   "status": "blocked",
    "checked": "2026-12-20T18:14:40Z",
    "best": {
     "shop": "Overclockers",
@@ -2097,10 +2101,12 @@
    "excluded": {
     "marketplace": 0,
     "used": 0,
-    "other_variant": 5,
+    "other_variant": 0,
     "untrusted_feed": 0
    },
-   "notes": [],
+   "notes": [
+    "PriceSpy refused this run (HTTP 403); showing the last good prices"
+   ],
    "pick": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2126,7 +2132,7 @@
     "price": 399.95,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 59
+    "days": 60
    },
    "signals": [
     "near_low"
@@ -2544,6 +2550,13 @@
      419.94,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-21",
+     399.95,
+     419.94,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2571,7 +2584,7 @@
     "date": "2026-10-22"
    },
    "phase1": false,
-   "status": "live",
+   "status": "blocked",
    "checked": "2026-12-20T18:14:44Z",
    "best": {
     "shop": "Overclockers",
@@ -2618,7 +2631,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://www.scan.co.uk/products/powercolor-radeon-rx-9070-xt-reaper-16gb-gddr6-graphics-card-rdna4-4096-streams-2970mhz-boost"
+     "url": "https://www.scan.co.uk/products/powercolor-radeon-rx-9070-xt-reaper-16gb-gddr6-graphics-card-rdna4-4096-streams-2970mhz-boost",
+     "stale": true
     },
     {
      "shop": "Currys",
@@ -2634,7 +2648,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15098/offer/10275218?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/15098/offer/10275218?client_id=1551",
+     "stale": true
     },
     {
      "shop": "Box.co.uk",
@@ -2650,7 +2665,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/43024/offer/RX9070XT%2016G-A?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/43024/offer/RX9070XT%2016G-A?client_id=1551",
+     "stale": true
     },
     {
      "shop": "AWD-IT",
@@ -2666,7 +2682,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/B23-6AB-D21?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/B23-6AB-D21?client_id=1551",
+     "stale": true
     },
     {
      "shop": "Very",
@@ -2682,25 +2699,21 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSJ?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSJ?client_id=1551",
+     "stale": true
     }
    ],
    "unvetted": [],
-   "amazon_check": [
-    {
-     "asin": "B0DSWJJRQX",
-     "price": 919.99,
-     "stock": "InStock",
-     "name": "POWERCOLOR Radeon RX 9070 XT Reaper (16GB GDDR6/PCI Express 5.0/2970MHz/20000MHz)"
-    }
-   ],
+   "amazon_check": [],
    "excluded": {
-    "marketplace": 2,
+    "marketplace": 0,
     "used": 0,
     "other_variant": 0,
-    "untrusted_feed": 1
+    "untrusted_feed": 0
    },
-   "notes": [],
+   "notes": [
+    "PriceSpy refused this run (HTTP 403); showing the last good prices"
+   ],
    "pick": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -2720,13 +2733,13 @@
    "change": {
     "vs_yesterday": 50.0,
     "vs_baseline": 200.0,
-    "vs_prev_run": 50.0
+    "vs_prev_run": 0.0
    },
    "low": {
     "price": 749.99,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 59
+    "days": 60
    },
    "signals": [],
    "history": [
@@ -3142,6 +3155,13 @@
      919.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-21",
+     949.99,
+     969.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -3167,7 +3187,7 @@
     "date": "2026-10-22"
    },
    "phase1": false,
-   "status": "live",
+   "status": "blocked",
    "checked": "2026-12-20T18:14:49Z",
    "best": {
     "shop": "CCL",
@@ -3218,18 +3238,21 @@
      "stock": "OutOfStock",
      "in_stock": false,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/A18-71F-6BD?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/A18-71F-6BD?client_id=1551",
+     "stale": true
     }
    ],
    "unvetted": [],
    "amazon_check": [],
    "excluded": {
-    "marketplace": 3,
-    "used": 2,
+    "marketplace": 0,
+    "used": 0,
     "other_variant": 0,
     "untrusted_feed": 0
    },
-   "notes": [],
+   "notes": [
+    "PriceSpy refused this run (HTTP 403); showing the last good prices"
+   ],
    "pick": {
     "shop": "CCL",
     "display": "CCL",
@@ -3257,7 +3280,7 @@
     "price": 199.99,
     "date": "2026-10-22",
     "retailer": "Amazon UK",
-    "days": 59
+    "days": 60
    },
    "signals": [
     "not_live"
@@ -3675,6 +3698,13 @@
      257.99,
      1,
      "CCL"
+    ],
+    [
+     "2026-12-21",
+     245.99,
+     257.99,
+     1,
+     "CCL"
     ]
    ]
   },
@@ -3700,7 +3730,7 @@
     "date": "2026-10-22"
    },
    "phase1": false,
-   "status": "live",
+   "status": "blocked",
    "checked": "2026-12-20T18:14:51Z",
    "best": {
     "shop": "Amazon.co.uk",
@@ -3716,7 +3746,8 @@
     "stock": "InStock",
     "in_stock": true,
     "source": "pricespy",
-    "url": "https://www.amazon.co.uk/dp/B0DMTL43VR"
+    "url": "https://www.amazon.co.uk/dp/B0DMTL43VR",
+    "stale": true
    },
    "offers": [
     {
@@ -3733,7 +3764,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://www.amazon.co.uk/dp/B0DMTL43VR"
+     "url": "https://www.amazon.co.uk/dp/B0DMTL43VR",
+     "stale": true
     },
     {
      "shop": "CCL",
@@ -3771,41 +3803,47 @@
    "unvetted": [],
    "amazon_check": [],
    "excluded": {
-    "marketplace": 1,
+    "marketplace": 0,
     "used": 0,
     "other_variant": 0,
     "untrusted_feed": 0
    },
-   "notes": [],
+   "notes": [
+    "PriceSpy refused this run (HTTP 403); showing the last good prices"
+   ],
    "pick": {
-    "shop": "Amazon.co.uk",
-    "display": "Amazon UK",
-    "sku": "B0DMTN5WLB",
-    "name": "CORSAIR RM850e (2025) Fully Modular Low-Noise ATX Power Supply with 12V-2x6 Cable – ATX 3.1 & PCIe 5.1 Compliant, Cybenetics Gold Efficiency, 105°C-Rated Capacitors, Modern Standby Mode – Black",
-    "price": 94.99,
-    "was": 94.99,
-    "delivery": 0.0,
-    "landed": 94.99,
-    "ni": "assumed",
-    "delivery_note": "Sold by Amazon. Free delivery to NI on these items (Prime).",
+    "shop": "CCL",
+    "display": "CCL",
+    "name": "Corsair RM850e (2025) Gold, fully modular",
+    "price": 85.99,
+    "delivery": 12.0,
+    "landed": 97.99,
+    "ni": "verified",
+    "delivery_note": "Next-day to Northern Ireland £12 up to 10kg (+48p/kg over); the free-over-£50 offer only applies where Royal Mail is used, so not assumed for NI.",
     "stock": "InStock",
     "in_stock": true,
-    "source": "pricespy",
-    "url": "https://www.amazon.co.uk/dp/B0DMTL43VR"
+    "source": "verified",
+    "url": "https://www.cclonline.com/cp-9020296-uk-850w-corsair-rm850e-modular-psu-476563/",
+    "stale": true,
+    "checked_on": "2026-12-05",
+    "note": "£85.99 INC VAT, '20 In Stock Now'; Corsair RM850e (2025) CP-9020296-UK"
    },
-   "pick_differs": false,
+   "pick_differs": true,
    "change": {
-    "vs_yesterday": 0.0,
-    "vs_baseline": -4.0,
-    "vs_prev_run": 0.0
+    "vs_yesterday": -9.0,
+    "vs_baseline": -13.0,
+    "vs_prev_run": -9.0
    },
    "low": {
     "price": 82.99,
     "date": "2026-11-16",
     "retailer": "Amazon UK",
-    "days": 59
+    "days": 60
    },
-   "signals": [],
+   "signals": [
+    "below_sheet",
+    "not_live"
+   ],
    "history": [
     [
      "2026-10-22",
@@ -4219,6 +4257,13 @@
      94.99,
      1,
      "Amazon UK"
+    ],
+    [
+     "2026-12-21",
+     85.99,
+     97.99,
+     1,
+     "CCL"
     ]
    ]
   },
@@ -4243,7 +4288,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-20T18:14:55Z",
+   "checked": "2026-12-21T14:54:54Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -4342,7 +4387,7 @@
     "price": 79.91,
     "date": "2026-10-22",
     "retailer": "Watercooling UK",
-    "days": 59
+    "days": 60
    },
    "signals": [
     "near_low"
@@ -4760,6 +4805,13 @@
      99.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-21",
+     79.99,
+     99.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -4786,7 +4838,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-20T18:14:57Z",
+   "checked": "2026-12-21T14:54:57Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -4871,7 +4923,7 @@
     "price": 35.0,
     "date": "2026-12-05",
     "retailer": "Computer Orbit",
-    "days": 59
+    "days": 60
    },
    "signals": [
     "below_sheet",
@@ -5290,6 +5342,13 @@
      40.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-21",
+     35.0,
+     40.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -5318,7 +5377,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-20T18:14:58Z",
+   "checked": "2026-12-21T14:54:58Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5403,7 +5462,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 59
+    "days": 60
    },
    "signals": [
     "below_sheet"
@@ -5821,6 +5880,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-21",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -5849,7 +5915,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-20T18:14:59Z",
+   "checked": "2026-12-21T14:54:59Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5934,7 +6000,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 59
+    "days": 60
    },
    "signals": [
     "below_sheet"
@@ -6352,6 +6418,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2026-12-21",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -6376,7 +6449,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-20T18:15:01Z",
+   "checked": "2026-12-21T14:55:00Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -6461,7 +6534,7 @@
     "price": 0.85,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 59
+    "days": 60
    },
    "signals": [
     "below_sheet",
@@ -6880,6 +6953,13 @@
      20.84,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2026-12-21",
+     0.85,
+     20.84,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -6902,23 +6982,25 @@
     "date": "2026-10-22"
    },
    "phase1": false,
-   "status": "live",
+   "status": "blocked",
    "checked": "2026-12-20T18:15:02Z",
    "best": {
-    "shop": "AWD-IT",
-    "display": "AWD-IT",
-    "sku": "4FA-A3D-061",
-    "name": "Microsoft Windows 11 Home 64 Bit Operating System OEM DVD - KW9-00632",
-    "price": 134.03,
-    "was": 134.03,
-    "delivery": 15.0,
-    "landed": 149.03,
-    "ni": "unverified",
-    "delivery_note": "NI delivery not confirmed yet (estimate used)",
+    "shop": "Amazon Prime",
+    "display": "Amazon UK (Prime)",
+    "sku": "B0BDS1VVPX",
+    "name": "Windows 11 Home (full licence)",
+    "price": 119.0,
+    "delivery": 0.0,
+    "landed": 119.0,
+    "ni": "verified",
+    "delivery_note": "Third-party seller, dispatched by Amazon (Prime). Free Prime delivery to a Northern Ireland (BT) postcode confirmed on each item page; sellers change prices, so the on-computer Amazon check re-reads them daily.",
     "stock": "InStock",
     "in_stock": true,
-    "source": "pricespy",
-    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/4FA-A3D-061?client_id=1551"
+    "source": "verified",
+    "url": "https://www.amazon.co.uk/dp/B0BDS1VVPX",
+    "stale": true,
+    "checked_on": "2026-10-26",
+    "note": "Windows 11 Home digital licence (activation code by email); sold by Amazon (Amazon Media EU); nothing to deliver"
    },
    "offers": [
     {
@@ -6970,7 +7052,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/4FA-A3D-061?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/4FA-A3D-061?client_id=1551",
+     "stale": true
     },
     {
      "shop": "Scan",
@@ -6986,55 +7069,54 @@
      "stock": "OutOfStock",
      "in_stock": false,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15495/offer/120375?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/15495/offer/120375?client_id=1551",
+     "stale": true
     }
    ],
-   "unvetted": [
-    {
-     "shop": "42376",
-     "price": 25.99,
-     "stock": "InStock",
-     "name": "Microsoft Windows 11 Home (Retail)"
-    }
-   ],
+   "unvetted": [],
    "amazon_check": [],
    "excluded": {
-    "marketplace": 4,
+    "marketplace": 0,
     "used": 0,
-    "other_variant": 1,
-    "untrusted_feed": 1
+    "other_variant": 0,
+    "untrusted_feed": 0
    },
-   "notes": [],
+   "notes": [
+    "PriceSpy refused this run (HTTP 403); showing the last good prices"
+   ],
    "pick": {
-    "shop": "AWD-IT",
-    "display": "AWD-IT",
-    "sku": "4FA-A3D-061",
-    "name": "Microsoft Windows 11 Home 64 Bit Operating System OEM DVD - KW9-00632",
-    "price": 134.03,
-    "was": 134.03,
-    "delivery": 15.0,
-    "landed": 149.03,
-    "ni": "unverified",
-    "delivery_note": "NI delivery not confirmed yet (estimate used)",
+    "shop": "Amazon Prime",
+    "display": "Amazon UK (Prime)",
+    "sku": "B0BDS1VVPX",
+    "name": "Windows 11 Home (full licence)",
+    "price": 119.0,
+    "delivery": 0.0,
+    "landed": 119.0,
+    "ni": "verified",
+    "delivery_note": "Third-party seller, dispatched by Amazon (Prime). Free Prime delivery to a Northern Ireland (BT) postcode confirmed on each item page; sellers change prices, so the on-computer Amazon check re-reads them daily.",
     "stock": "InStock",
     "in_stock": true,
-    "source": "pricespy",
-    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/4FA-A3D-061?client_id=1551"
+    "source": "verified",
+    "url": "https://www.amazon.co.uk/dp/B0BDS1VVPX",
+    "stale": true,
+    "checked_on": "2026-10-26",
+    "note": "Windows 11 Home digital licence (activation code by email); sold by Amazon (Amazon Media EU); nothing to deliver"
    },
    "pick_differs": false,
    "change": {
-    "vs_yesterday": 0.0,
-    "vs_baseline": 14.04,
-    "vs_prev_run": 0.0
+    "vs_yesterday": -15.03,
+    "vs_baseline": -0.99,
+    "vs_prev_run": -15.03
    },
    "low": {
     "price": 119.0,
     "date": "2026-10-23",
     "retailer": "Amazon UK (Prime)",
-    "days": 59
+    "days": 60
    },
    "signals": [
-    "ni_check"
+    "near_low",
+    "not_live"
    ],
    "history": [
     [
@@ -7449,6 +7531,13 @@
      149.03,
      1,
      "AWD-IT"
+    ],
+    [
+     "2026-12-21",
+     119.0,
+     119.0,
+     1,
+     "Amazon UK (Prime)"
     ]
    ]
   }
@@ -7630,20 +7719,19 @@
    "why": "Two more cores: faster in CPU-heavy games (BG3's Act 3, strategy, sims). At 4K on the TV the graphics card is usually the limit, so it's the upgrade to make only if the budget stretches.",
    "pricespy": 8053700,
    "best": {
-    "shop": "Currys",
-    "display": "Currys",
-    "sku": "10249579",
-    "name": "AMD Ryzen™ 7 7800X3D Processor",
+    "shop": "Overclockers",
+    "display": "Overclockers UK",
+    "sku": "CP-3DT-AM",
+    "name": "AMD Ryzen 7 7800X3D Eight Core 5.00GHz (Socket AM5) Processor - Retail",
     "price": 269.99,
-    "was": 269.99,
-    "delivery": 0.0,
-    "landed": 269.99,
-    "ni": "assumed",
-    "delivery_note": "Has NI stores; delivery cost at checkout",
+    "delivery": 19.99,
+    "landed": 289.98,
+    "ni": "verified",
+    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
     "stock": "InStock",
     "in_stock": true,
-    "source": "pricespy",
-    "url": "https://pricespy.co.uk/go-to-shop/15098/offer/10249579?client_id=1551"
+    "source": "direct",
+    "url": "https://www.overclockers.co.uk/amd-ryzen-7-7800x3d-eight-core-5.00ghz-socket-am5-processor-retail/CP-3DT-AM.html"
    },
    "offers": [
     {
@@ -7660,7 +7748,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15098/offer/10249579?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/15098/offer/10249579?client_id=1551",
+     "stale": true
     },
     {
      "shop": "Overclockers",
@@ -7691,7 +7780,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/431-776-15A?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/431-776-15A?client_id=1551",
+     "stale": true
     },
     {
      "shop": "Scan",
@@ -7707,7 +7797,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15495/offer/133834?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/15495/offer/133834?client_id=1551",
+     "stale": true
     },
     {
      "shop": "Very",
@@ -7723,12 +7814,13 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15251/offer/VMPGR?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/15251/offer/VMPGR?client_id=1551",
+     "stale": true
     }
    ],
    "checked": "2026-12-20T18:15:05Z",
-   "live": "live",
-   "extra": 66.0,
+   "live": "blocked",
+   "extra": 60.0,
    "fit_ok": true,
    "fit_problems": []
   },
@@ -7743,20 +7835,19 @@
    "why": "TLC flash: faster sustained writes and much higher endurance than the QLC Crucial. Nice to have, not needed for a games drive.",
    "pricespy": 14519414,
    "best": {
-    "shop": "AWD-IT",
-    "display": "AWD-IT",
-    "sku": "85A-80F-F7A",
-    "name": "Western Digital Black SN7100 2TB PCIe 4.0 NVMe M.2 SSD 7250MB/s Read 6900MB/s Write - WDS200T4X0E-00CJA0",
-    "price": 282.99,
-    "was": 282.99,
-    "delivery": 15.0,
-    "landed": 297.99,
-    "ni": "unverified",
-    "delivery_note": "NI delivery not confirmed yet (estimate used)",
+    "shop": "Overclockers",
+    "display": "Overclockers UK",
+    "sku": "STO-WDC-04135",
+    "name": "WD Black SN7100 2TB SSD NVME M.2 2280 PCIe 4.0 Solid State Drive",
+    "price": 289.99,
+    "delivery": 19.99,
+    "landed": 309.98,
+    "ni": "verified",
+    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
     "stock": "OutOfStock",
     "in_stock": false,
-    "source": "pricespy",
-    "url": "https://pricespy.co.uk/go-to-shop/16391/offer/85A-80F-F7A?client_id=1551"
+    "source": "direct",
+    "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
    },
    "offers": [
     {
@@ -7773,7 +7864,8 @@
      "stock": "OutOfStock",
      "in_stock": false,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/85A-80F-F7A?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/85A-80F-F7A?client_id=1551",
+     "stale": true
     },
     {
      "shop": "Overclockers",
@@ -7792,8 +7884,8 @@
     }
    ],
    "checked": "2026-12-20T18:15:09Z",
-   "live": "live",
-   "extra": 37.0,
+   "live": "blocked",
+   "extra": 44.0,
    "fit_ok": true,
    "fit_problems": []
   },
@@ -7823,8 +7915,8 @@
     "landed": 84.0,
     "ni": "verified",
     "delivery_note": "Thermalright's UK stockist. Parcelforce 48 to a Northern Ireland postcode: £5 under £75, free over £75 (its cart's shipping calculator, 22 Oct).",
-    "stock": "InStock",
-    "in_stock": true,
+    "stock": "OutOfStock",
+    "in_stock": false,
     "source": "direct",
     "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
    },
@@ -7839,13 +7931,13 @@
      "landed": 84.0,
      "ni": "verified",
      "delivery_note": "Thermalright's UK stockist. Parcelforce 48 to a Northern Ireland postcode: £5 under £75, free over £75 (its cart's shipping calculator, 22 Oct).",
-     "stock": "InStock",
-     "in_stock": true,
+     "stock": "OutOfStock",
+     "in_stock": false,
      "source": "direct",
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-20T18:15:13Z",
+   "checked": "2026-12-21T14:55:10Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -7863,20 +7955,19 @@
    "why": "Same chip and speed with a bigger, even quieter cooler. Only worth it if near-silence matters more than the extra cost.",
    "pricespy": 14421243,
    "best": {
-    "shop": "Scan",
-    "display": "Scan",
-    "sku": "154544",
-    "name": "PowerColor AMD Radeon RX 9070 XT HELLHOUND 16GB GDDR6 Graphics Card",
-    "price": 989.99,
-    "was": 989.99,
-    "delivery": 13.19,
-    "landed": 1003.18,
+    "shop": "Overclockers",
+    "display": "Overclockers UK",
+    "sku": "GRA-PWC-04016",
+    "name": "PowerColor Radeon RX 9070 XT Hellhound 16GB GDDR6 PCI-Express Graphics Card",
+    "price": 999.95,
+    "delivery": 19.99,
+    "landed": 1019.94,
     "ni": "verified",
-    "delivery_note": "2-day service to NI",
+    "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
     "stock": "InStock",
     "in_stock": true,
-    "source": "pricespy",
-    "url": "https://pricespy.co.uk/go-to-shop/15495/offer/154544?client_id=1551"
+    "source": "direct",
+    "url": "https://www.overclockers.co.uk/powercolor-radeon-rx-9070-xt-hellhound-16gb-gddr6-pci-express-graphics-card/GRA-PWC-04016.html"
    },
    "offers": [
     {
@@ -7893,7 +7984,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15495/offer/154544?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/15495/offer/154544?client_id=1551",
+     "stale": true
     },
     {
      "shop": "Overclockers",
@@ -7924,7 +8016,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15098/offer/10275217?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/15098/offer/10275217?client_id=1551",
+     "stale": true
     },
     {
      "shop": "AWD-IT",
@@ -7940,7 +8033,8 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/537-E69-D4E?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/16391/offer/537-E69-D4E?client_id=1551",
+     "stale": true
     },
     {
      "shop": "Very",
@@ -7956,12 +8050,13 @@
      "stock": "InStock",
      "in_stock": true,
      "source": "pricespy",
-     "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSI?client_id=1551"
+     "url": "https://pricespy.co.uk/go-to-shop/15251/offer/WGDSI?client_id=1551",
+     "stale": true
     }
    ],
    "checked": "2026-12-20T18:15:14Z",
-   "live": "live",
-   "extra": 40.0,
+   "live": "blocked",
+   "extra": 49.96,
    "fit_ok": true,
    "fit_problems": []
   }
@@ -8626,6 +8721,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-20T18:15:18Z"
+  "built": "2026-12-21T14:55:15Z"
  }
 }
