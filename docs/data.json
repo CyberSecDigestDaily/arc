@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T13:33:48Z",
+ "generated": "2026-12-23T19:53:03Z",
  "today": "2026-12-23",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
@@ -214,12 +214,12 @@
   }
  },
  "run": {
-  "started": "2026-12-23T13:33:48Z",
+  "started": "2026-12-23T19:53:03Z",
   "source": "github-actions",
   "pricespy_ok": 0,
   "pricespy_blocked": 10,
   "errors": [],
-  "finished": "2026-12-23T13:34:31Z"
+  "finished": "2026-12-23T19:53:45Z"
  },
  "totals": {
   "parts_total": 13,
@@ -975,7 +975,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-23T13:33:52Z",
+   "checked": "2026-12-23T19:53:07Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -4386,7 +4386,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-23T13:34:09Z",
+   "checked": "2026-12-23T19:53:24Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -4950,7 +4950,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-23T13:34:12Z",
+   "checked": "2026-12-23T19:53:26Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5503,7 +5503,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-23T13:34:13Z",
+   "checked": "2026-12-23T19:53:28Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -6055,7 +6055,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-23T13:34:15Z",
+   "checked": "2026-12-23T19:53:29Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -6603,7 +6603,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-23T13:34:16Z",
+   "checked": "2026-12-23T19:53:30Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -8026,12 +8026,27 @@
     "landed": 309.98,
     "ni": "verified",
     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
-    "stock": "OutOfStock",
-    "in_stock": false,
+    "stock": "InStock",
+    "in_stock": true,
     "source": "direct",
     "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
    },
    "offers": [
+    {
+     "shop": "Overclockers",
+     "display": "Overclockers UK",
+     "sku": "STO-WDC-04135",
+     "name": "WD Black SN7100 2TB SSD NVME M.2 2280 PCIe 4.0 Solid State Drive",
+     "price": 289.99,
+     "delivery": 19.99,
+     "landed": 309.98,
+     "ni": "verified",
+     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
+     "stock": "InStock",
+     "in_stock": true,
+     "source": "direct",
+     "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
+    },
     {
      "shop": "AWD-IT",
      "display": "AWD-IT",
@@ -8048,21 +8063,6 @@
      "source": "pricespy",
      "url": "https://pricespy.co.uk/go-to-shop/16391/offer/85A-80F-F7A?client_id=1551",
      "stale": true
-    },
-    {
-     "shop": "Overclockers",
-     "display": "Overclockers UK",
-     "sku": "STO-WDC-04135",
-     "name": "WD Black SN7100 2TB SSD NVME M.2 2280 PCIe 4.0 Solid State Drive",
-     "price": 289.99,
-     "delivery": 19.99,
-     "landed": 309.98,
-     "ni": "verified",
-     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
-     "stock": "OutOfStock",
-     "in_stock": false,
-     "source": "direct",
-     "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
     }
    ],
    "checked": "2026-12-20T18:15:09Z",
@@ -8119,7 +8119,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-23T13:34:26Z",
+   "checked": "2026-12-23T19:53:41Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -8903,6 +8903,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-23T13:34:31Z"
+  "built": "2026-12-23T19:53:45Z"
  }
 }
