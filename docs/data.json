@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:31:09Z",
+ "generated": "2026-12-25T19:42:45Z",
  "today": "2026-12-25",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
@@ -214,12 +214,12 @@
   }
  },
  "run": {
-  "started": "2026-12-25T13:31:09Z",
+  "started": "2026-12-25T19:42:45Z",
   "source": "github-actions",
   "pricespy_ok": 0,
   "pricespy_blocked": 10,
   "errors": [],
-  "finished": "2026-12-25T13:31:52Z"
+  "finished": "2026-12-25T19:43:27Z"
  },
  "totals": {
   "parts_total": 13,
@@ -989,7 +989,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-25T13:31:13Z",
+   "checked": "2026-12-25T19:42:49Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -4484,7 +4484,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-25T13:31:30Z",
+   "checked": "2026-12-25T19:43:06Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -5062,7 +5062,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-25T13:31:33Z",
+   "checked": "2026-12-25T19:43:09Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5629,7 +5629,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-25T13:31:34Z",
+   "checked": "2026-12-25T19:43:10Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -6195,7 +6195,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-25T13:31:35Z",
+   "checked": "2026-12-25T19:43:11Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -6757,7 +6757,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-25T13:31:37Z",
+   "checked": "2026-12-25T19:43:13Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -8301,7 +8301,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-25T13:31:47Z",
+   "checked": "2026-12-25T19:43:23Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -9085,6 +9085,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-25T13:31:52Z"
+  "built": "2026-12-25T19:43:27Z"
  }
 }
