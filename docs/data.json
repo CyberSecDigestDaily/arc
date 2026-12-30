@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T14:01:32Z",
+ "generated": "2026-12-30T20:39:22Z",
  "today": "2026-12-30",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
@@ -214,12 +214,12 @@
   }
  },
  "run": {
-  "started": "2026-12-30T14:01:32Z",
+  "started": "2026-12-30T20:39:22Z",
   "source": "github-actions",
   "pricespy_ok": 0,
   "pricespy_blocked": 10,
   "errors": [],
-  "finished": "2026-12-30T14:02:15Z"
+  "finished": "2026-12-30T20:40:05Z"
  },
  "totals": {
   "parts_total": 13,
@@ -1024,7 +1024,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-30T14:01:36Z",
+   "checked": "2026-12-30T20:39:26Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -4729,7 +4729,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-30T14:01:54Z",
+   "checked": "2026-12-30T20:39:43Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -5342,7 +5342,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-30T14:01:56Z",
+   "checked": "2026-12-30T20:39:46Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5944,7 +5944,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-30T14:01:57Z",
+   "checked": "2026-12-30T20:39:47Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -6545,7 +6545,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2026-12-30T14:01:59Z",
+   "checked": "2026-12-30T20:39:48Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -7142,7 +7142,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2026-12-30T14:02:00Z",
+   "checked": "2026-12-30T20:39:50Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -8663,7 +8663,7 @@
     "landed": 309.98,
     "ni": "verified",
     "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
-    "stock": "OutOfStock",
+    "stock": "SoldOut",
     "in_stock": false,
     "source": "direct",
     "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
@@ -8696,7 +8696,7 @@
      "landed": 309.98,
      "ni": "verified",
      "delivery_note": "DPD to NI, 2 working days. PriceSpy's Overclockers prices lag the site (e.g. 7500X3D £199.99 there vs £209.99 on the site, 22 Oct), so only its own pages and sweep checks count.",
-     "stock": "OutOfStock",
+     "stock": "SoldOut",
      "in_stock": false,
      "source": "direct",
      "url": "https://www.overclockers.co.uk/wd-black-sn7100-2tb-ssd-nvme-m.2-2280-pcie-4.0-solid-state-drive/STO-WDC-04135.html"
@@ -8756,7 +8756,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2026-12-30T14:02:10Z",
+   "checked": "2026-12-30T20:40:00Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -9540,6 +9540,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2026-12-30T14:02:15Z"
+  "built": "2026-12-30T20:40:05Z"
  }
 }
