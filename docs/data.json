@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T23:27:58Z",
- "today": "2027-01-01",
+ "generated": "2027-01-02T13:28:36Z",
+ "today": "2027-01-02",
  "title": "ARC",
  "title_long": "ARC · AM5 living-room gaming PC · Jonsbo D33 · all black",
  "subtitle": "AM5 living-room build · Jonsbo D33 · all black",
@@ -214,12 +214,12 @@
   }
  },
  "run": {
-  "started": "2027-01-01T23:27:58Z",
+  "started": "2027-01-02T13:28:36Z",
   "source": "github-actions",
   "pricespy_ok": 0,
   "pricespy_blocked": 10,
   "errors": [],
-  "finished": "2027-01-01T23:28:39Z"
+  "finished": "2027-01-02T13:29:16Z"
  },
  "totals": {
   "parts_total": 13,
@@ -508,7 +508,7 @@
     "price": 199.99,
     "date": "2026-11-08",
     "retailer": "Overclockers UK",
-    "days": 71
+    "days": 72
    },
    "signals": [],
    "history": [
@@ -1008,6 +1008,13 @@
      229.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2027-01-02",
+     209.99,
+     229.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -1038,7 +1045,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2027-01-01T23:28:02Z",
+   "checked": "2027-01-02T13:28:39Z",
    "best": {
     "shop": "Amazon Prime",
     "display": "Amazon UK (Prime)",
@@ -1129,7 +1136,7 @@
     "price": 70.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 71
+    "days": 72
    },
    "signals": [
     "not_live"
@@ -1631,6 +1638,13 @@
      77.9,
      1,
      "Amazon UK (Prime)"
+    ],
+    [
+     "2027-01-02",
+     77.9,
+     77.9,
+     1,
+     "Amazon UK (Prime)"
     ]
    ]
   },
@@ -1748,7 +1762,7 @@
     "price": 169.86,
     "date": "2026-11-05",
     "retailer": "Amazon UK",
-    "days": 71
+    "days": 72
    },
    "signals": [
     "soldout"
@@ -2250,6 +2264,13 @@
      189.98,
      0,
      "Overclockers UK"
+    ],
+    [
+     "2027-01-02",
+     169.99,
+     189.98,
+     0,
+     "Overclockers UK"
     ]
    ]
   },
@@ -2363,7 +2384,7 @@
     "price": 399.95,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 71
+    "days": 72
    },
    "signals": [
     "near_low"
@@ -2865,6 +2886,13 @@
      419.94,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2027-01-02",
+     399.95,
+     419.94,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -3047,7 +3075,7 @@
     "price": 749.99,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 71
+    "days": 72
    },
    "signals": [],
    "history": [
@@ -3547,6 +3575,13 @@
      969.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2027-01-02",
+     949.99,
+     969.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -3665,7 +3700,7 @@
     "price": 199.99,
     "date": "2026-10-22",
     "retailer": "Amazon UK",
-    "days": 71
+    "days": 72
    },
    "signals": [
     "not_live"
@@ -4167,6 +4202,13 @@
      257.99,
      1,
      "CCL"
+    ],
+    [
+     "2027-01-02",
+     245.99,
+     257.99,
+     1,
+     "CCL"
     ]
    ]
   },
@@ -4300,7 +4342,7 @@
     "price": 82.99,
     "date": "2026-11-16",
     "retailer": "Amazon UK",
-    "days": 71
+    "days": 72
    },
    "signals": [
     "below_sheet",
@@ -4803,6 +4845,13 @@
      97.99,
      1,
      "CCL"
+    ],
+    [
+     "2027-01-02",
+     85.99,
+     97.99,
+     1,
+     "CCL"
     ]
    ]
   },
@@ -4827,7 +4876,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2027-01-01T23:28:19Z",
+   "checked": "2027-01-02T13:28:56Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -4926,7 +4975,7 @@
     "price": 79.91,
     "date": "2026-10-22",
     "retailer": "Watercooling UK",
-    "days": 71
+    "days": 72
    },
    "signals": [
     "near_low"
@@ -5428,6 +5477,13 @@
      99.98,
      1,
      "Overclockers UK"
+    ],
+    [
+     "2027-01-02",
+     79.99,
+     99.98,
+     1,
+     "Overclockers UK"
     ]
    ]
   },
@@ -5454,7 +5510,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2027-01-01T23:28:21Z",
+   "checked": "2027-01-02T13:28:58Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -5539,7 +5595,7 @@
     "price": 35.0,
     "date": "2026-12-05",
     "retailer": "Computer Orbit",
-    "days": 71
+    "days": 72
    },
    "signals": [
     "below_sheet",
@@ -6042,6 +6098,13 @@
      40.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2027-01-02",
+     35.0,
+     40.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -6070,7 +6133,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2027-01-01T23:28:22Z",
+   "checked": "2027-01-02T13:28:59Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -6155,7 +6218,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 71
+    "days": 72
    },
    "signals": [
     "below_sheet"
@@ -6657,6 +6720,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2027-01-02",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -6685,7 +6755,7 @@
    },
    "phase1": true,
    "status": "live",
-   "checked": "2027-01-01T23:28:24Z",
+   "checked": "2027-01-02T13:29:00Z",
    "best": {
     "shop": "Computer Orbit",
     "display": "Computer Orbit",
@@ -6770,7 +6840,7 @@
     "price": 15.83,
     "date": "2026-11-01",
     "retailer": "Computer Orbit",
-    "days": 71
+    "days": 72
    },
    "signals": [
     "below_sheet"
@@ -7272,6 +7342,13 @@
      24.0,
      1,
      "Computer Orbit"
+    ],
+    [
+     "2027-01-02",
+     19.0,
+     24.0,
+     1,
+     "Computer Orbit"
     ]
    ]
   },
@@ -7296,7 +7373,7 @@
    },
    "phase1": false,
    "status": "live",
-   "checked": "2027-01-01T23:28:25Z",
+   "checked": "2027-01-02T13:29:02Z",
    "best": {
     "shop": "Overclockers",
     "display": "Overclockers UK",
@@ -7381,7 +7458,7 @@
     "price": 0.85,
     "date": "2026-10-22",
     "retailer": "Overclockers UK",
-    "days": 71
+    "days": 72
    },
    "signals": [
     "below_sheet",
@@ -7880,6 +7957,13 @@
     ],
     [
      "2027-01-01",
+     0.85,
+     20.84,
+     1,
+     "Overclockers UK"
+    ],
+    [
+     "2027-01-02",
      0.85,
      20.84,
      1,
@@ -8036,7 +8120,7 @@
     "price": 119.0,
     "date": "2026-10-23",
     "retailer": "Amazon UK (Prime)",
-    "days": 71
+    "days": 72
    },
    "signals": [
     "near_low",
@@ -8539,6 +8623,13 @@
      119.0,
      1,
      "Amazon UK (Prime)"
+    ],
+    [
+     "2027-01-02",
+     119.0,
+     119.0,
+     1,
+     "Amazon UK (Prime)"
     ]
    ]
   }
@@ -8938,7 +9029,7 @@
      "url": "https://computerorbit.com/products/thermalright-peerless-vision-360-argb-black-lcd-aio-liquid-cooler"
     }
    ],
-   "checked": "2027-01-01T23:28:35Z",
+   "checked": "2027-01-02T13:29:12Z",
    "live": "live",
    "extra": 1.1,
    "fit_ok": true,
@@ -9722,6 +9813,6 @@
  "exports": {
   "xlsx": "arc-build.xlsx",
   "csv": "prices.csv",
-  "built": "2027-01-01T23:28:40Z"
+  "built": "2027-01-02T13:29:16Z"
  }
 }
